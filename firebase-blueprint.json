@@ -1,0 +1,354 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Authenticated customer profile, delivery settings, and AI personalisation preferences.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "displayName": {
+          "type": "string",
+          "maxLength": 100
+        },
+        "email": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "deliveryLocation": {
+          "type": "string",
+          "maxLength": 120
+        },
+        "preferredLanguage": {
+          "type": "string",
+          "enum": ["en-IN", "en-US", "hi-IN", "te-IN", "ta-IN", "kn-IN"]
+        },
+        "collaborativeFiltering": {
+          "type": "boolean"
+        },
+        "prioritiseOrganic": {
+          "type": "boolean"
+        },
+        "showAiExplanations": {
+          "type": "boolean"
+        },
+        "hybridCfWeight": {
+          "type": "number"
+        },
+        "favouriteCategories": {
+          "type": "array"
+        },
+        "coldStartAisles": {
+          "type": "array"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["uid", "displayName", "deliveryLocation", "createdAt", "updatedAt"]
+    },
+    "CartItemDoc": {
+      "title": "CartItemDoc",
+      "description": "A single grocery product entry in a user's persistent shopping cart.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "productId": {
+          "type": "string",
+          "maxLength": 64,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "quantity": {
+          "type": "number"
+        },
+        "source": {
+          "type": "string",
+          "enum": ["standard", "ai-pick", "bundle", "basket-completion", "voice-agent", "visual-search"]
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["userId", "productId", "quantity", "source", "updatedAt"]
+    },
+    "WishlistItemDoc": {
+      "title": "WishlistItemDoc",
+      "description": "A saved wishlist item for a customer.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "productId": {
+          "type": "string",
+          "maxLength": 64,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["userId", "productId", "createdAt"]
+    },
+    "OrderDoc": {
+      "title": "OrderDoc",
+      "description": "Completed grocery order with item summaries and immutable pricing totals.",
+      "type": "object",
+      "properties": {
+        "orderCode": {
+          "type": "string",
+          "maxLength": 32
+        },
+        "userId": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "status": {
+          "type": "string",
+          "enum": ["Confirmed", "Preparing", "Delivered", "Cancelled"]
+        },
+        "subtotal": {
+          "type": "number"
+        },
+        "discount": {
+          "type": "number"
+        },
+        "deliveryFee": {
+          "type": "number"
+        },
+        "total": {
+          "type": "number"
+        },
+        "itemCount": {
+          "type": "number"
+        },
+        "summaryText": {
+          "type": "string",
+          "maxLength": 400
+        },
+        "deliveryLocation": {
+          "type": "string",
+          "maxLength": 120
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["orderCode", "userId", "status", "subtotal", "discount", "deliveryFee", "total", "itemCount", "summaryText", "createdAt"]
+    },
+    "UserInteractionDoc": {
+      "title": "UserInteractionDoc",
+      "description": "Tracked customer interaction signal used by the hybrid recommendation engine.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "eventType": {
+          "type": "string",
+          "enum": ["product_viewed", "product_clicked", "cart_added", "cart_removed", "product_purchased", "recommendation_clicked", "recommendation_dismissed", "product_hidden", "voice_command_executed", "visual_search_executed"]
+        },
+        "productId": {
+          "type": "string",
+          "maxLength": 64
+        },
+        "category": {
+          "type": "string",
+          "maxLength": 64
+        },
+        "detail": {
+          "type": "string",
+          "maxLength": 240
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["userId", "eventType", "createdAt"]
+    },
+    "VoiceSessionDoc": {
+      "title": "VoiceSessionDoc",
+      "description": "Voice shopping assistant turn log for session continuity and analytics.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "language": {
+          "type": "string",
+          "maxLength": 16
+        },
+        "transcript": {
+          "type": "string",
+          "maxLength": 500
+        },
+        "reply": {
+          "type": "string",
+          "maxLength": 1000
+        },
+        "toolsCalled": {
+          "type": "array"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["userId", "language", "transcript", "reply", "createdAt"]
+    },
+    "AdminRoleDoc": {
+      "title": "AdminRoleDoc",
+      "description": "Trusted admin role assignment record.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "maxLength": 128
+        },
+        "grantedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["uid", "grantedAt"]
+    },
+    "RecommendationFeedbackDoc": {
+      "title": "RecommendationFeedbackDoc",
+      "description": "Explicit customer feedback on a recommendation (7 feedback types + reversible exclusion).",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "productId": { "type": "string", "maxLength": 64, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "feedbackType": {
+          "type": "string",
+          "enum": [
+            "like",
+            "not_interested",
+            "dont_recommend_again",
+            "wrong_size",
+            "too_expensive",
+            "already_purchased",
+            "not_relevant"
+          ]
+        },
+        "reversed": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "productId", "feedbackType", "reversed", "createdAt", "updatedAt"]
+    },
+    "FriendGroupDoc": {
+      "title": "FriendGroupDoc",
+      "description": "Collaborative shopping group with privacy-isolated normalized preference aggregation.",
+      "type": "object",
+      "properties": {
+        "name": { "type": "string", "maxLength": 80 },
+        "description": { "type": "string", "maxLength": 200 },
+        "ownerId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "memberIds": { "type": "array" },
+        "weightMode": { "type": "string", "enum": ["equal", "custom"] },
+        "budgetInr": { "type": "number" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["name", "ownerId", "memberIds", "weightMode", "createdAt", "updatedAt"]
+    },
+    "GroupMemberDoc": {
+      "title": "GroupMemberDoc",
+      "description": "Group member weight and explicit privacy consent flag for shared recommendations.",
+      "type": "object",
+      "properties": {
+        "groupId": { "type": "string", "maxLength": 128 },
+        "memberUid": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "displayName": { "type": "string", "maxLength": 80 },
+        "role": { "type": "string", "enum": ["owner", "member"] },
+        "weight": { "type": "number" },
+        "consentSharedPreferences": { "type": "boolean" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["groupId", "memberUid", "displayName", "role", "weight", "consentSharedPreferences", "updatedAt"]
+    },
+    "GroupCartItemDoc": {
+      "title": "GroupCartItemDoc",
+      "description": "Shared group cart item strictly isolated from individual personal carts.",
+      "type": "object",
+      "properties": {
+        "groupId": { "type": "string", "maxLength": 128 },
+        "productId": { "type": "string", "maxLength": 64, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "quantity": { "type": "number" },
+        "addedBy": { "type": "string", "maxLength": 128 },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["groupId", "productId", "quantity", "addedBy", "updatedAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "Private customer profile and personalisation settings isolated to owner and admin."
+    },
+    "/users/{userId}/cart/{productId}": {
+      "schema": { "$ref": "#/entities/CartItemDoc" },
+      "description": "Persistent shopping cart line items belonging to the user."
+    },
+    "/users/{userId}/wishlist/{productId}": {
+      "schema": { "$ref": "#/entities/WishlistItemDoc" },
+      "description": "Saved wishlist items belonging to the user."
+    },
+    "/users/{userId}/orders/{orderId}": {
+      "schema": { "$ref": "#/entities/OrderDoc" },
+      "description": "Customer purchase history orders."
+    },
+    "/users/{userId}/interactions/{interactionId}": {
+      "schema": { "$ref": "#/entities/UserInteractionDoc" },
+      "description": "Customer interaction events for hybrid recommendation learning."
+    },
+    "/users/{userId}/voiceSessions/{sessionId}": {
+      "schema": { "$ref": "#/entities/VoiceSessionDoc" },
+      "description": "Customer AI voice shopping command history."
+    },
+    "/users/{userId}/feedback/{feedbackId}": {
+      "schema": { "$ref": "#/entities/RecommendationFeedbackDoc" },
+      "description": "Explicit recommendation feedback and reversible exclusions isolated to owner."
+    },
+    "/groups/{groupId}": {
+      "schema": { "$ref": "#/entities/FriendGroupDoc" },
+      "description": "Friends collaboration group metadata accessible only to group members."
+    },
+    "/groups/{groupId}/members/{memberUid}": {
+      "schema": { "$ref": "#/entities/GroupMemberDoc" },
+      "description": "Member consent & weight controls (no private order history exposed)."
+    },
+    "/groups/{groupId}/cart/{productId}": {
+      "schema": { "$ref": "#/entities/GroupCartItemDoc" },
+      "description": "Shared group cart items isolated from personal carts."
+    },
+    "/admins/{adminUid}": {
+      "schema": { "$ref": "#/entities/AdminRoleDoc" },
+      "description": "Admin role verification collection."
+    }
+  }
+}

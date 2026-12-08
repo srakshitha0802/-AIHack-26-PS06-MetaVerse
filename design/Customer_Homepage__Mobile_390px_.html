@@ -1,0 +1,260 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FreshCart AI — Mobile Homepage (390px)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="87decaa818636af1===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'fresh-green': '#168653',
+        'soft-mint': '#E8F5ED',
+        'warm-yellow': '#F59E0B',
+        'on-warm-yellow': '#2A1700',
+        'warm-yellow-container': '#FEF3C7',
+        'on-warm-yellow-container': '#451A03',
+        'success': '#168653',
+        'on-success': '#FFFFFF',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#93000A',
+        'light-primary': '#168653',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#E8F5ED',
+        'light-on-primary-container': '#00391F',
+        'light-secondary': '#E8F5ED',
+        'light-on-secondary': '#131E19',
+        'light-secondary-container': '#D9E6DE',
+        'light-on-secondary-container': '#27332E',
+        'light-background': '#F8FAF9',
+        'light-on-background': '#171D19',
+        'light-surface': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F6F8F7',
+        'light-surface-container': '#EFF3F0',
+        'light-surface-container-high': '#E4EAE6',
+        'light-on-surface': '#171D19',
+        'light-on-surface-variant': '#434843',
+        'light-outline': '#737873',
+        'light-outline-variant': '#DFE4DD',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        '2xl': '48px',
+        'section': '56px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Instrument Sans"', 'sans-serif'],
+        'headline': ['"Instrument Sans"', 'sans-serif'],
+        'title': ['"Poppins"', 'sans-serif'],
+        'body': ['"Poppins"', 'sans-serif'],
+        'label': ['"Poppins"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '50px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@500;600;700&amp;family=Poppins:wght@400;500;600;700&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-background text-light-on-surface font-body min-h-screen flex flex-col pb-20">
+
+  <!-- Mobile Top Header & Search -->
+  <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant px-4 py-3 flex flex-col gap-3">
+    <div class="flex items-center justify-between">
+      <div class="flex items-center gap-2">
+        <div class="w-8 h-8 rounded-md bg-light-primary text-light-on-primary flex items-center justify-center">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">eco</span>
+        </div>
+        <div class="flex flex-col">
+          <span class="font-headline text-title-md text-light-on-surface">FreshCart AI</span>
+          <span class="text-label-sm text-light-primary">SF • 94107</span>
+        </div>
+      </div>
+      <div class="flex items-center gap-2">
+        <a href="../cart/ShoppingCart.html" aria-label="Cart" class="relative inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-primary text-light-on-primary">
+          <span class="material-symbols-outlined text-[18px]">shopping_bag</span>
+          <span class="absolute -top-1 -right-1 w-4 h-4 rounded-full bg-warm-yellow text-on-warm-yellow text-label-sm flex items-center justify-center tabular-nums">3</span>
+        </a>
+        <a href="../profile/CustomerProfile.html" aria-label="Profile">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCZqVlXIUuoEfFRE1MaMfDTO4YFDGEAakOxORL6Bgfox45oivGM-PKi902Me_3IEhENMDhE5SmKajjsr18hHp7TyO2fuM8Ey0mBdx3qVyTMS_1WYLTg37xxHfNUCqHQ-i-FD1LVlpAzN6t14JrzgrJxk-6jvUU3B3nNU50pfFyndwq0z3OEvd1slf7NMyb6MvbiYVrTStBBk5mzHSj23yXMMu0KFaWCYh-tx8-VT-DKGndQpf5nB4gccdE" alt="Maya" class="w-8 h-8 rounded-full object-cover border border-light-outline-variant" data-stitch-original-src="220da4ddb136e027===../../images/avatar_customer.jpg">
+        </a>
+      </div>
+    </div>
+
+    <label class="relative flex items-center w-full">
+      <span class="material-symbols-outlined text-light-outline text-[18px] absolute left-3 pointer-events-none" aria-hidden="true">search</span>
+      <input type="search" placeholder="Search fresh groceries..." class="w-full pl-9 pr-3 py-2 rounded-full bg-light-surface-container-low border border-light-outline-variant text-body-sm text-light-on-surface placeholder:text-light-outline">
+    </label>
+  </header>
+
+  <main class="flex-1 px-4 py-5 flex flex-col gap-6">
+
+    <!-- Mobile Hero -->
+    <section class="bg-light-secondary rounded-xl border border-light-outline-variant p-4 flex flex-col gap-3">
+      <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-light-surface text-light-on-primary-container text-label-sm w-fit">
+        <span class="material-symbols-outlined text-[13px] text-light-primary" aria-hidden="true">auto_awesome</span>
+        <span>Personalised for Maya</span>
+      </span>
+      <h1 data-design-text-token="display-lg-mobile" class="font-headline text-display-lg-mobile text-light-on-surface text-balance">
+        Your groceries, intelligently personalised.
+      </h1>
+      <p class="text-body-sm text-light-on-surface-variant">Discover products selected around your shopping habits.</p>
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrBehnDoI7Ua67vRyFpLq6ri_jOTeyC70UqHiDS-a9eXB82UR3qMiDwIyqaA1ldJEyxMGWZgJwC0le1tfu8Y7W4hcCTlFqkaFQOBJ2EXQCEPNUHHQW-8d9tFr2Y3Dd4AO8gDnzuyb3wDelPmvvdh2JRBlcYljBpQgj1zqz8gam6dz768gwv55CbkVtDlR_V5XMvk3ANYl0A-WBFB1iOesbqpZ2mL18uaMwjljJB1EXYaqt_lHI697MHRdQ" alt="Fresh organic groceries" class="w-full h-36 object-cover rounded-lg" data-stitch-original-src="8f3f3949f4233f91===../../images/hero_groceries.jpg">
+      <a href="../catalogue/ProductCatalogue.html" class="w-full py-2.5 rounded-md bg-light-primary text-light-on-primary text-label-lg text-center">Shop Now</a>
+    </section>
+
+    <!-- Horizontally Scrollable Picked Just For You -->
+    <section class="flex flex-col gap-3">
+      <div class="flex items-center justify-between">
+        <h2 class="font-headline text-headline-lg-mobile text-light-on-surface">Picked Just For You</h2>
+        <a href="../catalogue/ProductCatalogue.html" class="text-label-md text-light-on-primary-container">See all</a>
+      </div>
+
+      <div class="flex gap-3 overflow-x-auto pb-2">
+        <article class="w-52 shrink-0 bg-light-surface rounded-lg border border-light-outline-variant shadow-sm p-3 flex flex-col justify-between gap-2">
+          <div class="flex flex-col gap-2">
+            <div class="relative h-28 rounded-md overflow-hidden bg-light-surface-container-low">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDI78FtBeRllPkKHXg1EdUQMGcA9EFDkmWQmj74KtiCOQU8Vw7gdHzjNXBUGCBH6oOIoYFWIUhYWXx0zXM4T0xKfvKTFJlaDZbpBHs9LGOJKPwL4mjc_O5w08Gu6R1M3vs1WHPf1qLz9ck15-UvGBloDzhX8KCxjS9DTZ7xkUK6QvazOdTUH1qWcu9xn9IYlQfbzZcX9WMGFA6Gr79kXDcG6qAFLf6EF5YKk6ZnvhdTJQFaYodSCuYta-xbQg" alt="Organic Greek Yogurt" class="w-full h-full object-cover" data-stitch-original-src="7293e230617d26ff===../../images/prod_greek_yogurt.jpg">
+              <span class="absolute top-1.5 left-1.5 px-2 py-0.5 rounded-full bg-warm-yellow text-on-warm-yellow text-label-sm">18% OFF</span>
+            </div>
+            <span class="px-2 py-0.5 rounded-full bg-light-secondary text-light-on-primary-container text-label-sm w-fit">AI Pick</span>
+            <h3 class="text-title-sm text-light-on-surface">Organic Greek Yogurt</h3>
+            <p class="text-body-sm text-light-on-surface-variant">Matches your dairy habit</p>
+          </div>
+          <div class="flex items-center justify-between pt-2 border-t border-light-outline-variant">
+            <span class="font-headline text-title-sm tabular-nums">$4.49</span>
+            <button type="button" class="px-2.5 py-1 rounded-md bg-light-primary text-light-on-primary text-label-sm">Add</button>
+          </div>
+        </article>
+
+        <article class="w-52 shrink-0 bg-light-surface rounded-lg border border-light-outline-variant shadow-sm p-3 flex flex-col justify-between gap-2">
+          <div class="flex flex-col gap-2">
+            <div class="relative h-28 rounded-md overflow-hidden bg-light-surface-container-low">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDIQLDEneEtzb9_E_5L_564nswj_W9tE6PctvIM-5vjZgQW_oZGVxYgR4o5rULwYRK2sjUNiW5K3c-DW01zPTVf60Fbr3qURyR6nFL4zGvgpodaGpYVXP3i8htCIZnTIttX3XP8xtKi_3-aGzdbucBdwTJaO8RX5Wmf80a9rpB9Hu04B2di1yP2dzgZkYykXk9KQ9tNgHTj22YaTTnpCzuEp01MzEA28qIUax45OsIl42MGRL9J0tRx" alt="Hass Avocados" class="w-full h-full object-cover" data-stitch-original-src="91ebbe8a2e3af293===../../images/prod_avocados.jpg">
+              <span class="absolute top-1.5 left-1.5 px-2 py-0.5 rounded-full bg-warm-yellow text-on-warm-yellow text-label-sm">15% OFF</span>
+            </div>
+            <span class="px-2 py-0.5 rounded-full bg-light-secondary text-light-on-primary-container text-label-sm w-fit">AI Pick</span>
+            <h3 class="text-title-sm text-light-on-surface">Hass Avocados</h3>
+            <p class="text-body-sm text-light-on-surface-variant">Weekly produce staple</p>
+          </div>
+          <div class="flex items-center justify-between pt-2 border-t border-light-outline-variant">
+            <span class="font-headline text-title-sm tabular-nums">$4.25</span>
+            <button type="button" class="px-2.5 py-1 rounded-md bg-light-primary text-light-on-primary text-label-sm">Add</button>
+          </div>
+        </article>
+
+        <article class="w-52 shrink-0 bg-light-surface rounded-lg border border-light-outline-variant shadow-sm p-3 flex flex-col justify-between gap-2">
+          <div class="flex flex-col gap-2">
+            <div class="relative h-28 rounded-md overflow-hidden bg-light-surface-container-low">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrD6gnGuIO5vNQNfE3siz9m92Nrt3G0U70s0DNFISJv2HjODlhdwaQDAhJO23s7BQJZ9KO0Hcgj5pR_56ONVTgg5yePDNQ_8_oPM77-IOFgUtL7xzutpxWmvplwzaMWKQtaSvrP82tmWfrBncvRzbR2Dq2o27S4NapSdy6RBN5YyfZDsGzlcQgoYwdQTvtWJY0Kq_BpnuIlkKCjBcVLv2e-46R2wFgLjwctD7afK-PhBFeb5XTRJBQ" alt="Honey Almond Granola" class="w-full h-full object-cover" data-stitch-original-src="7b3bffa85d4fd645===../../images/prod_granola.jpg">
+            </div>
+            <span class="px-2 py-0.5 rounded-full bg-light-secondary text-light-on-primary-container text-label-sm w-fit">AI Pick</span>
+            <h3 class="text-title-sm text-light-on-surface">Almond Granola</h3>
+            <p class="text-body-sm text-light-on-surface-variant">Pairs with Greek yogurt</p>
+          </div>
+          <div class="flex items-center justify-between pt-2 border-t border-light-outline-variant">
+            <span class="font-headline text-title-sm tabular-nums">$5.19</span>
+            <button type="button" class="px-2.5 py-1 rounded-md bg-light-primary text-light-on-primary text-label-sm">Add</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Mobile Frequently Bought Together -->
+    <section class="bg-light-surface rounded-xl border border-light-outline-variant p-4 shadow-sm flex flex-col gap-3">
+      <div class="flex items-center justify-between">
+        <h2 class="font-headline text-title-md text-light-on-surface">Frequently Bought Together</h2>
+        <span class="px-2 py-0.5 rounded-full bg-warm-yellow text-on-warm-yellow text-label-sm">Save $1.80</span>
+      </div>
+      <div class="flex items-center gap-2">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrCk6VVJXQc1hmGVZ2tNOPqf7b1f0aPf43rTqlcNTKRXQYtEJ1UwAVzRqmZgt5LYdO1VYsKgrNUNudaaLh0_o9iKp2hlTMZIaMzSu6J67FeYo1pGL8a3gdqP2rRYwK3g-VFU4ZM5Ex8BkRE4LTyb2TdOfsQIl-ag3ttfxhGcHsJsbiMoKcmttf8kHxYrS3ii2Bg5uP70qIoMQXuiLCWGefGow-QWfV6ZB9cTxh4MzMoEjSBLr6jOyR2n5Q" alt="Sourdough" class="w-16 h-16 rounded-md object-cover border border-light-outline-variant" data-stitch-original-src="dd853659a5a9adc0===../../images/prod_sourdough.jpg">
+        <span class="text-light-outline">+</span>
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrAt-ilkSHeBZlpwv7IbemHsWvssYQaMZGbDsYM4X0f_reqoDWseR-5D8IFlvF2SULEcXxHKwSwAhfqp0PnBBCJhKPOjUtkfTyeK90h5sv9x4_cHhPtMabK2P9uALi-HuXyZPG87YLkSCVtiWPPMnPoHX-XYt5qz6u-ocCov8NnI2Qvtx0jqXYWYvD-1JDkhjK6TxbvKJepOA2HQtGDWW_ctwSj9OBY90MqzT6WwlsIVBsZ_atdL" alt="Butter" class="w-16 h-16 rounded-md object-cover border border-light-outline-variant" data-stitch-original-src="b04340873f00f591===../../images/prod_butter.jpg">
+        <span class="text-light-outline">+</span>
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrCzhkWihk1fLUirv8ZGy_GnQtpqGuml-PVG2uoLydjX4P6UH1zFeTzu7t5rsu29QvjKRl0usJHnRKOFbugX9YMzrbOUQJt001tbQNHfoY6aICf3lNThBNluP-GqogJGs1rv_j-t_J8sYodj6DjCqdobFztkrKj3psQn1hSQIRJUl4akuAo8ahkmUCgid6nGk6ppV5r0_tfLnsy-A83_oICLn37LXOEdI-OLhLjXKGGVl8W87DjWdI7tFDUPX9U" alt="Jam" class="w-16 h-16 rounded-md object-cover border border-light-outline-variant" data-stitch-original-src="61819ff278afcb64===../../images/prod_strawberry_jam.jpg">
+      </div>
+      <div class="flex items-center justify-between pt-2 border-t border-light-outline-variant">
+        <div>
+          <span class="text-body-sm text-light-on-surface-variant">Bundle Price</span>
+          <div class="font-headline text-title-md tabular-nums">$11.98 <span class="text-body-sm text-light-outline line-through">$13.78</span></div>
+        </div>
+        <button type="button" class="px-4 py-2 rounded-md bg-light-primary text-light-on-primary text-label-md">Add All</button>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Mobile Bottom Navigation Bar -->
+  <nav aria-label="Mobile Bottom Navigation" class="fixed bottom-0 inset-x-0 z-30 bg-light-surface border-t border-light-outline-variant px-2 py-2 grid grid-cols-4 text-center">
+    <a href="../home-mobile/CustomerHomepageMobile.html" class="flex flex-col items-center gap-0.5 text-light-primary">
+      <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;">home</span>
+      <span class="text-label-sm">Home</span>
+    </a>
+    <a href="../catalogue/ProductCatalogue.html" class="flex flex-col items-center gap-0.5 text-light-on-surface-variant">
+      <span class="material-symbols-outlined text-[22px]">grid_view</span>
+      <span class="text-label-sm">Aisles</span>
+    </a>
+    <a href="../cart/ShoppingCart.html" class="flex flex-col items-center gap-0.5 text-light-on-surface-variant">
+      <span class="material-symbols-outlined text-[22px]">shopping_bag</span>
+      <span class="text-label-sm">Cart (3)</span>
+    </a>
+    <a href="../profile/CustomerProfile.html" class="flex flex-col items-center gap-0.5 text-light-on-surface-variant">
+      <span class="material-symbols-outlined text-[22px]">person</span>
+      <span class="text-label-sm">Profile</span>
+    </a>
+  </nav>
+
+
+
+</body></html>

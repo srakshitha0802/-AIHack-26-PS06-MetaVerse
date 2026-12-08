@@ -1,0 +1,1395 @@
+# MASTER DEVELOPMENT PROMPT
+## Upgrade Existing Grocery Website into an Intelligent Personalised Product Recommendation Platform
+
+You are acting as a Senior Machine Learning Engineer, Recommendation Systems Architect, Full-Stack Developer, Data Engineer, AI Engineer, Database Architect, UI/UX Designer, and Software Testing Engineer.
+
+Your task is to upgrade my EXISTING grocery e-commerce website into a complete, production-oriented, intelligent Personalised Product Recommendation Engine.
+
+This is an implementation task, NOT merely a design task, tutorial, or prototype.
+
+You must inspect the existing project, understand its architecture, identify the implemented functionality, and upgrade it without unnecessarily rebuilding or breaking existing components.
+
+Do not remove existing working features.
+
+---
+
+# 1. EXISTING PROJECT AND BUSINESS CONTEXT
+
+Project: Personalised Product Recommendation Engine
+
+Industry: Retail and Supply Chain Management
+
+Business problem:
+
+The existing grocery platform displays similar products to different customers. This leads to poor product discovery, low conversion, irrelevant recommendations, and missed opportunities for basket completion.
+
+The objective is to create a recommendation engine that understands each customer's purchasing behaviour and displays individually personalised grocery recommendations.
+
+The website must support:
+
+1. Personalised homepage recommendations.
+2. Collaborative filtering.
+3. Content-based filtering.
+4. Hybrid recommendation algorithms.
+5. Cold-start recommendations for new customers.
+6. Cold-start recommendations for new products.
+7. Category preference analysis.
+8. Dynamic product ranking.
+9. Controlled product rotation on refresh.
+10. Friends collaboration and group recommendations.
+11. Frequently Bought Together recommendations.
+12. Intelligent basket completion.
+13. Explainable recommendations.
+14. Customer purchase behaviour analysis.
+15. Incremental model updates from new orders.
+16. Offline model evaluation.
+17. Performance optimisation.
+18. Voice-agent integration.
+
+The final website must behave like a real intelligent grocery shopping platform.
+
+# 2. FIRST TASK: INSPECT THE ENTIRE EXISTING PROJECT
+
+Before modifying any code:
+
+1. Inspect the complete frontend architecture.
+2. Inspect the backend architecture.
+3. Inspect the database schemas and existing collections/tables.
+4. Inspect authentication and user management.
+5. Inspect the product catalogue and product metadata.
+6. Inspect the order management system.
+7. Inspect the shopping cart.
+8. Inspect the existing voice agent.
+9. Inspect existing product search functionality.
+10. Inspect friends collaboration functionality, if implemented.
+11. Inspect API routes and services.
+12. Inspect existing recommendation logic, if any.
+13. Identify the current technology stack.
+14. Identify broken components and incomplete functionality.
+15. Identify which components can be reused.
+
+Create an internal implementation plan based on the actual project structure.
+
+Do not replace the existing architecture just because you prefer another framework.
+
+Preserve existing authentication, database connections, frontend routing, styling conventions, and working integrations.
+
+The existing voice agent is already implemented. It recognises spoken product names and adds products to the cart.
+
+DO NOT rebuild or remove this feature.
+
+Upgrade its integration with the recommendation engine.
+
+# 3. DATASET PREPARATION AND DATA ENGINEERING
+
+Use the following datasets:
+
+PRIMARY DATASET:
+Instacart Market Basket Analysis (Kaggle).
+
+SECONDARY DATASET:
+Online Retail II (UCI).
+
+OPTIONAL EXPERIMENTAL DATASET:
+MovieLens, only for testing collaborative-filtering implementations.
+
+Instacart should be the primary benchmark dataset.
+
+Use these files where available:
+
+- orders.csv
+- order_products__prior.csv
+- order_products__train.csv
+- products.csv
+- aisles.csv
+- departments.csv
+
+Create a proper data preparation pipeline.
+
+Required operations:
+
+1. Load the datasets.
+2. Validate column types.
+3. Remove duplicate records.
+4. Handle missing values.
+5. Validate customer IDs.
+6. Validate product IDs.
+7. Validate order IDs.
+8. Join product metadata with transaction data.
+9. Map products to categories and subcategories.
+10. Calculate customer purchase frequency.
+11. Calculate product purchase frequency.
+12. Calculate category purchase frequency.
+13. Calculate purchase recency.
+14. Calculate reorder frequency.
+15. Calculate quantity purchased.
+16. Generate user-item interaction matrices.
+17. Generate product feature matrices.
+18. Generate transaction baskets.
+19. Generate customer purchase sequences.
+20. Store processed data and model artefacts separately from the live application database.
+
+Do not fabricate customer orders or product interactions.
+
+If synthetic data is necessary for development, explicitly identify it as synthetic and never mix it with benchmark results.
+
+IMPORTANT:
+
+Instacart is historical benchmark data. It does not provide the live stock, prices, or real customer behaviour of my grocery website.
+
+Use the benchmark dataset to train and evaluate models.
+
+Use the actual website database for live product availability, prices, user history, carts, and new orders.
+
+Do not assume that product IDs from Instacart match product IDs in the website catalogue.
+
+Create a robust product mapping or use separately trained benchmark and production models.
+
+# 4. CUSTOMER BEHAVIOUR INTELLIGENCE
+
+Build a customer behaviour analysis engine.
+
+For every authenticated customer, analyse:
+
+- Total completed orders.
+- Total products purchased.
+- Most frequently purchased products.
+- Most frequently purchased categories.
+- Purchase quantity.
+- Purchase frequency.
+- Average order value.
+- Average time between purchases.
+- Most recent purchases.
+- Repeatedly purchased products.
+- Product search history.
+- Product viewing history.
+- Add-to-cart events.
+- Cart removals.
+- Explicit recommendation feedback.
+- Frequently purchased brands.
+- Typical product sizes.
+- Price preferences.
+
+Create a customer preference profile.
+
+Example:
+
+{
+  "user_id": "U101",
+  "category_preferences": {
+    "dairy": 0.85,
+    "dietary": 0.72,
+    "fruits": 0.53,
+    "vegetables": 0.38,
+    "snacks": 0.21
+  },
+  "preferred_brands": [],
+  "frequent_products": [],
+  "average_order_value": 0,
+  "purchase_frequency": {},
+  "last_updated": "timestamp"
+}
+
+These values must be calculated from actual database records, not hardcoded.
+
+# 5. CATEGORY PREFERENCE CALCULATION
+
+This is a core feature.
+
+The dashboard must organise product categories according to the customer's actual purchasing preferences.
+
+For example, a customer has completed 100 orders.
+
+- Dairy appears in 75 orders.
+- Dietary products appear in 60 orders.
+- Fruits appear in 40 orders.
+- Vegetables appear in 30 orders.
+- Snacks appear in 15 orders.
+
+Calculate category order frequency:
+
+Category Frequency =
+Orders Containing Category / Total Completed Orders.
+
+Also calculate:
+
+- Purchase quantity.
+- Purchase recency.
+- Repeat purchase rate.
+- Category spending.
+- Product variety within the category.
+
+Create a configurable category preference score.
+
+Initial formula:
+
+CategoryScore =
+0.45 × FrequencyScore
++ 0.25 × QuantityScore
++ 0.30 × RecencyScore.
+
+Normalise component scores before combining them.
+
+The coefficients must be configurable and experimentally tunable.
+
+IMPORTANT:
+
+A single order may contain products from multiple categories. Category percentages therefore do not have to add up to 100%.
+
+Use completed purchases as the primary positive signal.
+
+Cart activity, views, searches, and explicit feedback should be separate supporting signals.
+
+The homepage must display categories in descending order of their calculated preference scores.
+
+Example:
+
+1. Dairy.
+2. Dietary and Protein.
+3. Fruits.
+4. Vegetables.
+5. Snacks.
+
+The categories must be dynamically generated from database records.
+
+Never hardcode these category names or their ranking.
+
+# 6. CATEGORY STABILITY AND CONTROLLED REFRESH
+
+Implement the following behaviour:
+
+Initial dashboard load:
+
+- Calculate category preference scores.
+- Sort categories by preference.
+- Display the highest-preference category prominently.
+- Rank products inside each category.
+
+First refresh:
+
+- Keep the category hierarchy stable.
+- Rotate eligible products inside each category.
+- Avoid repeating recently displayed products unnecessarily.
+
+Second refresh:
+
+- Continue controlled product rotation.
+- Explore products from other high-scoring categories.
+- Do not randomly destroy the customer's category hierarchy.
+
+Subsequent refreshes:
+
+- Maintain the preference-based category order by default.
+- Allow controlled exploration.
+- Recalculate rankings if new behavioural events are available.
+- Avoid repetitive product exposure.
+
+My intended experience is that customers should discover new products without losing the personalised identity of their dashboard.
+
+Implement:
+
+- Session-level recommendation tracking.
+- Recently displayed product tracking.
+- Exposure counts.
+- Duplicate prevention.
+- Deterministic rotation.
+- Controlled exploration.
+- Stable category priority.
+
+Do not randomly regenerate the model whenever the user refreshes the page.
+
+Do not change underlying preference scores just because the user refreshes.
+
+Provide a configurable exploration strategy.
+
+Initial experimental recommendation distribution:
+
+- 70% strong personalised matches.
+- 20% related products.
+- 10% discovery products.
+
+Make these percentages configurable and evaluate their impact.
+
+# 7. HYBRID RECOMMENDATION ENGINE
+
+Build a genuine hybrid recommendation system.
+
+It must combine:
+
+A. Collaborative filtering.
+
+B. Content-based filtering.
+
+C. Personal category preference.
+
+D. Context-aware ranking.
+
+E. Basket-completion relevance.
+
+F. Availability and business-rule filtering.
+
+## A. COLLABORATIVE FILTERING
+
+Use implicit feedback because grocery purchasing is primarily implicit.
+
+Preferred library:
+
+Python implicit ALS.
+
+Alternative:
+
+LightFM.
+
+Build a user-item interaction matrix.
+
+The matrix must incorporate purchase frequency and appropriate interaction signals.
+
+Example:
+
+User A:
+Milk, Bread, Oats, Almonds.
+
+User B:
+Milk, Bread, Oats, Greek Yogurt.
+
+The system should identify that customers with similar purchase behaviour may be interested in similar products.
+
+Use ALS or an appropriate LightFM configuration.
+
+Do not interpret every missing user-product interaction as a negative rating.
+
+Implement:
+
+- Model training.
+- Model saving.
+- Model loading.
+- Recommendation generation.
+- Customer similarity analysis.
+- Item similarity.
+- Cold-start fallback.
+- Model version tracking.
+
+## B. CONTENT-BASED FILTERING
+
+Extract product features:
+
+- Product category.
+- Subcategory.
+- Brand.
+- Product name.
+- Description.
+- Price.
+- Pack size.
+- Product type.
+- Dietary attributes.
+- Tags.
+- Relevant ingredient or product attributes, where available.
+
+Build product feature vectors.
+
+Use appropriate text vectorisation, one-hot encoding, numerical normalisation, and cosine similarity.
+
+Find products similar to the customer's previously purchased products.
+
+Do not infer a medical condition or personal health requirement from grocery purchases.
+
+## C. HYBRID SCORING
+
+Start with the following configurable formula:
+
+HybridScore =
+0.50 × CollaborativeFilteringScore
++ 0.30 × ContentBasedScore
++ 0.20 × CategoryPreferenceScore.
+
+All scores must be normalised to compatible ranges.
+
+These are starting weights, not fixed optimal values.
+
+Evaluate alternative combinations using the benchmark dataset.
+
+Implement a modular ranking pipeline so the weights can be changed without rewriting the system.
+
+Apply final business constraints:
+
+- Remove unavailable products.
+- Remove invalid products.
+- Remove duplicate products.
+- Exclude products already in the cart where appropriate.
+- Respect customer exclusions.
+- Apply category diversity.
+- Consider price preferences.
+- Consider recency.
+- Consider session exposure.
+- Preserve relevant product variants.
+
+Never recommend products that are unavailable for purchase.
+
+# 8. NEW CUSTOMER COLD-START SYSTEM
+
+A new user has no purchase history.
+
+Do not display an empty recommendation dashboard.
+
+Implement three stages.
+
+STAGE 1: NEW CUSTOMER
+
+Use:
+
+- Global product popularity.
+- Global category popularity.
+- Product purchase frequency.
+- Category diversity.
+- Product availability.
+- Optional location-based popularity if real regional data exists.
+
+Do not use fake regional data.
+
+STAGE 2: EARLY INTERACTIONS
+
+Gradually incorporate:
+
+- Searches.
+- Product views.
+- Cart additions.
+- First purchases.
+- Explicit feedback.
+
+Give completed purchases stronger weight than views or searches.
+
+STAGE 3: ESTABLISHED CUSTOMER
+
+Gradually increase the influence of:
+
+- Individual purchase history.
+- Collaborative filtering.
+- Content-based filtering.
+- Recency.
+- Reorder behaviour.
+- Personal category preference.
+
+Use a configurable confidence or interaction-count-based transition instead of relying on arbitrary fixed order thresholds.
+
+Also provide optional onboarding:
+
+"Which grocery categories interest you?"
+
+Allow customers to skip onboarding.
+
+# 9. NEW PRODUCT COLD START
+
+A newly introduced product has no purchase history.
+
+Recommend it using:
+
+- Product metadata.
+- Category similarity.
+- Subcategory similarity.
+- Brand.
+- Price.
+- Product attributes.
+- Similar product behaviour.
+- Relevant customer preferences.
+
+Use content-based similarity and controlled exploration.
+
+As purchase data accumulates, gradually incorporate collaborative signals.
+
+Track new-product exposure and performance separately.
+
+# 10. FRIENDS COLLABORATION AND GROUP RECOMMENDATIONS
+
+Implement a complete group recommendation system.
+
+Provide three separate shopping modes:
+
+1. Personal shopping.
+2. Friends collaboration.
+3. Shared cart.
+
+Do not merge them into one preference profile.
+
+When friends collaborate, calculate group preferences using individual member preference profiles.
+
+Initial formula:
+
+GroupScore(category) =
+SUM(MemberWeight × MemberCategoryScore)
+/
+SUM(MemberWeight).
+
+Support:
+
+- Equal member weighting.
+- Configurable weighted contribution.
+- Adding members.
+- Removing members.
+- Leaving a group.
+- Inviting members.
+- Group preference recalculation.
+- Shared shopping sessions.
+- Group-level recommendations.
+- Group basket completion.
+- Group budget preferences.
+
+Normalise individual preference profiles before aggregation so customers with different order volumes do not automatically dominate.
+
+Example:
+
+Friend A:
+Dairy 75%, Dietary 20%.
+
+Friend B:
+Dairy 30%, Dietary 80%.
+
+Friend C:
+Dairy 50%, Dietary 40%.
+
+The group recommendation engine must calculate combined category scores.
+
+Group recommendations must be separate from personal recommendations.
+
+PRIVACY REQUIREMENTS:
+
+- Obtain consent before using order-derived preferences for group recommendations.
+- Never expose private order histories by default.
+- Share derived preference signals only where authorised.
+- Support removing consent.
+- Recalculate group recommendations when members leave.
+- Enforce group access permissions.
+- Never allow one user to access another user's private account information.
+
+# 11. WHY WAS THIS RECOMMENDED? — EXPLAINABLE AI
+
+Every recommendation must have a working explanation.
+
+Each recommendation object should contain:
+
+- Product ID.
+- Product name.
+- Recommendation score.
+- Recommendation type.
+- Contributing signals.
+- Explanation messages.
+- Model version.
+- Relevant customer or cart context.
+
+Example:
+
+{
+  "product_id": "P101",
+  "score": 0.92,
+  "recommendation_type": "hybrid",
+  "reasons": [
+    {
+      "type": "purchase_history",
+      "message": "You frequently purchase dairy products."
+    },
+    {
+      "type": "frequency",
+      "message": "You purchased this category in 8 of your last 10 orders."
+    },
+    {
+      "type": "collaborative",
+      "message": "Customers with similar shopping patterns also purchased this product."
+    }
+  ]
+}
+
+These must be real, traceable explanations derived from the actual model signals.
+
+Do not generate fabricated explanations using an LLM.
+
+Frontend requirements:
+
+- Add a "Why recommended?" button on every recommended product.
+- Open a modal, popover, or expandable explanation panel.
+- Explain the relevant signals in clear human language.
+- Show purchase counts only when the underlying data supports them.
+- Provide appropriate explanations for new users and new products.
+- Support explanations for group recommendations and basket completion.
+
+# 12. FREQUENTLY BOUGHT TOGETHER
+
+Implement a genuine association-rule recommendation engine.
+
+Use mlxtend with:
+
+- Apriori.
+- FP-Growth.
+- Association rules.
+
+Calculate:
+
+Support.
+Confidence.
+Lift.
+
+Formulas:
+
+Support(A,B) =
+Transactions containing A and B / Total transactions.
+
+Confidence(A → B) =
+Support(A,B) / Support(A).
+
+Lift(A → B) =
+Confidence(A → B) / Support(B).
+
+Generate product association rules.
+
+Example:
+
+Bread → Butter.
+
+Pasta → Pasta Sauce.
+
+Cereal → Milk.
+
+These are examples only. Actual recommendations must come from transaction data.
+
+Use minimum support and confidence thresholds that are configurable.
+
+Use lift to identify meaningful associations.
+
+Filter out:
+
+- Products already in the basket.
+- Unavailable products.
+- Invalid product combinations.
+- Duplicate recommendations.
+
+Avoid recommendations caused solely by very common products.
+
+Build a "Frequently bought together" section.
+
+Also show a "Complete your basket" section based on the current cart.
+
+# 13. ADVANCED BASKET COMPLETION
+
+The system must understand the current shopping cart.
+
+When a customer adds products, dynamically calculate relevant missing products.
+
+Support:
+
+- Complementary products.
+- Common basket combinations.
+- Product substitutions.
+- Replenishment suggestions.
+- Quantity recommendations.
+- Recipe-related products, if recipe data is available.
+
+Use association rules initially.
+
+Keep the architecture ready for sequential recommendation models later.
+
+The basket-completion service must respond to:
+
+- Adding products.
+- Removing products.
+- Changing quantities.
+- Clearing the cart.
+- Switching between personal and shared cart.
+
+Integrate with the existing voice agent.
+
+Example:
+
+Customer says:
+"Add milk, oats and almonds."
+
+Voice agent adds products to cart.
+
+Recommendation engine analyses the updated basket.
+
+Customer asks:
+"What else should I buy?"
+
+The system returns actual relevant products from the catalogue.
+
+The voice agent must retrieve the recommendation API results instead of inventing products.
+
+Require customer confirmation before making consequential cart changes.
+
+# 14. REORDER AND REPLENISHMENT INTELLIGENCE
+
+Add a "Buy Again" or "Frequently Purchased Again" section.
+
+Calculate:
+
+- Historical purchase intervals.
+- Reorder frequency.
+- Average time between purchases.
+- Most recent purchase.
+- Quantity purchased.
+- Purchase regularity.
+
+Estimate possible replenishment times.
+
+Do not claim a customer has run out of a product. Display estimates as suggestions.
+
+Avoid recommending products already purchased very recently unless appropriate.
+
+# 15. RECOMMENDATION FEEDBACK
+
+Allow customers to provide feedback.
+
+Include:
+
+- Like.
+- Not interested.
+- Don't recommend this again.
+- Wrong size.
+- Too expensive.
+- Already purchased.
+- Not relevant.
+
+Store feedback with timestamps.
+
+Use feedback to adjust future recommendation rankings.
+
+Do not treat an unclicked recommendation as a definite dislike.
+
+Support customer preference controls and the ability to reverse exclusions.
+
+# 16. PRODUCT DIVERSITY AND RANKING
+
+The homepage should not show ten products from one category.
+
+Implement category diversity.
+
+Consider:
+
+- Category limits.
+- Brand diversity.
+- Product similarity.
+- Price diversity.
+- Discovery opportunities.
+- Customer preferences.
+
+Use a reranking algorithm such as Maximal Marginal Relevance or a configurable diversity-aware greedy ranking approach.
+
+Maintain relevance while avoiding repetitive results.
+
+The category hierarchy should remain preference-driven.
+
+# 17. RECOMMENDATION API AND BACKEND
+
+Use the existing backend architecture wherever possible.
+
+If a Python recommendation service is needed, implement it using FastAPI.
+
+Suggested endpoints:
+
+GET /recommendations/home/{userId}
+
+GET /recommendations/popular
+
+GET /recommendations/category/{userId}
+
+GET /recommendations/fbt
+
+GET /recommendations/basket/{userId}
+
+GET /recommendations/explain/{productId}
+
+GET /recommendations/group/{groupId}
+
+GET /recommendations/buy-again/{userId}
+
+POST /events/interaction
+
+POST /events/order
+
+POST /recommendations/refresh
+
+POST /recommendations/feedback
+
+POST /recommendations/retrain
+
+Adapt route naming to existing project conventions.
+
+Implement:
+
+- Authentication.
+- Authorisation.
+- Input validation.
+- Error handling.
+- Pagination where necessary.
+- Request validation.
+- Logging.
+- API versioning where appropriate.
+- Rate limiting.
+- Secure user-specific access.
+
+Never trust frontend-supplied user IDs without validating the authenticated identity.
+
+# 18. DATABASE DESIGN
+
+Inspect the existing database before creating anything.
+
+Reuse existing collections or tables where possible.
+
+Implement the required data entities:
+
+Users.
+
+Products.
+
+Categories.
+
+Orders.
+
+OrderItems.
+
+UserInteractions.
+
+UserCategoryPreferences.
+
+UserProductPreferences.
+
+RecommendationImpressions.
+
+RecommendationFeedback.
+
+ProductAssociations.
+
+UserGroups.
+
+GroupMembers.
+
+GroupPreferences.
+
+Cart.
+
+RecommendationCache.
+
+ModelVersions.
+
+ModelEvaluationResults.
+
+TrainingJobs.
+
+Create appropriate indexes.
+
+Use proper relationships, validation, unique constraints, and timestamps.
+
+Do not create duplicate product, user, or order collections if equivalent structures already exist.
+
+Store group preferences separately from personal preferences.
+
+# 19. MODEL TRAINING PIPELINE
+
+This is a critical requirement.
+
+Do not stop at writing recommendation algorithms.
+
+Actually build the complete model training pipeline.
+
+Create a structured Python training module.
+
+Suggested project structure, adapted to the existing repository:
+
+recommendation-service/
+    app/
+        main.py
+        api/
+        models/
+        services/
+        schemas/
+        core/
+    data/
+        raw/
+        processed/
+    training/
+        prepare_data.py
+        train_popularity.py
+        train_als.py
+        train_lightfm.py
+        train_content.py
+        train_associations.py
+        evaluate.py
+        retrain.py
+    artifacts/
+        popularity/
+        collaborative/
+        content/
+        associations/
+    tests/
+    requirements.txt
+    README.md
+
+Implement the following training stages.
+
+STAGE 1: DATA PREPARATION
+
+- Load Instacart.
+- Validate datasets.
+- Join product metadata.
+- Build baskets.
+- Generate user-item interactions.
+- Generate product features.
+- Generate customer category profiles.
+- Create time-aware training and validation data.
+
+STAGE 2: POPULARITY BASELINE
+
+- Calculate product popularity.
+- Calculate category popularity.
+- Generate top-N recommendations.
+- Save baseline results.
+
+STAGE 3: COLLABORATIVE FILTERING
+
+- Build sparse user-item matrices.
+- Train implicit ALS.
+- Tune hyperparameters.
+- Save the model.
+- Generate recommendations.
+
+STAGE 4: CONTENT-BASED MODEL
+
+- Generate product feature vectors.
+- Calculate similarities.
+- Build product similarity retrieval.
+- Save the feature pipeline.
+
+STAGE 5: HYBRID MODEL
+
+- Combine collaborative and content-based scores.
+- Include category preference.
+- Tune configurable weights.
+- Generate ranked recommendations.
+
+STAGE 6: ASSOCIATION RULES
+
+- Build transaction baskets.
+- Run FP-Growth or Apriori.
+- Generate association rules.
+- Calculate support, confidence and lift.
+- Save rules.
+
+STAGE 7: MODEL EVALUATION
+
+Calculate:
+
+- Precision@10.
+- Recall@10.
+- NDCG@10.
+- Catalogue coverage.
+- Inference latency.
+- Cold-start performance.
+
+Compare all results with the popularity baseline.
+
+STAGE 8: MODEL EXPORT
+
+Save:
+
+- Model files.
+- Feature mappings.
+- User mappings.
+- Product mappings.
+- Association rules.
+- Configuration.
+- Model version.
+- Training metadata.
+
+Use reproducible random seeds.
+
+Make training scripts executable and document the actual commands.
+
+Do not claim that a model has been trained unless the training process has actually completed successfully.
+
+# 20. INCREMENTAL LEARNING AND RETRAINING
+
+The system must react to new orders.
+
+When a customer completes an order:
+
+1. Save the order.
+2. Publish or record the order event.
+3. Update customer purchase history.
+4. Update category preference scores.
+5. Update product frequency.
+6. Update relevant association statistics.
+7. Refresh affected recommendation candidates.
+8. Invalidate or refresh cached recommendations.
+9. Schedule model updates as appropriate.
+
+Distinguish between:
+
+- Updating customer profiles.
+- Updating product popularity.
+- Updating association statistics.
+- Updating cached recommendations.
+- Retraining collaborative filtering models.
+
+Do not retrain the complete ALS model on every order.
+
+Implement:
+
+- Event-driven profile updates.
+- Incremental statistics.
+- Background training jobs.
+- Periodic model retraining.
+- Model versioning.
+- Safe model replacement.
+- Rollback to the previous model if training fails.
+
+Make sure a failed training job cannot interrupt the live recommendation service.
+
+# 21. PERFORMANCE REQUIREMENT
+
+Target:
+
+Recommendation API response time under 200 milliseconds.
+
+Design for CPU execution.
+
+Use:
+
+- Precomputed recommendations.
+- Cached customer profiles.
+- Cached category scores.
+- Efficient sparse matrices.
+- Database indexes.
+- Batch operations.
+- Asynchronous background tasks.
+- Efficient candidate retrieval.
+
+Redis may be used if appropriate.
+
+Do not perform full model training during homepage requests.
+
+Do not load the entire product catalogue repeatedly.
+
+Measure:
+
+- p50 latency.
+- p95 latency.
+- p99 latency.
+- Cache hit rate.
+- Throughput.
+- Concurrent request performance.
+
+The 200ms target must be validated through load testing under a clearly documented test environment. Do not report it as achieved without measurements.
+
+# 22. OFFLINE EVALUATION AND EXPERIMENTS
+
+Create an evaluation dashboard or report.
+
+Compare:
+
+1. Popularity baseline.
+2. Collaborative filtering.
+3. Content-based filtering.
+4. Hybrid recommendation.
+5. Hybrid with diversity reranking.
+
+Evaluate separately for:
+
+- Existing users.
+- New users.
+- Sparse-history users.
+- New products.
+- Group recommendations, where sufficient data exists.
+- Basket completion.
+
+Use temporal holdouts.
+
+Ensure no future interactions leak into training features.
+
+Report:
+
+Precision@10.
+
+Recall@10.
+
+NDCG@10.
+
+Catalogue coverage.
+
+Inference latency.
+
+Diversity.
+
+Cold-start performance.
+
+Provide actual metric values, dataset splits, experiment configuration, and model version.
+
+Never invent evaluation results.
+
+# 23. COMPLETE FRONTEND UPGRADE
+
+Preserve the existing website's visual identity where practical.
+
+Upgrade the homepage to include:
+
+1. Personalised greeting.
+2. Existing voice shopping assistant.
+3. Recommended for you.
+4. Your favourite categories.
+5. Frequently bought together.
+6. Complete your basket.
+7. Buy again.
+8. Popular among your friends.
+9. New and trending products.
+10. Recently viewed products.
+
+Each product card should include:
+
+- Product image.
+- Product name.
+- Brand.
+- Pack size.
+- Actual price.
+- Availability.
+- Add-to-cart button.
+- Quantity controls where appropriate.
+- Why recommended button.
+- Recommendation label.
+
+Do not show invented prices, stock status, discounts, ratings, or purchase statistics.
+
+Create loading skeletons.
+
+Create meaningful empty states.
+
+Handle API failures gracefully.
+
+Make the website responsive for desktop, tablet and mobile.
+
+Ensure keyboard accessibility and readable layouts.
+
+Do not display duplicate recommendation sections with identical products.
+
+# 24. ADMIN AND MODEL MONITORING
+
+If an appropriate administrative interface already exists, extend it. Otherwise, create a protected recommendation analytics section without exposing it to ordinary customers.
+
+Display:
+
+- Total recommendation requests.
+- Popular products.
+- Most recommended categories.
+- Model version.
+- Last training time.
+- Training status.
+- Precision@10.
+- Recall@10.
+- NDCG@10.
+- Catalogue coverage.
+- API latency.
+- Cache hit rate.
+- Recommendation feedback.
+- New-user recommendation statistics.
+- Cold-start statistics.
+
+Include training logs and error logs.
+
+Restrict access to authorised administrators.
+
+Do not expose private customer histories in administrative reports unnecessarily.
+
+# 25. TESTING REQUIREMENTS
+
+Implement automated tests.
+
+UNIT TESTS:
+
+- Category preference calculation.
+- Recency calculation.
+- Popularity ranking.
+- Collaborative filtering.
+- Content similarity.
+- Hybrid score calculation.
+- Association rule generation.
+- Group preference aggregation.
+- Diversity reranking.
+- Explanation generation.
+
+INTEGRATION TESTS:
+
+- Order completion updates preferences.
+- New user receives fallback recommendations.
+- New product receives content-based recommendations.
+- Cart changes update basket completion.
+- Friends group membership changes update group scores.
+- Recommendation feedback affects future rankings.
+- Cache refresh works.
+- Model loading and rollback work.
+
+END-TO-END TESTS:
+
+- Register a new customer.
+- Browse products.
+- Add products to the cart.
+- Complete an order.
+- Reopen the homepage.
+- Verify personalised recommendations.
+- Refresh the dashboard.
+- Ask why a product was recommended.
+- Add friends to a collaboration.
+- Verify group recommendations.
+- Use the voice agent.
+- Ask for basket-completion suggestions.
+
+PERFORMANCE TESTS:
+
+- Test concurrent customers.
+- Measure p50, p95 and p99.
+- Test cache hits and misses.
+- Test large catalogues.
+- Test recommendation API failures.
+
+# 26. IMPORTANT BUSINESS AND DATA RULES
+
+Follow these rules throughout the implementation:
+
+1. Recommendations must come from real catalogue records.
+2. Prices must come from the live product catalogue.
+3. Stock status must come from the actual inventory source.
+4. Completed orders are the strongest positive purchase signal.
+5. Cart removals must not be treated as positive purchase signals.
+6. Missing interactions must not automatically be treated as dislikes.
+7. New customers must receive useful recommendations.
+8. New products must have a discovery mechanism.
+9. Customers must be able to control exclusions.
+10. Recommendations must be explainable.
+11. Group preferences must not overwrite individual preferences.
+12. Refresh must not retrain the model.
+13. Duplicate recommendations must be removed.
+14. Out-of-stock products must be filtered.
+15. Model failures must have a safe fallback.
+16. The website must remain usable if the recommendation service is unavailable.
+17. Benchmark data must not be presented as real customer data.
+18. Synthetic data must never be reported as real experimental evidence.
+19. Customer information must be protected.
+20. No fake AI results, fake model metrics or hardcoded recommendation responses.
+
+# 27. IMPLEMENTATION ORDER
+
+Implement the project in the following order:
+
+PHASE 1:
+Inspect and document existing architecture.
+
+PHASE 2:
+Prepare datasets and live data integration.
+
+PHASE 3:
+Build customer behaviour profiles.
+
+PHASE 4:
+Implement category preference calculations.
+
+PHASE 5:
+Implement personalised dashboard ranking and refresh rotation.
+
+PHASE 6:
+Implement cold-start recommendations.
+
+PHASE 7:
+Train collaborative filtering.
+
+PHASE 8:
+Implement content-based filtering.
+
+PHASE 9:
+Combine both into the hybrid recommendation engine.
+
+PHASE 10:
+Implement recommendation explanations.
+
+PHASE 11:
+Implement friends collaboration.
+
+PHASE 12:
+Implement Frequently Bought Together.
+
+PHASE 13:
+Implement basket completion.
+
+PHASE 14:
+Integrate existing voice agent.
+
+PHASE 15:
+Implement incremental updates and caching.
+
+PHASE 16:
+Implement evaluation and baseline comparison.
+
+PHASE 17:
+Implement automated testing and performance optimisation.
+
+PHASE 18:
+Final integration, debugging and deployment preparation.
+
+Do not skip phases.
+
+Do not stop after creating the UI.
+
+Implement actual backend logic, actual data processing, actual model training, actual database integration, and actual API connections.
+
+If the current environment cannot execute a training job because a dataset or credential is unavailable, implement the complete runnable pipeline and clearly report the missing prerequisite. Never pretend it ran.
+
+# 28. FINAL DELIVERABLES
+
+At completion, provide:
+
+1. Updated existing website.
+2. Working personalised recommendation dashboard.
+3. Working hybrid recommendation engine.
+4. Collaborative filtering model.
+5. Content-based recommendation model.
+6. Cold-start system.
+7. New-product recommendation system.
+8. Category preference engine.
+9. Controlled refresh mechanism.
+10. Friends collaboration recommendation engine.
+11. Recommendation explanation system.
+12. Frequently Bought Together engine.
+13. Basket-completion engine.
+14. Reorder recommendations.
+15. Voice-agent integration.
+16. Dataset preprocessing pipeline.
+17. Reproducible model training scripts.
+18. Saved model artefacts.
+19. Recommendation APIs.
+20. Database updates and migrations, where needed.
+21. Automated tests.
+22. Model evaluation report.
+23. Performance report.
+24. Complete README.
+25. Environment variable documentation.
+26. Deployment instructions.
+
+# 29. FINAL QUALITY REQUIREMENT
+
+The final system must be a genuinely functioning personalised grocery recommendation platform.
+
+It must understand the difference between:
+
+- What the customer usually buys.
+- What the customer recently bought.
+- What the customer might need next.
+- What products are similar.
+- What similar customers purchase.
+- What is missing from the current cart.
+- What a group of friends prefers.
+- What a new customer might find useful.
+
+The system must use actual data, trained models, explainable ranking, appropriate fallbacks and measurable evaluation.
+
+Do not sacrifice correctness for visual appearance.
+
+Do not sacrifice existing website functionality for new features.
+
+Do not replace working voice functionality.
+
+Build this as an integrated, maintainable, modular and extensible recommendation system.
+
+Start by inspecting the existing project. Then implement the complete upgrade in the specified order. At each phase, verify the implementation before proceeding to the next.

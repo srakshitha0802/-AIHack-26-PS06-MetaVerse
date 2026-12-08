@@ -1,0 +1,1965 @@
+{
+  "model_type": "association_rules_fpgrowth",
+  "version_id": "v2.0.0_freshcart",
+  "trained_at": "2026-12-08T17:52:01.514103+00:00",
+  "dataset_source": "freshcart_catalogue_export",
+  "is_synthetic_dev": false,
+  "total_baskets": 20,
+  "thresholds": {
+    "min_support": 0.02,
+    "min_confidence": 0.2,
+    "min_lift": 1.05
+  },
+  "rules": [
+    {
+      "antecedents": [
+        "granola"
+      ],
+      "consequents": [
+        "greek-yogurt"
+      ],
+      "consequent_names": {
+        "greek-yogurt": "Organic Strained Greek Yogurt"
+      },
+      "support": 0.2,
+      "confidence": 1.0,
+      "lift": 4.0,
+      "co_occurrence_count": 4
+    },
+    {
+      "antecedents": [
+        "whole-wheat-bread"
+      ],
+      "consequents": [
+        "toned-milk"
+      ],
+      "consequent_names": {
+        "toned-milk": "Meadowbrook Fresh Toned Milk"
+      },
+      "support": 0.2,
+      "confidence": 1.0,
+      "lift": 4.0,
+      "co_occurrence_count": 4
+    },
+    {
+      "antecedents": [
+        "strawberries"
+      ],
+      "consequents": [
+        "greek-yogurt"
+      ],
+      "consequent_names": {
+        "greek-yogurt": "Organic Strained Greek Yogurt"
+      },
+      "support": 0.15,
+      "confidence": 1.0,
+      "lift": 4.0,
+      "co_occurrence_count": 3
+    },
+    {
+      "antecedents": [
+        "tomatoes"
+      ],
+      "consequents": [
+        "spinach"
+      ],
+      "consequent_names": {
+        "spinach": "Organic Baby Spinach"
+      },
+      "support": 0.1,
+      "confidence": 1.0,
+      "lift": 6.6667,
+      "co_occurrence_count": 2
+    },
+    {
+      "antecedents": [
+        "roasted-almonds"
+      ],
+      "consequents": [
+        "apples"
+      ],
+      "consequent_names": {
+        "apples": "Royal Gala Apples"
+      },
+      "support": 0.1,
+      "confidence": 1.0,
+      "lift": 5.0,
+      "co_occurrence_count": 2
+    },
+    {
+      "antecedents": [
+        "aloe-handwash"
+      ],
+      "consequents": [
+        "dish-soap"
+      ],
+      "consequent_names": {
+        "dish-soap": "Botanical Citrus Dish Wash Gel"
+      },
+      "support": 0.1,
+      "confidence": 1.0,
+      "lift": 10.0,
+      "co_occurrence_count": 2
+    },
+    {
+      "antecedents": [
+        "dish-soap"
+      ],
+      "consequents": [
+        "aloe-handwash"
+      ],
+      "consequent_names": {
+        "aloe-handwash": "Organic Aloe & Tea Tree Hand Wash"
+      },
+      "support": 0.1,
+      "confidence": 1.0,
+      "lift": 10.0,
+      "co_occurrence_count": 2
+    },
+    {
+      "antecedents": [
+        "aloe-handwash"
+      ],
+      "consequents": [
+        "laundry-liquid"
+      ],
+      "consequent_names": {
+        "laundry-liquid": "Plant-Based Eco Laundry Liquid"
+      },
+      "support": 0.1,
+      "confidence": 1.0,
+      "lift": 10.0,
+      "co_occurrence_count": 2
+    },
+    {
+      "antecedents": [
+        "laundry-liquid"
+      ],
+      "consequents": [
+        "aloe-handwash"
+      ],
+      "consequent_names": {
+        "aloe-handwash": "Organic Aloe & Tea Tree Hand Wash"
+      },
+      "support": 0.1,
+      "confidence": 1.0,
+      "lift": 10.0,
+      "co_occurrence_count": 2
+    },
+    {
+      "antecedents": [
+        "dish-soap"
+      ],
+      "consequents": [
+        "laundry-liquid"
+      ],
+      "consequent_names": {
+        "laundry-liquid": "Plant-Based Eco Laundry Liquid"
+      },
+      "support": 0.1,
+      "confidence": 1.0,
+      "lift": 10.0,
+      "co_occurrence_count": 2
+    },
+    {
+      "antecedents": [
+        "laundry-liquid"
+      ],
+      "consequents": [
+        "dish-soap"
+      ],
+      "consequent_names": {
+        "dish-soap": "Botanical Citrus Dish Wash Gel"
+      },
+      "support": 0.1,
+      "confidence": 1.0,
+      "lift": 10.0,
+      "co_occurrence_count": 2
+    },
+    {
+      "antecedents": [
+        "full-cream-milk"
+      ],
+      "consequents": [
+        "paneer"
+      ],
+      "consequent_names": {
+        "paneer": "Fresh Malai Organic Paneer"
+      },
+      "support": 0.05,
+      "confidence": 1.0,
+      "lift": 10.0,
+      "co_occurrence_count": 1
+    },
+    {
+      "antecedents": [
+        "full-cream-milk"
+      ],
+      "consequents": [
+        "spinach"
+      ],
+      "consequent_names": {
+        "spinach": "Organic Baby Spinach"
+      },
+      "support": 0.05,
+      "confidence": 1.0,
+      "lift": 6.6667,
+      "co_occurrence_count": 1
+    },
+    {
+      "antecedents": [
+        "full-cream-milk"
+      ],
+      "consequents": [
+        "tomatoes"
+      ],
+      "consequent_names": {
+        "tomatoes": "Heirloom Cherry Tomatoes"
+      },
+      "support": 0.05,
+      "confidence": 1.0,
+      "lift": 10.0,
+      "co_occurrence_count": 1
+    },
+    {
+      "antecedents": [
+        "oat-body-lotion"
+      ],
+      "consequents": [
+        "aloe-handwash"
+      ],
+      "consequent_names": {
+        "aloe-handwash": "Organic Aloe & Tea Tree Hand Wash"
+      },
+      "support": 0.05,
+      "confidence": 1.0,
+      "lift": 10.0,
+      "co_occurrence_count": 1
+    },
+    {
+      "antecedents": [
+        "oat-body-lotion"
+      ],
+      "consequents": [
+        "dish-soap"
+      ],
+      "consequent_names": {
+        "dish-soap": "Botanical Citrus Dish Wash Gel"
+      },
+      "support": 0.05,
+      "confidence": 1.0,
+      "lift": 10.0,
+      "co_occurrence_count": 1
+    },
+    {
+      "antecedents": [
+        "oat-body-lotion"
+      ],
+      "consequents": [
+        "laundry-liquid"
+      ],
+      "consequent_names": {
+        "laundry-liquid": "Plant-Based Eco Laundry Liquid"
+      },
+      "support": 0.05,
+      "confidence": 1.0,
+      "lift": 10.0,
+      "co_occurrence_count": 1
+    },
+    {
+      "antecedents": [
+        "multigrain-bread"
+      ],
+      "consequents": [
+        "farm-eggs"
+      ],
+      "consequent_names": {
+        "farm-eggs": "Free-Range Brown Eggs"
+      },
+      "support": 0.05,
+      "confidence": 1.0,
+      "lift": 4.0,
+      "co_occurrence_count": 1
+    },
+    {
+      "antecedents": [
+        "green-tea"
+      ],
+      "consequents": [
+        "apples"
+      ],
+      "consequent_names": {
+        "apples": "Royal Gala Apples"
+      },
+      "support": 0.05,
+      "confidence": 1.0,
+      "lift": 5.0,
+      "co_occurrence_count": 1
+    },
+    {
+      "antecedents": [
+        "green-tea"
+      ],
+      "consequents": [
+        "oat-milk"
+      ],
+      "consequent_names": {
+        "oat-milk": "Barista Organic Oat Milk"
+      },
+      "support": 0.05,
+      "confidence": 1.0,
+      "lift": 6.6667,
+      "co_occurrence_count": 1
+    },
+    {
+      "antecedents": [
+        "green-tea"
+      ],
+      "consequents": [
+        "roasted-almonds"
+      ],
+      "consequent_names": {
+        "roasted-almonds": "Himalayan Salted Roasted Almonds"
+      },
+      "support": 0.05,
+      "confidence": 1.0,
+      "lift": 10.0,
+      "co_occurrence_count": 1
+    },
+    {
+      "antecedents": [
+        "multigrain-bread"
+      ],
+      "consequents": [
+        "butter"
+      ],
+      "consequent_names": {
+        "butter": "Grass-Fed Cultured Butter"
+      },
+      "support": 0.05,
+      "confidence": 1.0,
+      "lift": 3.3333,
+      "co_occurrence_count": 1
+    },
+    {
+      "antecedents": [
+        "multigrain-bread"
+      ],
+      "consequents": [
+        "strawberry-jam"
+      ],
+      "consequent_names": {
+        "strawberry-jam": "Wild Strawberry Fruit Jam"
+      },
+      "support": 0.05,
+      "confidence": 1.0,
+      "lift": 3.3333,
+      "co_occurrence_count": 1
+    },
+    {
+      "antecedents": [
+        "greek-yogurt"
+      ],
+      "consequents": [
+        "granola"
+      ],
+      "consequent_names": {
+        "granola": "Honey Almond Crunch Granola"
+      },
+      "support": 0.2,
+      "confidence": 0.8,
+      "lift": 4.0,
+      "co_occurrence_count": 4
+    },
+    {
+      "antecedents": [
+        "toned-milk"
+      ],
+      "consequents": [
+        "whole-wheat-bread"
+      ],
+      "consequent_names": {
+        "whole-wheat-bread": "Whole Wheat Sandwich Bread"
+      },
+      "support": 0.2,
+      "confidence": 0.8,
+      "lift": 4.0,
+      "co_occurrence_count": 4
+    },
+    {
+      "antecedents": [
+        "bananas"
+      ],
+      "consequents": [
+        "strawberries"
+      ],
+      "consequent_names": {
+        "strawberries": "Sweet Organic Strawberries"
+      },
+      "support": 0.1,
+      "confidence": 0.666667,
+      "lift": 4.4444,
+      "co_occurrence_count": 2
+    },
+    {
+      "antecedents": [
+        "strawberries"
+      ],
+      "consequents": [
+        "bananas"
+      ],
+      "consequent_names": {
+        "bananas": "Yelakki Organic Bananas"
+      },
+      "support": 0.1,
+      "confidence": 0.666667,
+      "lift": 4.4444,
+      "co_occurrence_count": 2
+    },
+    {
+      "antecedents": [
+        "cold-brew"
+      ],
+      "consequents": [
+        "oat-milk"
+      ],
+      "consequent_names": {
+        "oat-milk": "Barista Organic Oat Milk"
+      },
+      "support": 0.1,
+      "confidence": 0.666667,
+      "lift": 4.4444,
+      "co_occurrence_count": 2
+    },
+    {
+      "antecedents": [
+        "oat-milk"
+      ],
+      "consequents": [
+        "cold-brew"
+      ],
+      "consequent_names": {
+        "cold-brew": "Artisan Cold Brew Coffee"
+      },
+      "support": 0.1,
+      "confidence": 0.666667,
+      "lift": 4.4444,
+      "co_occurrence_count": 2
+    },
+    {
+      "antecedents": [
+        "spinach"
+      ],
+      "consequents": [
+        "tomatoes"
+      ],
+      "consequent_names": {
+        "tomatoes": "Heirloom Cherry Tomatoes"
+      },
+      "support": 0.1,
+      "confidence": 0.666667,
+      "lift": 6.6667,
+      "co_occurrence_count": 2
+    },
+    {
+      "antecedents": [
+        "avocados"
+      ],
+      "consequents": [
+        "sourdough"
+      ],
+      "consequent_names": {
+        "sourdough": "Artisan Sourdough Loaf"
+      },
+      "support": 0.2,
+      "confidence": 0.8,
+      "lift": 3.2,
+      "co_occurrence_count": 4
+    },
+    {
+      "antecedents": [
+        "sourdough"
+      ],
+      "consequents": [
+        "avocados"
+      ],
+      "consequent_names": {
+        "avocados": "Hass Organic Avocados"
+      },
+      "support": 0.2,
+      "confidence": 0.8,
+      "lift": 3.2,
+      "co_occurrence_count": 4
+    },
+    {
+      "antecedents": [
+        "greek-yogurt"
+      ],
+      "consequents": [
+        "strawberries"
+      ],
+      "consequent_names": {
+        "strawberries": "Sweet Organic Strawberries"
+      },
+      "support": 0.15,
+      "confidence": 0.6,
+      "lift": 4.0,
+      "co_occurrence_count": 3
+    },
+    {
+      "antecedents": [
+        "butter"
+      ],
+      "consequents": [
+        "strawberry-jam"
+      ],
+      "consequent_names": {
+        "strawberry-jam": "Wild Strawberry Fruit Jam"
+      },
+      "support": 0.25,
+      "confidence": 0.833333,
+      "lift": 2.7778,
+      "co_occurrence_count": 5
+    },
+    {
+      "antecedents": [
+        "strawberry-jam"
+      ],
+      "consequents": [
+        "butter"
+      ],
+      "consequent_names": {
+        "butter": "Grass-Fed Cultured Butter"
+      },
+      "support": 0.25,
+      "confidence": 0.833333,
+      "lift": 2.7778,
+      "co_occurrence_count": 5
+    },
+    {
+      "antecedents": [
+        "whole-wheat-bread"
+      ],
+      "consequents": [
+        "farm-eggs"
+      ],
+      "consequent_names": {
+        "farm-eggs": "Free-Range Brown Eggs"
+      },
+      "support": 0.15,
+      "confidence": 0.75,
+      "lift": 3.0,
+      "co_occurrence_count": 3
+    },
+    {
+      "antecedents": [
+        "strawberries"
+      ],
+      "consequents": [
+        "granola"
+      ],
+      "consequent_names": {
+        "granola": "Honey Almond Crunch Granola"
+      },
+      "support": 0.1,
+      "confidence": 0.666667,
+      "lift": 3.3333,
+      "co_occurrence_count": 2
+    },
+    {
+      "antecedents": [
+        "bananas"
+      ],
+      "consequents": [
+        "apples"
+      ],
+      "consequent_names": {
+        "apples": "Royal Gala Apples"
+      },
+      "support": 0.1,
+      "confidence": 0.666667,
+      "lift": 3.3333,
+      "co_occurrence_count": 2
+    },
+    {
+      "antecedents": [
+        "apples"
+      ],
+      "consequents": [
+        "roasted-almonds"
+      ],
+      "consequent_names": {
+        "roasted-almonds": "Himalayan Salted Roasted Almonds"
+      },
+      "support": 0.1,
+      "confidence": 0.5,
+      "lift": 5.0,
+      "co_occurrence_count": 2
+    },
+    {
+      "antecedents": [
+        "paneer"
+      ],
+      "consequents": [
+        "full-cream-milk"
+      ],
+      "consequent_names": {
+        "full-cream-milk": "Meadowbrook Full Cream Milk"
+      },
+      "support": 0.05,
+      "confidence": 0.5,
+      "lift": 10.0,
+      "co_occurrence_count": 1
+    },
+    {
+      "antecedents": [
+        "tomatoes"
+      ],
+      "consequents": [
+        "full-cream-milk"
+      ],
+      "consequent_names": {
+        "full-cream-milk": "Meadowbrook Full Cream Milk"
+      },
+      "support": 0.05,
+      "confidence": 0.5,
+      "lift": 10.0,
+      "co_occurrence_count": 1
+    },
+    {
+      "antecedents": [
+        "paneer"
+      ],
+      "consequents": [
+        "tomatoes"
+      ],
+      "consequent_names": {
+        "tomatoes": "Heirloom Cherry Tomatoes"
+      },
+      "support": 0.05,
+      "confidence": 0.5,
+      "lift": 5.0,
+      "co_occurrence_count": 1
+    },
+    {
+      "antecedents": [
+        "tomatoes"
+      ],
+      "consequents": [
+        "paneer"
+      ],
+      "consequent_names": {
+        "paneer": "Fresh Malai Organic Paneer"
+      },
+      "support": 0.05,
+      "confidence": 0.5,
+      "lift": 5.0,
+      "co_occurrence_count": 1
+    },
+    {
+      "antecedents": [
+        "aloe-handwash"
+      ],
+      "consequents": [
+        "oat-body-lotion"
+      ],
+      "consequent_names": {
+        "oat-body-lotion": "Soothing Colloidal Oat Body Lotion"
+      },
+      "support": 0.05,
+      "confidence": 0.5,
+      "lift": 10.0,
+      "co_occurrence_count": 1
+    },
+    {
+      "antecedents": [
+        "dish-soap"
+      ],
+      "consequents": [
+        "oat-body-lotion"
+      ],
+      "consequent_names": {
+        "oat-body-lotion": "Soothing Colloidal Oat Body Lotion"
+      },
+      "support": 0.05,
+      "confidence": 0.5,
+      "lift": 10.0,
+      "co_occurrence_count": 1
+    },
+    {
+      "antecedents": [
+        "laundry-liquid"
+      ],
+      "consequents": [
+        "oat-body-lotion"
+      ],
+      "consequent_names": {
+        "oat-body-lotion": "Soothing Colloidal Oat Body Lotion"
+      },
+      "support": 0.05,
+      "confidence": 0.5,
+      "lift": 10.0,
+      "co_occurrence_count": 1
+    },
+    {
+      "antecedents": [
+        "roasted-almonds"
+      ],
+      "consequents": [
+        "green-tea"
+      ],
+      "consequent_names": {
+        "green-tea": "Darjeeling Organic Green Tea"
+      },
+      "support": 0.05,
+      "confidence": 0.5,
+      "lift": 10.0,
+      "co_occurrence_count": 1
+    },
+    {
+      "antecedents": [
+        "whole-wheat-bread"
+      ],
+      "consequents": [
+        "butter"
+      ],
+      "consequent_names": {
+        "butter": "Grass-Fed Cultured Butter"
+      },
+      "support": 0.15,
+      "confidence": 0.75,
+      "lift": 2.5,
+      "co_occurrence_count": 3
+    },
+    {
+      "antecedents": [
+        "whole-wheat-bread"
+      ],
+      "consequents": [
+        "strawberry-jam"
+      ],
+      "consequent_names": {
+        "strawberry-jam": "Wild Strawberry Fruit Jam"
+      },
+      "support": 0.15,
+      "confidence": 0.75,
+      "lift": 2.5,
+      "co_occurrence_count": 3
+    },
+    {
+      "antecedents": [
+        "farm-eggs"
+      ],
+      "consequents": [
+        "whole-wheat-bread"
+      ],
+      "consequent_names": {
+        "whole-wheat-bread": "Whole Wheat Sandwich Bread"
+      },
+      "support": 0.15,
+      "confidence": 0.6,
+      "lift": 3.0,
+      "co_occurrence_count": 3
+    },
+    {
+      "antecedents": [
+        "cold-brew"
+      ],
+      "consequents": [
+        "sourdough"
+      ],
+      "consequent_names": {
+        "sourdough": "Artisan Sourdough Loaf"
+      },
+      "support": 0.1,
+      "confidence": 0.666667,
+      "lift": 2.6667,
+      "co_occurrence_count": 2
+    },
+    {
+      "antecedents": [
+        "bananas"
+      ],
+      "consequents": [
+        "greek-yogurt"
+      ],
+      "consequent_names": {
+        "greek-yogurt": "Organic Strained Greek Yogurt"
+      },
+      "support": 0.1,
+      "confidence": 0.666667,
+      "lift": 2.6667,
+      "co_occurrence_count": 2
+    },
+    {
+      "antecedents": [
+        "spinach"
+      ],
+      "consequents": [
+        "avocados"
+      ],
+      "consequent_names": {
+        "avocados": "Hass Organic Avocados"
+      },
+      "support": 0.1,
+      "confidence": 0.666667,
+      "lift": 2.6667,
+      "co_occurrence_count": 2
+    },
+    {
+      "antecedents": [
+        "spinach"
+      ],
+      "consequents": [
+        "sourdough"
+      ],
+      "consequent_names": {
+        "sourdough": "Artisan Sourdough Loaf"
+      },
+      "support": 0.1,
+      "confidence": 0.666667,
+      "lift": 2.6667,
+      "co_occurrence_count": 2
+    },
+    {
+      "antecedents": [
+        "granola"
+      ],
+      "consequents": [
+        "strawberries"
+      ],
+      "consequent_names": {
+        "strawberries": "Sweet Organic Strawberries"
+      },
+      "support": 0.1,
+      "confidence": 0.5,
+      "lift": 3.3333,
+      "co_occurrence_count": 2
+    },
+    {
+      "antecedents": [
+        "apples"
+      ],
+      "consequents": [
+        "bananas"
+      ],
+      "consequent_names": {
+        "bananas": "Yelakki Organic Bananas"
+      },
+      "support": 0.1,
+      "confidence": 0.5,
+      "lift": 3.3333,
+      "co_occurrence_count": 2
+    },
+    {
+      "antecedents": [
+        "paneer"
+      ],
+      "consequents": [
+        "bananas"
+      ],
+      "consequent_names": {
+        "bananas": "Yelakki Organic Bananas"
+      },
+      "support": 0.05,
+      "confidence": 0.5,
+      "lift": 3.3333,
+      "co_occurrence_count": 1
+    },
+    {
+      "antecedents": [
+        "paneer"
+      ],
+      "consequents": [
+        "spinach"
+      ],
+      "consequent_names": {
+        "spinach": "Organic Baby Spinach"
+      },
+      "support": 0.05,
+      "confidence": 0.5,
+      "lift": 3.3333,
+      "co_occurrence_count": 1
+    },
+    {
+      "antecedents": [
+        "roasted-almonds"
+      ],
+      "consequents": [
+        "oat-milk"
+      ],
+      "consequent_names": {
+        "oat-milk": "Barista Organic Oat Milk"
+      },
+      "support": 0.05,
+      "confidence": 0.5,
+      "lift": 3.3333,
+      "co_occurrence_count": 1
+    },
+    {
+      "antecedents": [
+        "farm-eggs"
+      ],
+      "consequents": [
+        "toned-milk"
+      ],
+      "consequent_names": {
+        "toned-milk": "Meadowbrook Fresh Toned Milk"
+      },
+      "support": 0.15,
+      "confidence": 0.6,
+      "lift": 2.4,
+      "co_occurrence_count": 3
+    },
+    {
+      "antecedents": [
+        "toned-milk"
+      ],
+      "consequents": [
+        "farm-eggs"
+      ],
+      "consequent_names": {
+        "farm-eggs": "Free-Range Brown Eggs"
+      },
+      "support": 0.15,
+      "confidence": 0.6,
+      "lift": 2.4,
+      "co_occurrence_count": 3
+    },
+    {
+      "antecedents": [
+        "spinach"
+      ],
+      "consequents": [
+        "full-cream-milk"
+      ],
+      "consequent_names": {
+        "full-cream-milk": "Meadowbrook Full Cream Milk"
+      },
+      "support": 0.05,
+      "confidence": 0.333333,
+      "lift": 6.6667,
+      "co_occurrence_count": 1
+    },
+    {
+      "antecedents": [
+        "oat-milk"
+      ],
+      "consequents": [
+        "green-tea"
+      ],
+      "consequent_names": {
+        "green-tea": "Darjeeling Organic Green Tea"
+      },
+      "support": 0.05,
+      "confidence": 0.333333,
+      "lift": 6.6667,
+      "co_occurrence_count": 1
+    },
+    {
+      "antecedents": [
+        "butter"
+      ],
+      "consequents": [
+        "whole-wheat-bread"
+      ],
+      "consequent_names": {
+        "whole-wheat-bread": "Whole Wheat Sandwich Bread"
+      },
+      "support": 0.15,
+      "confidence": 0.5,
+      "lift": 2.5,
+      "co_occurrence_count": 3
+    },
+    {
+      "antecedents": [
+        "strawberry-jam"
+      ],
+      "consequents": [
+        "whole-wheat-bread"
+      ],
+      "consequent_names": {
+        "whole-wheat-bread": "Whole Wheat Sandwich Bread"
+      },
+      "support": 0.15,
+      "confidence": 0.5,
+      "lift": 2.5,
+      "co_occurrence_count": 3
+    },
+    {
+      "antecedents": [
+        "paneer"
+      ],
+      "consequents": [
+        "apples"
+      ],
+      "consequent_names": {
+        "apples": "Royal Gala Apples"
+      },
+      "support": 0.05,
+      "confidence": 0.5,
+      "lift": 2.5,
+      "co_occurrence_count": 1
+    },
+    {
+      "antecedents": [
+        "roasted-almonds"
+      ],
+      "consequents": [
+        "granola"
+      ],
+      "consequent_names": {
+        "granola": "Honey Almond Crunch Granola"
+      },
+      "support": 0.05,
+      "confidence": 0.5,
+      "lift": 2.5,
+      "co_occurrence_count": 1
+    },
+    {
+      "antecedents": [
+        "farm-eggs"
+      ],
+      "consequents": [
+        "butter"
+      ],
+      "consequent_names": {
+        "butter": "Grass-Fed Cultured Butter"
+      },
+      "support": 0.15,
+      "confidence": 0.6,
+      "lift": 2.0,
+      "co_occurrence_count": 3
+    },
+    {
+      "antecedents": [
+        "toned-milk"
+      ],
+      "consequents": [
+        "butter"
+      ],
+      "consequent_names": {
+        "butter": "Grass-Fed Cultured Butter"
+      },
+      "support": 0.15,
+      "confidence": 0.6,
+      "lift": 2.0,
+      "co_occurrence_count": 3
+    },
+    {
+      "antecedents": [
+        "toned-milk"
+      ],
+      "consequents": [
+        "strawberry-jam"
+      ],
+      "consequent_names": {
+        "strawberry-jam": "Wild Strawberry Fruit Jam"
+      },
+      "support": 0.15,
+      "confidence": 0.6,
+      "lift": 2.0,
+      "co_occurrence_count": 3
+    },
+    {
+      "antecedents": [
+        "farm-eggs"
+      ],
+      "consequents": [
+        "strawberry-jam"
+      ],
+      "consequent_names": {
+        "strawberry-jam": "Wild Strawberry Fruit Jam"
+      },
+      "support": 0.15,
+      "confidence": 0.6,
+      "lift": 2.0,
+      "co_occurrence_count": 3
+    },
+    {
+      "antecedents": [
+        "bananas"
+      ],
+      "consequents": [
+        "paneer"
+      ],
+      "consequent_names": {
+        "paneer": "Fresh Malai Organic Paneer"
+      },
+      "support": 0.05,
+      "confidence": 0.333333,
+      "lift": 3.3333,
+      "co_occurrence_count": 1
+    },
+    {
+      "antecedents": [
+        "spinach"
+      ],
+      "consequents": [
+        "paneer"
+      ],
+      "consequent_names": {
+        "paneer": "Fresh Malai Organic Paneer"
+      },
+      "support": 0.05,
+      "confidence": 0.333333,
+      "lift": 3.3333,
+      "co_occurrence_count": 1
+    },
+    {
+      "antecedents": [
+        "oat-milk"
+      ],
+      "consequents": [
+        "roasted-almonds"
+      ],
+      "consequent_names": {
+        "roasted-almonds": "Himalayan Salted Roasted Almonds"
+      },
+      "support": 0.05,
+      "confidence": 0.333333,
+      "lift": 3.3333,
+      "co_occurrence_count": 1
+    },
+    {
+      "antecedents": [
+        "sourdough"
+      ],
+      "consequents": [
+        "cold-brew"
+      ],
+      "consequent_names": {
+        "cold-brew": "Artisan Cold Brew Coffee"
+      },
+      "support": 0.1,
+      "confidence": 0.4,
+      "lift": 2.6667,
+      "co_occurrence_count": 2
+    },
+    {
+      "antecedents": [
+        "greek-yogurt"
+      ],
+      "consequents": [
+        "bananas"
+      ],
+      "consequent_names": {
+        "bananas": "Yelakki Organic Bananas"
+      },
+      "support": 0.1,
+      "confidence": 0.4,
+      "lift": 2.6667,
+      "co_occurrence_count": 2
+    },
+    {
+      "antecedents": [
+        "avocados"
+      ],
+      "consequents": [
+        "spinach"
+      ],
+      "consequent_names": {
+        "spinach": "Organic Baby Spinach"
+      },
+      "support": 0.1,
+      "confidence": 0.4,
+      "lift": 2.6667,
+      "co_occurrence_count": 2
+    },
+    {
+      "antecedents": [
+        "sourdough"
+      ],
+      "consequents": [
+        "spinach"
+      ],
+      "consequent_names": {
+        "spinach": "Organic Baby Spinach"
+      },
+      "support": 0.1,
+      "confidence": 0.4,
+      "lift": 2.6667,
+      "co_occurrence_count": 2
+    },
+    {
+      "antecedents": [
+        "butter"
+      ],
+      "consequents": [
+        "farm-eggs"
+      ],
+      "consequent_names": {
+        "farm-eggs": "Free-Range Brown Eggs"
+      },
+      "support": 0.15,
+      "confidence": 0.5,
+      "lift": 2.0,
+      "co_occurrence_count": 3
+    },
+    {
+      "antecedents": [
+        "butter"
+      ],
+      "consequents": [
+        "toned-milk"
+      ],
+      "consequent_names": {
+        "toned-milk": "Meadowbrook Fresh Toned Milk"
+      },
+      "support": 0.15,
+      "confidence": 0.5,
+      "lift": 2.0,
+      "co_occurrence_count": 3
+    },
+    {
+      "antecedents": [
+        "strawberry-jam"
+      ],
+      "consequents": [
+        "toned-milk"
+      ],
+      "consequent_names": {
+        "toned-milk": "Meadowbrook Fresh Toned Milk"
+      },
+      "support": 0.15,
+      "confidence": 0.5,
+      "lift": 2.0,
+      "co_occurrence_count": 3
+    },
+    {
+      "antecedents": [
+        "strawberry-jam"
+      ],
+      "consequents": [
+        "farm-eggs"
+      ],
+      "consequent_names": {
+        "farm-eggs": "Free-Range Brown Eggs"
+      },
+      "support": 0.15,
+      "confidence": 0.5,
+      "lift": 2.0,
+      "co_occurrence_count": 3
+    },
+    {
+      "antecedents": [
+        "apples"
+      ],
+      "consequents": [
+        "greek-yogurt"
+      ],
+      "consequent_names": {
+        "greek-yogurt": "Organic Strained Greek Yogurt"
+      },
+      "support": 0.1,
+      "confidence": 0.5,
+      "lift": 2.0,
+      "co_occurrence_count": 2
+    },
+    {
+      "antecedents": [
+        "paneer"
+      ],
+      "consequents": [
+        "toned-milk"
+      ],
+      "consequent_names": {
+        "toned-milk": "Meadowbrook Fresh Toned Milk"
+      },
+      "support": 0.05,
+      "confidence": 0.5,
+      "lift": 2.0,
+      "co_occurrence_count": 1
+    },
+    {
+      "antecedents": [
+        "tomatoes"
+      ],
+      "consequents": [
+        "avocados"
+      ],
+      "consequent_names": {
+        "avocados": "Hass Organic Avocados"
+      },
+      "support": 0.05,
+      "confidence": 0.5,
+      "lift": 2.0,
+      "co_occurrence_count": 1
+    },
+    {
+      "antecedents": [
+        "tomatoes"
+      ],
+      "consequents": [
+        "sourdough"
+      ],
+      "consequent_names": {
+        "sourdough": "Artisan Sourdough Loaf"
+      },
+      "support": 0.05,
+      "confidence": 0.5,
+      "lift": 2.0,
+      "co_occurrence_count": 1
+    },
+    {
+      "antecedents": [
+        "roasted-almonds"
+      ],
+      "consequents": [
+        "greek-yogurt"
+      ],
+      "consequent_names": {
+        "greek-yogurt": "Organic Strained Greek Yogurt"
+      },
+      "support": 0.05,
+      "confidence": 0.5,
+      "lift": 2.0,
+      "co_occurrence_count": 1
+    },
+    {
+      "antecedents": [
+        "apples"
+      ],
+      "consequents": [
+        "green-tea"
+      ],
+      "consequent_names": {
+        "green-tea": "Darjeeling Organic Green Tea"
+      },
+      "support": 0.05,
+      "confidence": 0.25,
+      "lift": 5.0,
+      "co_occurrence_count": 1
+    },
+    {
+      "antecedents": [
+        "greek-yogurt"
+      ],
+      "consequents": [
+        "apples"
+      ],
+      "consequent_names": {
+        "apples": "Royal Gala Apples"
+      },
+      "support": 0.1,
+      "confidence": 0.4,
+      "lift": 2.0,
+      "co_occurrence_count": 2
+    },
+    {
+      "antecedents": [
+        "farm-eggs"
+      ],
+      "consequents": [
+        "multigrain-bread"
+      ],
+      "consequent_names": {
+        "multigrain-bread": "Seeded Multigrain Bread"
+      },
+      "support": 0.05,
+      "confidence": 0.2,
+      "lift": 4.0,
+      "co_occurrence_count": 1
+    },
+    {
+      "antecedents": [
+        "apples"
+      ],
+      "consequents": [
+        "paneer"
+      ],
+      "consequent_names": {
+        "paneer": "Fresh Malai Organic Paneer"
+      },
+      "support": 0.05,
+      "confidence": 0.25,
+      "lift": 2.5,
+      "co_occurrence_count": 1
+    },
+    {
+      "antecedents": [
+        "granola"
+      ],
+      "consequents": [
+        "roasted-almonds"
+      ],
+      "consequent_names": {
+        "roasted-almonds": "Himalayan Salted Roasted Almonds"
+      },
+      "support": 0.05,
+      "confidence": 0.25,
+      "lift": 2.5,
+      "co_occurrence_count": 1
+    },
+    {
+      "antecedents": [
+        "bananas"
+      ],
+      "consequents": [
+        "granola"
+      ],
+      "consequent_names": {
+        "granola": "Honey Almond Crunch Granola"
+      },
+      "support": 0.05,
+      "confidence": 0.333333,
+      "lift": 1.6667,
+      "co_occurrence_count": 1
+    },
+    {
+      "antecedents": [
+        "cold-brew"
+      ],
+      "consequents": [
+        "granola"
+      ],
+      "consequent_names": {
+        "granola": "Honey Almond Crunch Granola"
+      },
+      "support": 0.05,
+      "confidence": 0.333333,
+      "lift": 1.6667,
+      "co_occurrence_count": 1
+    },
+    {
+      "antecedents": [
+        "oat-milk"
+      ],
+      "consequents": [
+        "granola"
+      ],
+      "consequent_names": {
+        "granola": "Honey Almond Crunch Granola"
+      },
+      "support": 0.05,
+      "confidence": 0.333333,
+      "lift": 1.6667,
+      "co_occurrence_count": 1
+    },
+    {
+      "antecedents": [
+        "strawberries"
+      ],
+      "consequents": [
+        "apples"
+      ],
+      "consequent_names": {
+        "apples": "Royal Gala Apples"
+      },
+      "support": 0.05,
+      "confidence": 0.333333,
+      "lift": 1.6667,
+      "co_occurrence_count": 1
+    },
+    {
+      "antecedents": [
+        "oat-milk"
+      ],
+      "consequents": [
+        "apples"
+      ],
+      "consequent_names": {
+        "apples": "Royal Gala Apples"
+      },
+      "support": 0.05,
+      "confidence": 0.333333,
+      "lift": 1.6667,
+      "co_occurrence_count": 1
+    },
+    {
+      "antecedents": [
+        "sourdough"
+      ],
+      "consequents": [
+        "butter"
+      ],
+      "consequent_names": {
+        "butter": "Grass-Fed Cultured Butter"
+      },
+      "support": 0.1,
+      "confidence": 0.4,
+      "lift": 1.3333,
+      "co_occurrence_count": 2
+    },
+    {
+      "antecedents": [
+        "sourdough"
+      ],
+      "consequents": [
+        "strawberry-jam"
+      ],
+      "consequent_names": {
+        "strawberry-jam": "Wild Strawberry Fruit Jam"
+      },
+      "support": 0.1,
+      "confidence": 0.4,
+      "lift": 1.3333,
+      "co_occurrence_count": 2
+    },
+    {
+      "antecedents": [
+        "butter"
+      ],
+      "consequents": [
+        "sourdough"
+      ],
+      "consequent_names": {
+        "sourdough": "Artisan Sourdough Loaf"
+      },
+      "support": 0.1,
+      "confidence": 0.333333,
+      "lift": 1.3333,
+      "co_occurrence_count": 2
+    },
+    {
+      "antecedents": [
+        "strawberry-jam"
+      ],
+      "consequents": [
+        "sourdough"
+      ],
+      "consequent_names": {
+        "sourdough": "Artisan Sourdough Loaf"
+      },
+      "support": 0.1,
+      "confidence": 0.333333,
+      "lift": 1.3333,
+      "co_occurrence_count": 2
+    },
+    {
+      "antecedents": [
+        "strawberries"
+      ],
+      "consequents": [
+        "avocados"
+      ],
+      "consequent_names": {
+        "avocados": "Hass Organic Avocados"
+      },
+      "support": 0.05,
+      "confidence": 0.333333,
+      "lift": 1.3333,
+      "co_occurrence_count": 1
+    },
+    {
+      "antecedents": [
+        "bananas"
+      ],
+      "consequents": [
+        "toned-milk"
+      ],
+      "consequent_names": {
+        "toned-milk": "Meadowbrook Fresh Toned Milk"
+      },
+      "support": 0.05,
+      "confidence": 0.333333,
+      "lift": 1.3333,
+      "co_occurrence_count": 1
+    },
+    {
+      "antecedents": [
+        "cold-brew"
+      ],
+      "consequents": [
+        "avocados"
+      ],
+      "consequent_names": {
+        "avocados": "Hass Organic Avocados"
+      },
+      "support": 0.05,
+      "confidence": 0.333333,
+      "lift": 1.3333,
+      "co_occurrence_count": 1
+    },
+    {
+      "antecedents": [
+        "oat-milk"
+      ],
+      "consequents": [
+        "avocados"
+      ],
+      "consequent_names": {
+        "avocados": "Hass Organic Avocados"
+      },
+      "support": 0.05,
+      "confidence": 0.333333,
+      "lift": 1.3333,
+      "co_occurrence_count": 1
+    },
+    {
+      "antecedents": [
+        "oat-milk"
+      ],
+      "consequents": [
+        "sourdough"
+      ],
+      "consequent_names": {
+        "sourdough": "Artisan Sourdough Loaf"
+      },
+      "support": 0.05,
+      "confidence": 0.333333,
+      "lift": 1.3333,
+      "co_occurrence_count": 1
+    },
+    {
+      "antecedents": [
+        "cold-brew"
+      ],
+      "consequents": [
+        "greek-yogurt"
+      ],
+      "consequent_names": {
+        "greek-yogurt": "Organic Strained Greek Yogurt"
+      },
+      "support": 0.05,
+      "confidence": 0.333333,
+      "lift": 1.3333,
+      "co_occurrence_count": 1
+    },
+    {
+      "antecedents": [
+        "oat-milk"
+      ],
+      "consequents": [
+        "greek-yogurt"
+      ],
+      "consequent_names": {
+        "greek-yogurt": "Organic Strained Greek Yogurt"
+      },
+      "support": 0.05,
+      "confidence": 0.333333,
+      "lift": 1.3333,
+      "co_occurrence_count": 1
+    },
+    {
+      "antecedents": [
+        "spinach"
+      ],
+      "consequents": [
+        "farm-eggs"
+      ],
+      "consequent_names": {
+        "farm-eggs": "Free-Range Brown Eggs"
+      },
+      "support": 0.05,
+      "confidence": 0.333333,
+      "lift": 1.3333,
+      "co_occurrence_count": 1
+    },
+    {
+      "antecedents": [
+        "granola"
+      ],
+      "consequents": [
+        "bananas"
+      ],
+      "consequent_names": {
+        "bananas": "Yelakki Organic Bananas"
+      },
+      "support": 0.05,
+      "confidence": 0.25,
+      "lift": 1.6667,
+      "co_occurrence_count": 1
+    },
+    {
+      "antecedents": [
+        "granola"
+      ],
+      "consequents": [
+        "cold-brew"
+      ],
+      "consequent_names": {
+        "cold-brew": "Artisan Cold Brew Coffee"
+      },
+      "support": 0.05,
+      "confidence": 0.25,
+      "lift": 1.6667,
+      "co_occurrence_count": 1
+    },
+    {
+      "antecedents": [
+        "granola"
+      ],
+      "consequents": [
+        "oat-milk"
+      ],
+      "consequent_names": {
+        "oat-milk": "Barista Organic Oat Milk"
+      },
+      "support": 0.05,
+      "confidence": 0.25,
+      "lift": 1.6667,
+      "co_occurrence_count": 1
+    },
+    {
+      "antecedents": [
+        "apples"
+      ],
+      "consequents": [
+        "strawberries"
+      ],
+      "consequent_names": {
+        "strawberries": "Sweet Organic Strawberries"
+      },
+      "support": 0.05,
+      "confidence": 0.25,
+      "lift": 1.6667,
+      "co_occurrence_count": 1
+    },
+    {
+      "antecedents": [
+        "apples"
+      ],
+      "consequents": [
+        "oat-milk"
+      ],
+      "consequent_names": {
+        "oat-milk": "Barista Organic Oat Milk"
+      },
+      "support": 0.05,
+      "confidence": 0.25,
+      "lift": 1.6667,
+      "co_occurrence_count": 1
+    },
+    {
+      "antecedents": [
+        "toned-milk"
+      ],
+      "consequents": [
+        "paneer"
+      ],
+      "consequent_names": {
+        "paneer": "Fresh Malai Organic Paneer"
+      },
+      "support": 0.05,
+      "confidence": 0.2,
+      "lift": 2.0,
+      "co_occurrence_count": 1
+    },
+    {
+      "antecedents": [
+        "avocados"
+      ],
+      "consequents": [
+        "tomatoes"
+      ],
+      "consequent_names": {
+        "tomatoes": "Heirloom Cherry Tomatoes"
+      },
+      "support": 0.05,
+      "confidence": 0.2,
+      "lift": 2.0,
+      "co_occurrence_count": 1
+    },
+    {
+      "antecedents": [
+        "sourdough"
+      ],
+      "consequents": [
+        "tomatoes"
+      ],
+      "consequent_names": {
+        "tomatoes": "Heirloom Cherry Tomatoes"
+      },
+      "support": 0.05,
+      "confidence": 0.2,
+      "lift": 2.0,
+      "co_occurrence_count": 1
+    },
+    {
+      "antecedents": [
+        "greek-yogurt"
+      ],
+      "consequents": [
+        "roasted-almonds"
+      ],
+      "consequent_names": {
+        "roasted-almonds": "Himalayan Salted Roasted Almonds"
+      },
+      "support": 0.05,
+      "confidence": 0.2,
+      "lift": 2.0,
+      "co_occurrence_count": 1
+    },
+    {
+      "antecedents": [
+        "cold-brew"
+      ],
+      "consequents": [
+        "butter"
+      ],
+      "consequent_names": {
+        "butter": "Grass-Fed Cultured Butter"
+      },
+      "support": 0.05,
+      "confidence": 0.333333,
+      "lift": 1.1111,
+      "co_occurrence_count": 1
+    },
+    {
+      "antecedents": [
+        "cold-brew"
+      ],
+      "consequents": [
+        "strawberry-jam"
+      ],
+      "consequent_names": {
+        "strawberry-jam": "Wild Strawberry Fruit Jam"
+      },
+      "support": 0.05,
+      "confidence": 0.333333,
+      "lift": 1.1111,
+      "co_occurrence_count": 1
+    },
+    {
+      "antecedents": [
+        "apples"
+      ],
+      "consequents": [
+        "granola"
+      ],
+      "consequent_names": {
+        "granola": "Honey Almond Crunch Granola"
+      },
+      "support": 0.05,
+      "confidence": 0.25,
+      "lift": 1.25,
+      "co_occurrence_count": 1
+    },
+    {
+      "antecedents": [
+        "granola"
+      ],
+      "consequents": [
+        "apples"
+      ],
+      "consequent_names": {
+        "apples": "Royal Gala Apples"
+      },
+      "support": 0.05,
+      "confidence": 0.25,
+      "lift": 1.25,
+      "co_occurrence_count": 1
+    },
+    {
+      "antecedents": [
+        "avocados"
+      ],
+      "consequents": [
+        "strawberries"
+      ],
+      "consequent_names": {
+        "strawberries": "Sweet Organic Strawberries"
+      },
+      "support": 0.05,
+      "confidence": 0.2,
+      "lift": 1.3333,
+      "co_occurrence_count": 1
+    },
+    {
+      "antecedents": [
+        "toned-milk"
+      ],
+      "consequents": [
+        "bananas"
+      ],
+      "consequent_names": {
+        "bananas": "Yelakki Organic Bananas"
+      },
+      "support": 0.05,
+      "confidence": 0.2,
+      "lift": 1.3333,
+      "co_occurrence_count": 1
+    },
+    {
+      "antecedents": [
+        "avocados"
+      ],
+      "consequents": [
+        "cold-brew"
+      ],
+      "consequent_names": {
+        "cold-brew": "Artisan Cold Brew Coffee"
+      },
+      "support": 0.05,
+      "confidence": 0.2,
+      "lift": 1.3333,
+      "co_occurrence_count": 1
+    },
+    {
+      "antecedents": [
+        "avocados"
+      ],
+      "consequents": [
+        "oat-milk"
+      ],
+      "consequent_names": {
+        "oat-milk": "Barista Organic Oat Milk"
+      },
+      "support": 0.05,
+      "confidence": 0.2,
+      "lift": 1.3333,
+      "co_occurrence_count": 1
+    },
+    {
+      "antecedents": [
+        "sourdough"
+      ],
+      "consequents": [
+        "oat-milk"
+      ],
+      "consequent_names": {
+        "oat-milk": "Barista Organic Oat Milk"
+      },
+      "support": 0.05,
+      "confidence": 0.2,
+      "lift": 1.3333,
+      "co_occurrence_count": 1
+    },
+    {
+      "antecedents": [
+        "greek-yogurt"
+      ],
+      "consequents": [
+        "cold-brew"
+      ],
+      "consequent_names": {
+        "cold-brew": "Artisan Cold Brew Coffee"
+      },
+      "support": 0.05,
+      "confidence": 0.2,
+      "lift": 1.3333,
+      "co_occurrence_count": 1
+    },
+    {
+      "antecedents": [
+        "greek-yogurt"
+      ],
+      "consequents": [
+        "oat-milk"
+      ],
+      "consequent_names": {
+        "oat-milk": "Barista Organic Oat Milk"
+      },
+      "support": 0.05,
+      "confidence": 0.2,
+      "lift": 1.3333,
+      "co_occurrence_count": 1
+    },
+    {
+      "antecedents": [
+        "farm-eggs"
+      ],
+      "consequents": [
+        "spinach"
+      ],
+      "consequent_names": {
+        "spinach": "Organic Baby Spinach"
+      },
+      "support": 0.05,
+      "confidence": 0.2,
+      "lift": 1.3333,
+      "co_occurrence_count": 1
+    }
+  ]
+}

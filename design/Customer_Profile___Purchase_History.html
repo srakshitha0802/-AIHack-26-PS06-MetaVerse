@@ -1,0 +1,282 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FreshCart AI — Customer Profile &amp; Purchase History</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="87decaa818636af1===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'fresh-green': '#168653',
+        'soft-mint': '#E8F5ED',
+        'warm-yellow': '#F59E0B',
+        'on-warm-yellow': '#2A1700',
+        'warm-yellow-container': '#FEF3C7',
+        'on-warm-yellow-container': '#451A03',
+        'success': '#168653',
+        'on-success': '#FFFFFF',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#93000A',
+        'light-primary': '#168653',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#E8F5ED',
+        'light-on-primary-container': '#00391F',
+        'light-secondary': '#E8F5ED',
+        'light-on-secondary': '#131E19',
+        'light-secondary-container': '#D9E6DE',
+        'light-on-secondary-container': '#27332E',
+        'light-background': '#F8FAF9',
+        'light-on-background': '#171D19',
+        'light-surface': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F6F8F7',
+        'light-surface-container': '#EFF3F0',
+        'light-surface-container-high': '#E4EAE6',
+        'light-on-surface': '#171D19',
+        'light-on-surface-variant': '#434843',
+        'light-outline': '#737873',
+        'light-outline-variant': '#DFE4DD',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        '2xl': '48px',
+        'section': '56px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Instrument Sans"', 'sans-serif'],
+        'headline': ['"Instrument Sans"', 'sans-serif'],
+        'title': ['"Poppins"', 'sans-serif'],
+        'body': ['"Poppins"', 'sans-serif'],
+        'label': ['"Poppins"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '50px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@500;600;700&amp;family=Poppins:wght@400;500;600;700&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-background text-light-on-surface font-body min-h-screen flex flex-col">
+
+  <!-- Shared App Header -->
+  <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant">
+    <div class="max-w-[1360px] mx-auto px-6 lg:px-8">
+      <div class="flex flex-wrap items-center justify-between gap-4 py-3.5">
+        <div class="flex items-center gap-6">
+          <a href="../home/CustomerHomepage.html" class="flex items-center gap-2.5">
+            <div class="w-9 h-9 rounded-md bg-light-primary text-light-on-primary flex items-center justify-center">
+              <span class="material-symbols-outlined text-[22px]" aria-hidden="true">eco</span>
+            </div>
+            <span class="font-headline text-title-lg text-light-on-surface tracking-tight">FreshCart AI</span>
+          </a>
+          <button type="button" class="hidden md:flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface">
+            <span class="material-symbols-outlined text-[16px] text-light-primary" aria-hidden="true">location_on</span>
+            <span class="text-label-md">San Francisco, 94107</span>
+          </button>
+        </div>
+        <div class="flex-1 max-w-xl order-3 lg:order-2 w-full lg:w-auto">
+          <label class="relative flex items-center w-full">
+            <span class="material-symbols-outlined text-light-outline text-[20px] absolute left-3.5 pointer-events-none" aria-hidden="true">search</span>
+            <input type="search" placeholder="Search fresh produce, organic dairy, snacks..." class="w-full pl-11 pr-4 py-2.5 rounded-full bg-light-surface-container-low border border-light-outline-variant text-body-md text-light-on-surface placeholder:text-light-outline focus:bg-light-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+          </label>
+        </div>
+        <div class="flex items-center gap-2.5 order-2 lg:order-3">
+          <a href="../profile/CustomerProfile.html#wishlist" aria-label="Wishlist" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface border border-light-outline-variant text-light-on-surface-variant">
+            <span class="material-symbols-outlined text-[20px]">favorite</span>
+            <span class="absolute -top-1 -right-1 min-w-4 h-4 px-1 rounded-full bg-warm-yellow text-on-warm-yellow text-label-sm flex items-center justify-center tabular-nums">2</span>
+          </a>
+          <a href="../cart/ShoppingCart.html" class="relative inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-light-primary text-light-on-primary">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">shopping_bag</span>
+            <span class="text-label-md hidden sm:inline">Cart</span>
+            <span class="min-w-[20px] h-5 px-1.5 rounded-full bg-light-surface text-light-primary text-label-sm flex items-center justify-center tabular-nums">3</span>
+          </a>
+          <a href="../profile/CustomerProfile.html" class="inline-flex items-center gap-2 pl-1.5 pr-3 py-1 rounded-full border-2 border-light-primary bg-light-secondary">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCZqVlXIUuoEfFRE1MaMfDTO4YFDGEAakOxORL6Bgfox45oivGM-PKi902Me_3IEhENMDhE5SmKajjsr18hHp7TyO2fuM8Ey0mBdx3qVyTMS_1WYLTg37xxHfNUCqHQ-i-FD1LVlpAzN6t14JrzgrJxk-6jvUU3B3nNU50pfFyndwq0z3OEvd1slf7NMyb6MvbiYVrTStBBk5mzHSj23yXMMu0KFaWCYh-tx8-VT-DKGndQpf5nB4gccdE" alt="Maya Lin" class="w-7 h-7 rounded-full object-cover" data-stitch-original-src="220da4ddb136e027===../../images/avatar_customer.jpg">
+            <span class="text-label-md text-light-on-primary-container hidden sm:inline">Maya</span>
+          </a>
+        </div>
+      </div>
+      <nav aria-label="Primary" class="flex items-center justify-between border-t border-light-outline-variant py-2.5">
+        <div class="flex items-center gap-1">
+          <a href="../home/CustomerHomepage.html" class="px-3.5 py-1.5 rounded-full text-light-on-surface-variant hover:bg-light-surface-container-low text-label-lg">Home</a>
+          <a href="../catalogue/ProductCatalogue.html" class="px-3.5 py-1.5 rounded-full text-light-on-surface-variant hover:bg-light-surface-container-low text-label-lg">Categories</a>
+          <a href="../catalogue/ProductCatalogue.html?filter=offers" class="px-3.5 py-1.5 rounded-full text-light-on-surface-variant hover:bg-light-surface-container-low text-label-lg">Offers</a>
+          <a href="../profile/CustomerProfile.html#orders" class="px-3.5 py-1.5 rounded-full bg-light-secondary text-light-on-primary-container text-label-lg">My Orders</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-[1360px] w-full mx-auto px-6 lg:px-8 py-8 flex flex-col gap-8">
+
+    <!-- Customer Header Card -->
+    <section class="bg-light-surface rounded-xl border border-light-outline-variant p-6 flex flex-wrap items-center justify-between gap-6 shadow-sm">
+      <div class="flex items-center gap-5">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrCZqVlXIUuoEfFRE1MaMfDTO4YFDGEAakOxORL6Bgfox45oivGM-PKi902Me_3IEhENMDhE5SmKajjsr18hHp7TyO2fuM8Ey0mBdx3qVyTMS_1WYLTg37xxHfNUCqHQ-i-FD1LVlpAzN6t14JrzgrJxk-6jvUU3B3nNU50pfFyndwq0z3OEvd1slf7NMyb6MvbiYVrTStBBk5mzHSj23yXMMu0KFaWCYh-tx8-VT-DKGndQpf5nB4gccdE" alt="Maya Lin" class="w-20 h-20 rounded-full object-cover border-2 border-light-primary" data-stitch-original-src="220da4ddb136e027===../../images/avatar_customer.jpg">
+        <div class="flex flex-col gap-1">
+          <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Maya Lin</h1>
+          <p class="text-body-md text-light-on-surface-variant">maya.lin@freshcart.ai • San Francisco, CA 94107</p>
+          <div class="flex flex-wrap items-center gap-2 pt-1">
+            <span class="px-2.5 py-0.5 rounded-full bg-light-secondary text-light-on-primary-container text-label-sm">Organic &amp; Dairy Enthusiast</span>
+            <span class="px-2.5 py-0.5 rounded-full bg-warm-yellow text-on-warm-yellow text-label-sm">18 Orders Completed</span>
+          </div>
+        </div>
+      </div>
+      <div class="flex items-center gap-3">
+        <a href="../admin/AdminDashboard.html" class="px-4 py-2 rounded-md border border-light-outline-variant text-label-md text-light-on-surface hover:bg-light-surface-container-low">View Admin Analytics</a>
+      </div>
+    </section>
+
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+      <!-- Left 8 Cols: Orders + Frequently Purchased + Wishlist -->
+      <div class="lg:col-span-8 flex flex-col gap-8">
+        <!-- Previous Orders -->
+        <section id="orders" class="bg-light-surface rounded-xl border border-light-outline-variant p-6 shadow-sm flex flex-col gap-4">
+          <h2 class="font-headline text-headline-sm text-light-on-surface">Previous Orders</h2>
+          <div class="divide-y divide-light-outline-variant">
+            <div class="py-4 flex flex-wrap items-center justify-between gap-4">
+              <div>
+                <span class="font-mono text-mono-sm text-light-primary">#FC-8492</span>
+                <p class="text-title-sm text-light-on-surface">Organic Greek Yogurt, Hass Avocados, Baby Spinach</p>
+                <span class="text-body-sm text-light-on-surface-variant">Delivered Dec 4, 2026 • 6 items</span>
+              </div>
+              <div class="flex items-center gap-4">
+                <span class="font-headline text-title-md tabular-nums">$34.80</span>
+                <a href="../cart/ShoppingCart.html" class="px-3.5 py-1.5 rounded-md bg-light-secondary text-light-on-primary-container text-label-md hover:bg-light-secondary-container">Reorder</a>
+              </div>
+            </div>
+            <div class="py-4 flex flex-wrap items-center justify-between gap-4">
+              <div>
+                <span class="font-mono text-mono-sm text-light-primary">#FC-8310</span>
+                <p class="text-title-sm text-light-on-surface">Artisan Sourdough, Cultured Butter, Cold Brew</p>
+                <span class="text-body-sm text-light-on-surface-variant">Delivered Nov 26, 2026 • 5 items</span>
+              </div>
+              <div class="flex items-center gap-4">
+                <span class="font-headline text-title-md tabular-nums">$28.45</span>
+                <a href="../cart/ShoppingCart.html" class="px-3.5 py-1.5 rounded-md bg-light-secondary text-light-on-primary-container text-label-md hover:bg-light-secondary-container">Reorder</a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Frequently Purchased & Wishlist -->
+        <section id="wishlist" class="bg-light-surface rounded-xl border border-light-outline-variant p-6 shadow-sm flex flex-col gap-4">
+          <h2 class="font-headline text-headline-sm text-light-on-surface">Frequently Purchased &amp; Wishlist</h2>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+            <article class="rounded-lg border border-light-outline-variant p-3.5 flex flex-col gap-2">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDI78FtBeRllPkKHXg1EdUQMGcA9EFDkmWQmj74KtiCOQU8Vw7gdHzjNXBUGCBH6oOIoYFWIUhYWXx0zXM4T0xKfvKTFJlaDZbpBHs9LGOJKPwL4mjc_O5w08Gu6R1M3vs1WHPf1qLz9ck15-UvGBloDzhX8KCxjS9DTZ7xkUK6QvazOdTUH1qWcu9xn9IYlQfbzZcX9WMGFA6Gr79kXDcG6qAFLf6EF5YKk6ZnvhdTJQFaYodSCuYta-xbQg" alt="Organic Greek Yogurt" class="w-full h-28 object-cover rounded-md" data-stitch-original-src="7293e230617d26ff===../../images/prod_greek_yogurt.jpg">
+              <h3 class="text-title-sm text-light-on-surface">Organic Greek Yogurt</h3>
+              <span class="text-body-sm text-light-on-surface-variant">Bought 7 times</span>
+            </article>
+            <article class="rounded-lg border border-light-outline-variant p-3.5 flex flex-col gap-2">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrB3yDZSwqt-h5UVzEvCYXka8EoMyAnbbUJIiiCqLmlE1CXVpWK8Xqu5E6icBDGM_BOJzecRLnctslzWBK12VL3OcR66ePzwUTSXAZ_4IV7J9T3ut6dKxqRU3tGY--rh4gmXrzhJhuYSX5MolGvgFjbbCir1clxc5SPmginNMQb9Y5QfXWL0DBfFFJ-v6qvdcjwqbvPCkt-80BPZWbgDRnkwQUWtBW-PCknziMHOId5Lri_HSLMAuG8-f5h4" alt="Organic Strawberries" class="w-full h-28 object-cover rounded-md" data-stitch-original-src="7cdf857feaadda8c===../../images/prod_strawberries.jpg">
+              <h3 class="text-title-sm text-light-on-surface">Organic Strawberries</h3>
+              <span class="text-body-sm text-light-on-surface-variant">In Wishlist</span>
+            </article>
+            <article class="rounded-lg border border-light-outline-variant p-3.5 flex flex-col gap-2">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrD4YB4Fyjkpm6yFedTK0mGPm_rlOugXJc0eAeWYCAG_tEDhq9ArcDi9y63Cmp59wZFCp3uB9ozB39SyeEyNuPgPm6VG1D7zxPROqxsO0jjvqcogD10TGl6JYBlFk32wfRltD6WkDYch1GeMotBg1YXMuI1HQrGZBE-ecxVmTywgJpats_CYcNmMg1CC86LHa2fXsm1evLTgonY14LE1aTcfDnbkpvWY1Zk6LPZ8DOfPOLpkfC6PpF5b" alt="Barista Oat Milk" class="w-full h-28 object-cover rounded-md" data-stitch-original-src="b0ff465262a610c6===../../images/prod_oat_milk.jpg">
+              <h3 class="text-title-sm text-light-on-surface">Barista Oat Milk</h3>
+              <span class="text-body-sm text-light-on-surface-variant">Recently Viewed</span>
+            </article>
+          </div>
+        </section>
+      </div>
+
+      <!-- Right 4 Cols: Manage Personalisation Preferences -->
+      <aside class="lg:col-span-4 bg-light-secondary rounded-xl border border-light-outline-variant p-6 flex flex-col gap-5">
+        <div class="flex items-center gap-2">
+          <span class="material-symbols-outlined text-[20px] text-light-primary" aria-hidden="true">tune</span>
+          <h2 class="font-headline text-headline-sm text-light-on-surface">AI Personalisation Preferences</h2>
+        </div>
+        <p class="text-body-sm text-light-on-primary-container">Control how FreshCart AI tailors recommendations, explanations, and basket suggestions.</p>
+
+        <div class="flex flex-col gap-3">
+          <label class="flex items-center justify-between p-3 rounded-lg bg-light-surface border border-light-outline-variant">
+            <span class="text-label-lg text-light-on-surface">Collaborative Filtering</span>
+            <input type="checkbox" checked class="rounded text-light-primary focus:ring-light-primary">
+          </label>
+          <label class="flex items-center justify-between p-3 rounded-lg bg-light-surface border border-light-outline-variant">
+            <span class="text-label-lg text-light-on-surface">Prioritise Organic Items</span>
+            <input type="checkbox" checked class="rounded text-light-primary focus:ring-light-primary">
+          </label>
+          <label class="flex items-center justify-between p-3 rounded-lg bg-light-surface border border-light-outline-variant">
+            <span class="text-label-lg text-light-on-surface">Show AI Explanations</span>
+            <input type="checkbox" checked class="rounded text-light-primary focus:ring-light-primary">
+          </label>
+        </div>
+
+        <div class="flex flex-col gap-2">
+          <h3 class="text-title-sm text-light-on-surface">Favourite Categories</h3>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-3 py-1 rounded-full bg-light-primary text-light-on-primary text-label-md">Fruits &amp; Veg</span>
+            <span class="px-3 py-1 rounded-full bg-light-primary text-light-on-primary text-label-md">Dairy</span>
+            <span class="px-3 py-1 rounded-full bg-light-surface border border-light-outline-variant text-light-on-surface text-label-md">Bakery</span>
+            <span class="px-3 py-1 rounded-full bg-light-surface border border-light-outline-variant text-light-on-surface text-label-md">Beverages</span>
+          </div>
+        </div>
+
+        <button id="save-prefs-btn" type="button" class="w-full py-2.5 rounded-md bg-light-primary text-light-on-primary text-label-lg hover:opacity-95">Save Preferences</button>
+      </aside>
+    </div>
+  </main>
+
+  <script>
+    document.getElementById('save-prefs-btn').addEventListener('click', function () {
+      this.textContent = 'Preferences Saved ✓';
+      setTimeout(() => { this.textContent = 'Save Preferences'; }, 1200);
+    });
+  </script>
+
+
+</body></html>

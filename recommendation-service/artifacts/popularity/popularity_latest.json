@@ -1,0 +1,4562 @@
+{
+  "model_type": "popularity_baseline",
+  "version_id": "v2.0.0_freshcart",
+  "trained_at": "2026-12-08T17:52:01.254340+00:00",
+  "dataset_source": "freshcart_catalogue_export",
+  "is_synthetic_dev": false,
+  "global_ranking": [
+    {
+      "product_id": "butter",
+      "product_name": "Grass-Fed Cultured Butter",
+      "category": "Dairy & Eggs",
+      "order_count": 6,
+      "unique_buyers": 6,
+      "total_quantity": 6,
+      "score": 1.0
+    },
+    {
+      "product_id": "strawberry-jam",
+      "product_name": "Wild Strawberry Fruit Jam",
+      "category": "Snacks",
+      "order_count": 6,
+      "unique_buyers": 6,
+      "total_quantity": 6,
+      "score": 1.0
+    },
+    {
+      "product_id": "avocados",
+      "product_name": "Hass Organic Avocados",
+      "category": "Fruits & Vegetables",
+      "order_count": 5,
+      "unique_buyers": 5,
+      "total_quantity": 5,
+      "score": 0.920782
+    },
+    {
+      "product_id": "farm-eggs",
+      "product_name": "Free-Range Brown Eggs",
+      "category": "Dairy & Eggs",
+      "order_count": 5,
+      "unique_buyers": 5,
+      "total_quantity": 5,
+      "score": 0.920782
+    },
+    {
+      "product_id": "greek-yogurt",
+      "product_name": "Organic Strained Greek Yogurt",
+      "category": "Dairy & Eggs",
+      "order_count": 5,
+      "unique_buyers": 5,
+      "total_quantity": 5,
+      "score": 0.920782
+    },
+    {
+      "product_id": "sourdough",
+      "product_name": "Artisan Sourdough Loaf",
+      "category": "Bakery",
+      "order_count": 5,
+      "unique_buyers": 5,
+      "total_quantity": 5,
+      "score": 0.920782
+    },
+    {
+      "product_id": "toned-milk",
+      "product_name": "Meadowbrook Fresh Toned Milk",
+      "category": "Dairy & Eggs",
+      "order_count": 5,
+      "unique_buyers": 4,
+      "total_quantity": 5,
+      "score": 0.920782
+    },
+    {
+      "product_id": "apples",
+      "product_name": "Royal Gala Apples",
+      "category": "Fruits & Vegetables",
+      "order_count": 4,
+      "unique_buyers": 4,
+      "total_quantity": 4,
+      "score": 0.827087
+    },
+    {
+      "product_id": "granola",
+      "product_name": "Honey Almond Crunch Granola",
+      "category": "Snacks",
+      "order_count": 4,
+      "unique_buyers": 4,
+      "total_quantity": 4,
+      "score": 0.827087
+    },
+    {
+      "product_id": "whole-wheat-bread",
+      "product_name": "Whole Wheat Sandwich Bread",
+      "category": "Bakery",
+      "order_count": 4,
+      "unique_buyers": 4,
+      "total_quantity": 4,
+      "score": 0.827087
+    },
+    {
+      "product_id": "bananas",
+      "product_name": "Yelakki Organic Bananas",
+      "category": "Fruits & Vegetables",
+      "order_count": 3,
+      "unique_buyers": 3,
+      "total_quantity": 3,
+      "score": 0.712414
+    },
+    {
+      "product_id": "cold-brew",
+      "product_name": "Artisan Cold Brew Coffee",
+      "category": "Beverages",
+      "order_count": 3,
+      "unique_buyers": 3,
+      "total_quantity": 3,
+      "score": 0.712414
+    },
+    {
+      "product_id": "oat-milk",
+      "product_name": "Barista Organic Oat Milk",
+      "category": "Beverages",
+      "order_count": 3,
+      "unique_buyers": 3,
+      "total_quantity": 3,
+      "score": 0.712414
+    },
+    {
+      "product_id": "spinach",
+      "product_name": "Organic Baby Spinach",
+      "category": "Fruits & Vegetables",
+      "order_count": 3,
+      "unique_buyers": 3,
+      "total_quantity": 3,
+      "score": 0.712414
+    },
+    {
+      "product_id": "strawberries",
+      "product_name": "Sweet Organic Strawberries",
+      "category": "Fruits & Vegetables",
+      "order_count": 3,
+      "unique_buyers": 3,
+      "total_quantity": 3,
+      "score": 0.712414
+    },
+    {
+      "product_id": "aloe-handwash",
+      "product_name": "Organic Aloe & Tea Tree Hand Wash",
+      "category": "Personal Care",
+      "order_count": 2,
+      "unique_buyers": 2,
+      "total_quantity": 2,
+      "score": 0.564575
+    },
+    {
+      "product_id": "dish-soap",
+      "product_name": "Botanical Citrus Dish Wash Gel",
+      "category": "Household",
+      "order_count": 2,
+      "unique_buyers": 2,
+      "total_quantity": 2,
+      "score": 0.564575
+    },
+    {
+      "product_id": "laundry-liquid",
+      "product_name": "Plant-Based Eco Laundry Liquid",
+      "category": "Household",
+      "order_count": 2,
+      "unique_buyers": 2,
+      "total_quantity": 2,
+      "score": 0.564575
+    },
+    {
+      "product_id": "paneer",
+      "product_name": "Fresh Malai Organic Paneer",
+      "category": "Dairy & Eggs",
+      "order_count": 2,
+      "unique_buyers": 2,
+      "total_quantity": 2,
+      "score": 0.564575
+    },
+    {
+      "product_id": "roasted-almonds",
+      "product_name": "Himalayan Salted Roasted Almonds",
+      "category": "Snacks",
+      "order_count": 2,
+      "unique_buyers": 2,
+      "total_quantity": 2,
+      "score": 0.564575
+    },
+    {
+      "product_id": "tomatoes",
+      "product_name": "Heirloom Cherry Tomatoes",
+      "category": "Fruits & Vegetables",
+      "order_count": 2,
+      "unique_buyers": 2,
+      "total_quantity": 2,
+      "score": 0.564575
+    },
+    {
+      "product_id": "full-cream-milk",
+      "product_name": "Meadowbrook Full Cream Milk",
+      "category": "Dairy & Eggs",
+      "order_count": 1,
+      "unique_buyers": 1,
+      "total_quantity": 1,
+      "score": 0.356207
+    },
+    {
+      "product_id": "green-tea",
+      "product_name": "Darjeeling Organic Green Tea",
+      "category": "Beverages",
+      "order_count": 1,
+      "unique_buyers": 1,
+      "total_quantity": 1,
+      "score": 0.356207
+    },
+    {
+      "product_id": "multigrain-bread",
+      "product_name": "Seeded Multigrain Bread",
+      "category": "Bakery",
+      "order_count": 1,
+      "unique_buyers": 1,
+      "total_quantity": 1,
+      "score": 0.356207
+    },
+    {
+      "product_id": "oat-body-lotion",
+      "product_name": "Soothing Colloidal Oat Body Lotion",
+      "category": "Personal Care",
+      "order_count": 1,
+      "unique_buyers": 1,
+      "total_quantity": 1,
+      "score": 0.356207
+    },
+    {
+      "product_id": "a4-paper",
+      "product_name": "A4 Paper",
+      "category": "Home & Stationery",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "aashirvaad-atta",
+      "product_name": "Aashirvaad Shudh Chakki Whole Wheat Atta",
+      "category": "Staples & Pantry",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "absorbent-cotton",
+      "product_name": "Cotton",
+      "category": "Home & Stationery",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "agarbatti",
+      "product_name": "Agarbatti",
+      "category": "Home & Stationery",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "aluminium-foil",
+      "product_name": "Aluminium Foil",
+      "category": "Household",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "amul-butter",
+      "product_name": "Amul Butter",
+      "category": "Dairy & Eggs",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "amul-cheese-cubes",
+      "product_name": "Amul Cheese Cubes",
+      "category": "Dairy & Eggs",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "amul-cheese-slices",
+      "product_name": "Amul Cheese Slices",
+      "category": "Dairy & Eggs",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "amul-fresh-cream",
+      "product_name": "Amul Fresh Cream",
+      "category": "Dairy & Eggs",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "amul-ghee",
+      "product_name": "Amul Ghee",
+      "category": "Dairy & Eggs",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "amul-gold-milk",
+      "product_name": "Amul Gold Milk",
+      "category": "Dairy & Eggs",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "amul-masti-curd",
+      "product_name": "Amul Masti Dahi (Fresh Curd)",
+      "category": "Dairy & Eggs",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "amul-paneer",
+      "product_name": "Amul Paneer",
+      "category": "Dairy & Eggs",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "amul-taaza-milk",
+      "product_name": "Amul Taaza Toned Milk",
+      "category": "Dairy & Eggs",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "apple-kashmir",
+      "product_name": "Apple \u2013 Kashmir",
+      "category": "Fruits & Vegetables",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "apple-shimla",
+      "product_name": "Apple \u2013 Shimla",
+      "category": "Fruits & Vegetables",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "appy-fizz",
+      "product_name": "Appy Fizz",
+      "category": "Beverages",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "ariel-powder",
+      "product_name": "Ariel Powder",
+      "category": "Household",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "baby-wipes",
+      "product_name": "Baby Wipes",
+      "category": "Baby & Pet Care",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "ball-pen",
+      "product_name": "Ball Pen",
+      "category": "Home & Stationery",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "banana-robusta",
+      "product_name": "Banana \u2013 Robusta",
+      "category": "Fruits & Vegetables",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "batteries-aa",
+      "product_name": "Batteries AA",
+      "category": "Home & Stationery",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "beetroot",
+      "product_name": "Beetroot",
+      "category": "Fruits & Vegetables",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "besan",
+      "product_name": "Besan",
+      "category": "Staples & Pantry",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "bingo-mad-angles",
+      "product_name": "Bingo Mad Angles",
+      "category": "Snacks",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "bisleri-water",
+      "product_name": "Bisleri Water",
+      "category": "Beverages",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "bitter-gourd",
+      "product_name": "Bitter Gourd",
+      "category": "Fruits & Vegetables",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "black-pepper",
+      "product_name": "Black Pepper",
+      "category": "Staples & Pantry",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "bottle-gourd",
+      "product_name": "Bottle Gourd",
+      "category": "Fruits & Vegetables",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "bourbon",
+      "product_name": "Bourbon",
+      "category": "Snacks",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "bournvita",
+      "product_name": "Bournvita",
+      "category": "Beverages",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "brinjal",
+      "product_name": "Brinjal",
+      "category": "Fruits & Vegetables",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "britannia-50-50",
+      "product_name": "50-50",
+      "category": "Snacks",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "britannia-brown-bread",
+      "product_name": "Britannia 100% Whole Wheat Bread",
+      "category": "Bakery",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "bru-instant-coffee",
+      "product_name": "Bru Instant Coffee-Chicory Blend",
+      "category": "Beverages",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "buttermilk",
+      "product_name": "Buttermilk",
+      "category": "Dairy & Eggs",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "cabbage",
+      "product_name": "Cabbage",
+      "category": "Fruits & Vegetables",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "cadbury-5-star",
+      "product_name": "5 Star",
+      "category": "Snacks",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "cadbury-dairy-milk",
+      "product_name": "Dairy Milk",
+      "category": "Snacks",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "capsicum",
+      "product_name": "Capsicum",
+      "category": "Fruits & Vegetables",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "cardamom",
+      "product_name": "Cardamom",
+      "category": "Staples & Pantry",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "carrot",
+      "product_name": "Carrot",
+      "category": "Fruits & Vegetables",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "cat-litter",
+      "product_name": "Cat Litter",
+      "category": "Baby & Pet Care",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "cauliflower",
+      "product_name": "Cauliflower",
+      "category": "Fruits & Vegetables",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "cerelac",
+      "product_name": "Cerelac",
+      "category": "Baby & Pet Care",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "chana-dal",
+      "product_name": "Chana Dal",
+      "category": "Staples & Pantry",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "chicken-boneless",
+      "product_name": "Chicken Boneless",
+      "category": "Meat & Frozen",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "chicken-breast",
+      "product_name": "Chicken Breast",
+      "category": "Meat & Frozen",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "chicken-curry-cut",
+      "product_name": "Chicken Curry Cut",
+      "category": "Meat & Frozen",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "chicken-wings",
+      "product_name": "Chicken Wings",
+      "category": "Meat & Frozen",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "cinnamon",
+      "product_name": "Cinnamon",
+      "category": "Staples & Pantry",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "cling-film",
+      "product_name": "Cling Film",
+      "category": "Home & Stationery",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "clinic-plus-shampoo",
+      "product_name": "Clinic Plus Shampoo",
+      "category": "Personal Care",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "closeup-toothpaste",
+      "product_name": "Closeup Toothpaste",
+      "category": "Personal Care",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "coca-cola",
+      "product_name": "Coca-Cola",
+      "category": "Beverages",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "coconut-whole",
+      "product_name": "Coconut",
+      "category": "Fruits & Vegetables",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "colgate-toothpaste",
+      "product_name": "Colgate Toothpaste",
+      "category": "Personal Care",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "colin-glass-cleaner",
+      "product_name": "Colin Glass Cleaner",
+      "category": "Household",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "cooking-coconut-oil",
+      "product_name": "Coconut Oil",
+      "category": "Staples & Pantry",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "coriander-leaves",
+      "product_name": "Coriander Leaves",
+      "category": "Fruits & Vegetables",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "coriander-powder",
+      "product_name": "Coriander Powder",
+      "category": "Staples & Pantry",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "country-delight-milk",
+      "product_name": "Country Delight Farm Fresh Cow Milk",
+      "category": "Dairy & Eggs",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "crunchy-muesli",
+      "product_name": "Muesli",
+      "category": "Instant & Breakfast",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "cucumber",
+      "product_name": "Cucumber",
+      "category": "Fruits & Vegetables",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "cumin-seeds",
+      "product_name": "Cumin Seeds",
+      "category": "Staples & Pantry",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "curry-leaves",
+      "product_name": "Curry Leaves",
+      "category": "Fruits & Vegetables",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "daawat-basmati-rice",
+      "product_name": "Daawat Rozana Gold Basmati Rice",
+      "category": "Staples & Pantry",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "dark-chocolate",
+      "product_name": "70% Single-Origin Dark Chocolate",
+      "category": "Snacks",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "dettol-disinfectant",
+      "product_name": "Dettol Disinfectant Liquid",
+      "category": "Household",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "dettol-soap",
+      "product_name": "Dettol Soap",
+      "category": "Personal Care",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "dog-treats",
+      "product_name": "Dog Treats",
+      "category": "Baby & Pet Care",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "domex-toilet-cleaner",
+      "product_name": "Domex Toilet Cleaner",
+      "category": "Household",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "dove-shampoo",
+      "product_name": "Dove Shampoo",
+      "category": "Personal Care",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "dove-soap",
+      "product_name": "Dove Soap",
+      "category": "Personal Care",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "dragon-fruit",
+      "product_name": "Dragon Fruit",
+      "category": "Fruits & Vegetables",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "drumstick",
+      "product_name": "Drumstick",
+      "category": "Fruits & Vegetables",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "fanta",
+      "product_name": "Fanta",
+      "category": "Beverages",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "farm-potatoes",
+      "product_name": "Farm Fresh Agra Potatoes",
+      "category": "Fruits & Vegetables",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "ferrero-rocher",
+      "product_name": "Ferrero Rocher",
+      "category": "Snacks",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "fevicol",
+      "product_name": "Fevicol",
+      "category": "Home & Stationery",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "fish-basa",
+      "product_name": "Fish \u2013 Basa",
+      "category": "Meat & Frozen",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "fish-rohu",
+      "product_name": "Fish \u2013 Rohu",
+      "category": "Meat & Frozen",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "fortune-soyabean-oil",
+      "product_name": "Fortune Soyabean Oil",
+      "category": "Staples & Pantry",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "fortune-sunflower-oil",
+      "product_name": "Fortune Sunlite Refined Sunflower Oil",
+      "category": "Staples & Pantry",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "french-beans",
+      "product_name": "Beans",
+      "category": "Fruits & Vegetables",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "fresh-eggs",
+      "product_name": "Fresh Eggs",
+      "category": "Dairy & Eggs",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "fresh-pav",
+      "product_name": "Pav",
+      "category": "Bakery",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "fresh-prawns",
+      "product_name": "Prawns",
+      "category": "Meat & Frozen",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "fresh-tomato",
+      "product_name": "Tomato",
+      "category": "Fruits & Vegetables",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "frooti",
+      "product_name": "Frooti",
+      "category": "Beverages",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "frozen-french-fries",
+      "product_name": "Frozen French Fries",
+      "category": "Meat & Frozen",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "frozen-green-peas",
+      "product_name": "Frozen Green Peas",
+      "category": "Meat & Frozen",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "frozen-nuggets",
+      "product_name": "Frozen Nuggets",
+      "category": "Meat & Frozen",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "frozen-paratha",
+      "product_name": "Frozen Paratha",
+      "category": "Meat & Frozen",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "frozen-sweet-corn",
+      "product_name": "Frozen Sweet Corn",
+      "category": "Meat & Frozen",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "fruit-cake",
+      "product_name": "Cake",
+      "category": "Bakery",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "garam-masala",
+      "product_name": "Garam Masala",
+      "category": "Staples & Pantry",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "garbage-bags",
+      "product_name": "Garbage Bags",
+      "category": "Household",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "garbage-bin",
+      "product_name": "Garbage Bin",
+      "category": "Home & Stationery",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "garlic",
+      "product_name": "Garlic",
+      "category": "Fruits & Vegetables",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "garnier-face-wash",
+      "product_name": "Garnier Face Wash",
+      "category": "Personal Care",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "ginger",
+      "product_name": "Ginger",
+      "category": "Fruits & Vegetables",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "ginger-garlic-paste",
+      "product_name": "Ginger Garlic Paste",
+      "category": "Staples & Pantry",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "good-day",
+      "product_name": "Good Day",
+      "category": "Snacks",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "grapes-black",
+      "product_name": "Grapes \u2013 Black",
+      "category": "Fruits & Vegetables",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "grapes-green",
+      "product_name": "Grapes \u2013 Green",
+      "category": "Fruits & Vegetables",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "graphite-pencil",
+      "product_name": "Pencil",
+      "category": "Home & Stationery",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "green-chilli",
+      "product_name": "Green Chilli",
+      "category": "Fruits & Vegetables",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "green-moong",
+      "product_name": "Green Moong",
+      "category": "Staples & Pantry",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "green-peas",
+      "product_name": "Green Peas",
+      "category": "Fruits & Vegetables",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "groundnut-oil",
+      "product_name": "Groundnut Oil",
+      "category": "Staples & Pantry",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "guava",
+      "product_name": "Guava",
+      "category": "Fruits & Vegetables",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "haldiram-aloo-bhujia",
+      "product_name": "Haldiram Aloo Bhujia",
+      "category": "Snacks",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "haldiram-bhujia",
+      "product_name": "Haldiram Bhujia",
+      "category": "Snacks",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "harpic-toilet-cleaner",
+      "product_name": "Harpic Toilet Cleaner",
+      "category": "Household",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "head-and-shoulders",
+      "product_name": "Head & Shoulders",
+      "category": "Personal Care",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "heritage-toned-milk",
+      "product_name": "Heritage Toned Milk",
+      "category": "Dairy & Eggs",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "hide-and-seek",
+      "product_name": "Hide & Seek",
+      "category": "Snacks",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "himalaya-baby-powder",
+      "product_name": "Himalaya Baby Powder",
+      "category": "Baby & Pet Care",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "himalaya-face-wash",
+      "product_name": "Himalaya Face Wash",
+      "category": "Personal Care",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "horlicks",
+      "product_name": "Horlicks",
+      "category": "Beverages",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "huggies-diapers",
+      "product_name": "Huggies Diapers",
+      "category": "Baby & Pet Care",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "india-gate-basmati-rice",
+      "product_name": "India Gate Basmati Rice",
+      "category": "Staples & Pantry",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "jaggery",
+      "product_name": "Jaggery",
+      "category": "Staples & Pantry",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "johnsons-baby-lotion",
+      "product_name": "Johnson's Baby Lotion",
+      "category": "Baby & Pet Care",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "johnsons-baby-shampoo",
+      "product_name": "Johnson's Baby Shampoo",
+      "category": "Baby & Pet Care",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "kabuli-chana",
+      "product_name": "Kabuli Chana",
+      "category": "Staples & Pantry",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "kelloggs-corn-flakes",
+      "product_name": "Kellogg's Corn Flakes",
+      "category": "Instant & Breakfast",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "kinley-water",
+      "product_name": "Kinley Water",
+      "category": "Beverages",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "kissan-tomato-ketchup",
+      "product_name": "Kissan Tomato Ketchup",
+      "category": "Instant & Breakfast",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "kitchen-sponge",
+      "product_name": "Kitchen Sponge",
+      "category": "Home & Stationery",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "kitchen-tissue",
+      "product_name": "Kitchen Tissue",
+      "category": "Household",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "kitkat",
+      "product_name": "KitKat",
+      "category": "Snacks",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "kiwi",
+      "product_name": "Kiwi",
+      "category": "Fruits & Vegetables",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "knorr-soup",
+      "product_name": "Knorr Soup",
+      "category": "Instant & Breakfast",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "kurkure-masala-munch",
+      "product_name": "Kurkure Masala Munch",
+      "category": "Snacks",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "ladies-finger",
+      "product_name": "Ladies Finger",
+      "category": "Fruits & Vegetables",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "lakme-sunscreen",
+      "product_name": "Lakme Sunscreen",
+      "category": "Personal Care",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "lays-classic-salted",
+      "product_name": "Lays Classic Salted",
+      "category": "Snacks",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "lays-cream-onion",
+      "product_name": "Lays Cream & Onion",
+      "category": "Snacks",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "led-bulb-9w",
+      "product_name": "LED Bulb",
+      "category": "Home & Stationery",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "lemon",
+      "product_name": "Lemon",
+      "category": "Fruits & Vegetables",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "lifebuoy-soap",
+      "product_name": "Lifebuoy Soap",
+      "category": "Personal Care",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "lizol-floor-cleaner",
+      "product_name": "Lizol Floor Cleaner",
+      "category": "Household",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "lunch-box",
+      "product_name": "Lunch Box",
+      "category": "Home & Stationery",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "lux-soap",
+      "product_name": "Lux Soap",
+      "category": "Personal Care",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "maaza",
+      "product_name": "Maaza",
+      "category": "Beverages",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "maggi-masala",
+      "product_name": "Maggi Masala",
+      "category": "Instant & Breakfast",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "maida",
+      "product_name": "Maida",
+      "category": "Staples & Pantry",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "mango-seasonal",
+      "product_name": "Mango \u2013 Seasonal",
+      "category": "Fruits & Vegetables",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "marie-gold",
+      "product_name": "Marie Gold",
+      "category": "Snacks",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "masoor-dal",
+      "product_name": "Masoor Dal",
+      "category": "Staples & Pantry",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "matchbox",
+      "product_name": "Matchbox",
+      "category": "Home & Stationery",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "milk-bikis",
+      "product_name": "Milk Bikis",
+      "category": "Snacks",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "moong-dal",
+      "product_name": "Moong Dal",
+      "category": "Staples & Pantry",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "moong-dal-namkeen",
+      "product_name": "Moong Dal Namkeen",
+      "category": "Snacks",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "mosquito-repellent",
+      "product_name": "Mosquito Repellent",
+      "category": "Home & Stationery",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "mother-dairy-curd",
+      "product_name": "Mother Dairy Curd",
+      "category": "Dairy & Eggs",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "muskmelon",
+      "product_name": "Muskmelon",
+      "category": "Fruits & Vegetables",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "mustard-oil",
+      "product_name": "Mustard Oil",
+      "category": "Staples & Pantry",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "mustard-seeds",
+      "product_name": "Mustard Seeds",
+      "category": "Staples & Pantry",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "mutton-curry-cut",
+      "product_name": "Mutton Curry Cut",
+      "category": "Meat & Frozen",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "nandini-milk",
+      "product_name": "Nandini GoodLife Toned Milk",
+      "category": "Dairy & Eggs",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "nescafe-classic",
+      "product_name": "Nescafe Classic",
+      "category": "Beverages",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "nestle-munch",
+      "product_name": "Munch",
+      "category": "Snacks",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "nivea-body-lotion",
+      "product_name": "Nivea Body Lotion",
+      "category": "Personal Care",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "nivea-deodorant",
+      "product_name": "Nivea Deodorant",
+      "category": "Personal Care",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "oral-b-toothbrush",
+      "product_name": "Oral-B Toothbrush",
+      "category": "Personal Care",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "orange-nagpur",
+      "product_name": "Orange",
+      "category": "Fruits & Vegetables",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "oreo",
+      "product_name": "Oreo",
+      "category": "Snacks",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "pampers-diapers",
+      "product_name": "Pampers Diapers",
+      "category": "Baby & Pet Care",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "papaya",
+      "product_name": "Papaya",
+      "category": "Fruits & Vegetables",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "paper-boat-aam-panna",
+      "product_name": "Paper Boat Aam Panna",
+      "category": "Beverages",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "paper-cups",
+      "product_name": "Paper Cups",
+      "category": "Home & Stationery",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "paper-plates",
+      "product_name": "Paper Plates",
+      "category": "Home & Stationery",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "parachute-coconut-oil",
+      "product_name": "Parachute Coconut Oil",
+      "category": "Personal Care",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "parle-g",
+      "product_name": "Parle-G",
+      "category": "Snacks",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "peanut-butter",
+      "product_name": "Peanut Butter",
+      "category": "Instant & Breakfast",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "pears-soap",
+      "product_name": "Pears Soap",
+      "category": "Personal Care",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "pedigree-dog-food",
+      "product_name": "Pedigree Dog Food",
+      "category": "Baby & Pet Care",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "pepsi",
+      "product_name": "Pepsi",
+      "category": "Beverages",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "pineapple",
+      "product_name": "Pineapple",
+      "category": "Fruits & Vegetables",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "poha",
+      "product_name": "Poha",
+      "category": "Staples & Pantry",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "pomegranate",
+      "product_name": "Pomegranate",
+      "category": "Fruits & Vegetables",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "ponds-face-wash",
+      "product_name": "Pond's Face Wash",
+      "category": "Personal Care",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "pril-dishwash-liquid",
+      "product_name": "Pril Dishwash Liquid",
+      "category": "Household",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "quaker-oats",
+      "product_name": "Quaker Oats",
+      "category": "Instant & Breakfast",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "radish",
+      "product_name": "Radish",
+      "category": "Fruits & Vegetables",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "ragi-flour",
+      "product_name": "Ragi Flour",
+      "category": "Staples & Pantry",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "rajma",
+      "product_name": "Rajma",
+      "category": "Staples & Pantry",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "ready-to-eat-poha",
+      "product_name": "Ready-to-eat Poha",
+      "category": "Instant & Breakfast",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "ready-to-eat-upma",
+      "product_name": "Ready-to-eat Upma",
+      "category": "Instant & Breakfast",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "real-mixed-fruit-juice",
+      "product_name": "Real Mixed Fruit Juice",
+      "category": "Beverages",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "red-bull",
+      "product_name": "Red Bull",
+      "category": "Beverages",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "red-chilli-powder",
+      "product_name": "Red Chilli Powder",
+      "category": "Staples & Pantry",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "red-onions",
+      "product_name": "Fresh Nashik Red Onions",
+      "category": "Fruits & Vegetables",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "refined-sugar",
+      "product_name": "Sugar",
+      "category": "Staples & Pantry",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "regular-rice",
+      "product_name": "Regular Rice",
+      "category": "Staples & Pantry",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "rice-flour",
+      "product_name": "Rice Flour",
+      "category": "Staples & Pantry",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "rin-detergent",
+      "product_name": "Rin Detergent",
+      "category": "Household",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "ruled-notebook",
+      "product_name": "Notebook",
+      "category": "Home & Stationery",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "sabudana",
+      "product_name": "Sabudana",
+      "category": "Staples & Pantry",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "saffola-oats",
+      "product_name": "Saffola Oats",
+      "category": "Instant & Breakfast",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "scissors",
+      "product_name": "Scissors",
+      "category": "Home & Stationery",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "scrub-pads",
+      "product_name": "Scrub Pads",
+      "category": "Household",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "sensodyne-toothpaste",
+      "product_name": "Sensodyne Toothpaste",
+      "category": "Personal Care",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "sewing-kit",
+      "product_name": "Sewing Kit",
+      "category": "Home & Stationery",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "snickers",
+      "product_name": "Snickers",
+      "category": "Snacks",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "sona-masoori-rice",
+      "product_name": "Sona Masoori Rice",
+      "category": "Staples & Pantry",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "sooji-rava",
+      "product_name": "Sooji / Rava",
+      "category": "Staples & Pantry",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "south-mixture",
+      "product_name": "Mixture",
+      "category": "Snacks",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "sprite",
+      "product_name": "Sprite",
+      "category": "Beverages",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "stainless-steel-plate",
+      "product_name": "Stainless Steel Plate",
+      "category": "Home & Stationery",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "stayfree-pads",
+      "product_name": "Stayfree Pads",
+      "category": "Personal Care",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "steel-spoon",
+      "product_name": "Steel Spoon",
+      "category": "Home & Stationery",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "sticky-notes",
+      "product_name": "Sticky Notes",
+      "category": "Home & Stationery",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "sting-energy",
+      "product_name": "Sting",
+      "category": "Beverages",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "storage-container",
+      "product_name": "Storage Container",
+      "category": "Home & Stationery",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "sunsilk-shampoo",
+      "product_name": "Sunsilk Shampoo",
+      "category": "Personal Care",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "surf-excel-powder",
+      "product_name": "Surf Excel Powder",
+      "category": "Household",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "sweet-lassi",
+      "product_name": "Lassi",
+      "category": "Dairy & Eggs",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "sweet-lime-mosambi",
+      "product_name": "Sweet Lime (Mosambi)",
+      "category": "Fruits & Vegetables",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "sweet-potato",
+      "product_name": "Sweet Potato",
+      "category": "Fruits & Vegetables",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "taj-mahal-tea",
+      "product_name": "Brooke Bond Taj Mahal Leaf Tea",
+      "category": "Beverages",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "tamarind",
+      "product_name": "Tamarind",
+      "category": "Staples & Pantry",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "tata-salt",
+      "product_name": "Tata Vacuum Evaporated Iodised Salt",
+      "category": "Staples & Pantry",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "tata-tea-gold",
+      "product_name": "Tata Tea Gold",
+      "category": "Beverages",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "tata-toor-dal",
+      "product_name": "Tata Sampann Unpolished Toor Dal",
+      "category": "Staples & Pantry",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "thums-up",
+      "product_name": "Thums Up",
+      "category": "Beverages",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "tide-powder",
+      "product_name": "Tide Powder",
+      "category": "Household",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "top-ramen",
+      "product_name": "Top Ramen",
+      "category": "Instant & Breakfast",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "tropicana-orange-juice",
+      "product_name": "Tropicana Orange Juice",
+      "category": "Beverages",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "turmeric-powder",
+      "product_name": "Turmeric Powder",
+      "category": "Staples & Pantry",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "urad-dal",
+      "product_name": "Urad Dal",
+      "category": "Staples & Pantry",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "vaseline-jelly",
+      "product_name": "Vaseline Petroleum Jelly",
+      "category": "Personal Care",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "veg-mayonnaise",
+      "product_name": "Mayonnaise",
+      "category": "Instant & Breakfast",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "vim-dishwash-bar",
+      "product_name": "Vim Dishwash Bar",
+      "category": "Household",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "vim-dishwash-gel",
+      "product_name": "Vim Dishwash Gel",
+      "category": "Household",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "water-bottle-1l",
+      "product_name": "Water Bottle",
+      "category": "Home & Stationery",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "watermelon",
+      "product_name": "Watermelon",
+      "category": "Fruits & Vegetables",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "whiskas-cat-food",
+      "product_name": "Whiskas Cat Food",
+      "category": "Baby & Pet Care",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "whisper-pads",
+      "product_name": "Whisper Pads",
+      "category": "Personal Care",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "white-sandwich-bread",
+      "product_name": "Bread",
+      "category": "Bakery",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "yippee-noodles",
+      "product_name": "Yippee Noodles",
+      "category": "Instant & Breakfast",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    },
+    {
+      "product_id": "zip-lock-bags",
+      "product_name": "Zip Lock Bags",
+      "category": "Home & Stationery",
+      "order_count": 0,
+      "unique_buyers": 0,
+      "total_quantity": 0,
+      "score": 0.0
+    }
+  ],
+  "category_rankings": {
+    "Dairy & Eggs": [
+      {
+        "product_id": "butter",
+        "product_name": "Grass-Fed Cultured Butter",
+        "category": "Dairy & Eggs",
+        "order_count": 6,
+        "unique_buyers": 6,
+        "total_quantity": 6,
+        "score": 1.0
+      },
+      {
+        "product_id": "farm-eggs",
+        "product_name": "Free-Range Brown Eggs",
+        "category": "Dairy & Eggs",
+        "order_count": 5,
+        "unique_buyers": 5,
+        "total_quantity": 5,
+        "score": 0.920782
+      },
+      {
+        "product_id": "greek-yogurt",
+        "product_name": "Organic Strained Greek Yogurt",
+        "category": "Dairy & Eggs",
+        "order_count": 5,
+        "unique_buyers": 5,
+        "total_quantity": 5,
+        "score": 0.920782
+      },
+      {
+        "product_id": "toned-milk",
+        "product_name": "Meadowbrook Fresh Toned Milk",
+        "category": "Dairy & Eggs",
+        "order_count": 5,
+        "unique_buyers": 4,
+        "total_quantity": 5,
+        "score": 0.920782
+      },
+      {
+        "product_id": "paneer",
+        "product_name": "Fresh Malai Organic Paneer",
+        "category": "Dairy & Eggs",
+        "order_count": 2,
+        "unique_buyers": 2,
+        "total_quantity": 2,
+        "score": 0.564575
+      },
+      {
+        "product_id": "full-cream-milk",
+        "product_name": "Meadowbrook Full Cream Milk",
+        "category": "Dairy & Eggs",
+        "order_count": 1,
+        "unique_buyers": 1,
+        "total_quantity": 1,
+        "score": 0.356207
+      },
+      {
+        "product_id": "amul-butter",
+        "product_name": "Amul Butter",
+        "category": "Dairy & Eggs",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "amul-cheese-cubes",
+        "product_name": "Amul Cheese Cubes",
+        "category": "Dairy & Eggs",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "amul-cheese-slices",
+        "product_name": "Amul Cheese Slices",
+        "category": "Dairy & Eggs",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "amul-fresh-cream",
+        "product_name": "Amul Fresh Cream",
+        "category": "Dairy & Eggs",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "amul-ghee",
+        "product_name": "Amul Ghee",
+        "category": "Dairy & Eggs",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "amul-gold-milk",
+        "product_name": "Amul Gold Milk",
+        "category": "Dairy & Eggs",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "amul-masti-curd",
+        "product_name": "Amul Masti Dahi (Fresh Curd)",
+        "category": "Dairy & Eggs",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "amul-paneer",
+        "product_name": "Amul Paneer",
+        "category": "Dairy & Eggs",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "amul-taaza-milk",
+        "product_name": "Amul Taaza Toned Milk",
+        "category": "Dairy & Eggs",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "buttermilk",
+        "product_name": "Buttermilk",
+        "category": "Dairy & Eggs",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "country-delight-milk",
+        "product_name": "Country Delight Farm Fresh Cow Milk",
+        "category": "Dairy & Eggs",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "fresh-eggs",
+        "product_name": "Fresh Eggs",
+        "category": "Dairy & Eggs",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "heritage-toned-milk",
+        "product_name": "Heritage Toned Milk",
+        "category": "Dairy & Eggs",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "mother-dairy-curd",
+        "product_name": "Mother Dairy Curd",
+        "category": "Dairy & Eggs",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "nandini-milk",
+        "product_name": "Nandini GoodLife Toned Milk",
+        "category": "Dairy & Eggs",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "sweet-lassi",
+        "product_name": "Lassi",
+        "category": "Dairy & Eggs",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      }
+    ],
+    "Fruits & Vegetables": [
+      {
+        "product_id": "avocados",
+        "product_name": "Hass Organic Avocados",
+        "category": "Fruits & Vegetables",
+        "order_count": 5,
+        "unique_buyers": 5,
+        "total_quantity": 5,
+        "score": 0.920782
+      },
+      {
+        "product_id": "apples",
+        "product_name": "Royal Gala Apples",
+        "category": "Fruits & Vegetables",
+        "order_count": 4,
+        "unique_buyers": 4,
+        "total_quantity": 4,
+        "score": 0.827087
+      },
+      {
+        "product_id": "bananas",
+        "product_name": "Yelakki Organic Bananas",
+        "category": "Fruits & Vegetables",
+        "order_count": 3,
+        "unique_buyers": 3,
+        "total_quantity": 3,
+        "score": 0.712414
+      },
+      {
+        "product_id": "spinach",
+        "product_name": "Organic Baby Spinach",
+        "category": "Fruits & Vegetables",
+        "order_count": 3,
+        "unique_buyers": 3,
+        "total_quantity": 3,
+        "score": 0.712414
+      },
+      {
+        "product_id": "strawberries",
+        "product_name": "Sweet Organic Strawberries",
+        "category": "Fruits & Vegetables",
+        "order_count": 3,
+        "unique_buyers": 3,
+        "total_quantity": 3,
+        "score": 0.712414
+      },
+      {
+        "product_id": "tomatoes",
+        "product_name": "Heirloom Cherry Tomatoes",
+        "category": "Fruits & Vegetables",
+        "order_count": 2,
+        "unique_buyers": 2,
+        "total_quantity": 2,
+        "score": 0.564575
+      },
+      {
+        "product_id": "apple-kashmir",
+        "product_name": "Apple \u2013 Kashmir",
+        "category": "Fruits & Vegetables",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "apple-shimla",
+        "product_name": "Apple \u2013 Shimla",
+        "category": "Fruits & Vegetables",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "banana-robusta",
+        "product_name": "Banana \u2013 Robusta",
+        "category": "Fruits & Vegetables",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "beetroot",
+        "product_name": "Beetroot",
+        "category": "Fruits & Vegetables",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "bitter-gourd",
+        "product_name": "Bitter Gourd",
+        "category": "Fruits & Vegetables",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "bottle-gourd",
+        "product_name": "Bottle Gourd",
+        "category": "Fruits & Vegetables",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "brinjal",
+        "product_name": "Brinjal",
+        "category": "Fruits & Vegetables",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "cabbage",
+        "product_name": "Cabbage",
+        "category": "Fruits & Vegetables",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "capsicum",
+        "product_name": "Capsicum",
+        "category": "Fruits & Vegetables",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "carrot",
+        "product_name": "Carrot",
+        "category": "Fruits & Vegetables",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "cauliflower",
+        "product_name": "Cauliflower",
+        "category": "Fruits & Vegetables",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "coconut-whole",
+        "product_name": "Coconut",
+        "category": "Fruits & Vegetables",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "coriander-leaves",
+        "product_name": "Coriander Leaves",
+        "category": "Fruits & Vegetables",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "cucumber",
+        "product_name": "Cucumber",
+        "category": "Fruits & Vegetables",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "curry-leaves",
+        "product_name": "Curry Leaves",
+        "category": "Fruits & Vegetables",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "dragon-fruit",
+        "product_name": "Dragon Fruit",
+        "category": "Fruits & Vegetables",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "drumstick",
+        "product_name": "Drumstick",
+        "category": "Fruits & Vegetables",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "farm-potatoes",
+        "product_name": "Farm Fresh Agra Potatoes",
+        "category": "Fruits & Vegetables",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "french-beans",
+        "product_name": "Beans",
+        "category": "Fruits & Vegetables",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      }
+    ],
+    "Bakery": [
+      {
+        "product_id": "sourdough",
+        "product_name": "Artisan Sourdough Loaf",
+        "category": "Bakery",
+        "order_count": 5,
+        "unique_buyers": 5,
+        "total_quantity": 5,
+        "score": 0.920782
+      },
+      {
+        "product_id": "whole-wheat-bread",
+        "product_name": "Whole Wheat Sandwich Bread",
+        "category": "Bakery",
+        "order_count": 4,
+        "unique_buyers": 4,
+        "total_quantity": 4,
+        "score": 0.827087
+      },
+      {
+        "product_id": "multigrain-bread",
+        "product_name": "Seeded Multigrain Bread",
+        "category": "Bakery",
+        "order_count": 1,
+        "unique_buyers": 1,
+        "total_quantity": 1,
+        "score": 0.356207
+      },
+      {
+        "product_id": "britannia-brown-bread",
+        "product_name": "Britannia 100% Whole Wheat Bread",
+        "category": "Bakery",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "fresh-pav",
+        "product_name": "Pav",
+        "category": "Bakery",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "fruit-cake",
+        "product_name": "Cake",
+        "category": "Bakery",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "white-sandwich-bread",
+        "product_name": "Bread",
+        "category": "Bakery",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      }
+    ],
+    "Snacks": [
+      {
+        "product_id": "strawberry-jam",
+        "product_name": "Wild Strawberry Fruit Jam",
+        "category": "Snacks",
+        "order_count": 6,
+        "unique_buyers": 6,
+        "total_quantity": 6,
+        "score": 1.0
+      },
+      {
+        "product_id": "granola",
+        "product_name": "Honey Almond Crunch Granola",
+        "category": "Snacks",
+        "order_count": 4,
+        "unique_buyers": 4,
+        "total_quantity": 4,
+        "score": 0.827087
+      },
+      {
+        "product_id": "roasted-almonds",
+        "product_name": "Himalayan Salted Roasted Almonds",
+        "category": "Snacks",
+        "order_count": 2,
+        "unique_buyers": 2,
+        "total_quantity": 2,
+        "score": 0.564575
+      },
+      {
+        "product_id": "bingo-mad-angles",
+        "product_name": "Bingo Mad Angles",
+        "category": "Snacks",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "bourbon",
+        "product_name": "Bourbon",
+        "category": "Snacks",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "britannia-50-50",
+        "product_name": "50-50",
+        "category": "Snacks",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "cadbury-5-star",
+        "product_name": "5 Star",
+        "category": "Snacks",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "cadbury-dairy-milk",
+        "product_name": "Dairy Milk",
+        "category": "Snacks",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "dark-chocolate",
+        "product_name": "70% Single-Origin Dark Chocolate",
+        "category": "Snacks",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "ferrero-rocher",
+        "product_name": "Ferrero Rocher",
+        "category": "Snacks",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "good-day",
+        "product_name": "Good Day",
+        "category": "Snacks",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "haldiram-aloo-bhujia",
+        "product_name": "Haldiram Aloo Bhujia",
+        "category": "Snacks",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "haldiram-bhujia",
+        "product_name": "Haldiram Bhujia",
+        "category": "Snacks",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "hide-and-seek",
+        "product_name": "Hide & Seek",
+        "category": "Snacks",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "kitkat",
+        "product_name": "KitKat",
+        "category": "Snacks",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "kurkure-masala-munch",
+        "product_name": "Kurkure Masala Munch",
+        "category": "Snacks",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "lays-classic-salted",
+        "product_name": "Lays Classic Salted",
+        "category": "Snacks",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "lays-cream-onion",
+        "product_name": "Lays Cream & Onion",
+        "category": "Snacks",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "marie-gold",
+        "product_name": "Marie Gold",
+        "category": "Snacks",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "milk-bikis",
+        "product_name": "Milk Bikis",
+        "category": "Snacks",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "moong-dal-namkeen",
+        "product_name": "Moong Dal Namkeen",
+        "category": "Snacks",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "nestle-munch",
+        "product_name": "Munch",
+        "category": "Snacks",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "oreo",
+        "product_name": "Oreo",
+        "category": "Snacks",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "parle-g",
+        "product_name": "Parle-G",
+        "category": "Snacks",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "snickers",
+        "product_name": "Snickers",
+        "category": "Snacks",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      }
+    ],
+    "Beverages": [
+      {
+        "product_id": "cold-brew",
+        "product_name": "Artisan Cold Brew Coffee",
+        "category": "Beverages",
+        "order_count": 3,
+        "unique_buyers": 3,
+        "total_quantity": 3,
+        "score": 0.712414
+      },
+      {
+        "product_id": "oat-milk",
+        "product_name": "Barista Organic Oat Milk",
+        "category": "Beverages",
+        "order_count": 3,
+        "unique_buyers": 3,
+        "total_quantity": 3,
+        "score": 0.712414
+      },
+      {
+        "product_id": "green-tea",
+        "product_name": "Darjeeling Organic Green Tea",
+        "category": "Beverages",
+        "order_count": 1,
+        "unique_buyers": 1,
+        "total_quantity": 1,
+        "score": 0.356207
+      },
+      {
+        "product_id": "appy-fizz",
+        "product_name": "Appy Fizz",
+        "category": "Beverages",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "bisleri-water",
+        "product_name": "Bisleri Water",
+        "category": "Beverages",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "bournvita",
+        "product_name": "Bournvita",
+        "category": "Beverages",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "bru-instant-coffee",
+        "product_name": "Bru Instant Coffee-Chicory Blend",
+        "category": "Beverages",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "coca-cola",
+        "product_name": "Coca-Cola",
+        "category": "Beverages",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "fanta",
+        "product_name": "Fanta",
+        "category": "Beverages",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "frooti",
+        "product_name": "Frooti",
+        "category": "Beverages",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "horlicks",
+        "product_name": "Horlicks",
+        "category": "Beverages",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "kinley-water",
+        "product_name": "Kinley Water",
+        "category": "Beverages",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "maaza",
+        "product_name": "Maaza",
+        "category": "Beverages",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "nescafe-classic",
+        "product_name": "Nescafe Classic",
+        "category": "Beverages",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "paper-boat-aam-panna",
+        "product_name": "Paper Boat Aam Panna",
+        "category": "Beverages",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "pepsi",
+        "product_name": "Pepsi",
+        "category": "Beverages",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "real-mixed-fruit-juice",
+        "product_name": "Real Mixed Fruit Juice",
+        "category": "Beverages",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "red-bull",
+        "product_name": "Red Bull",
+        "category": "Beverages",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "sprite",
+        "product_name": "Sprite",
+        "category": "Beverages",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "sting-energy",
+        "product_name": "Sting",
+        "category": "Beverages",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "taj-mahal-tea",
+        "product_name": "Brooke Bond Taj Mahal Leaf Tea",
+        "category": "Beverages",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "tata-tea-gold",
+        "product_name": "Tata Tea Gold",
+        "category": "Beverages",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "thums-up",
+        "product_name": "Thums Up",
+        "category": "Beverages",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "tropicana-orange-juice",
+        "product_name": "Tropicana Orange Juice",
+        "category": "Beverages",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      }
+    ],
+    "Household": [
+      {
+        "product_id": "dish-soap",
+        "product_name": "Botanical Citrus Dish Wash Gel",
+        "category": "Household",
+        "order_count": 2,
+        "unique_buyers": 2,
+        "total_quantity": 2,
+        "score": 0.564575
+      },
+      {
+        "product_id": "laundry-liquid",
+        "product_name": "Plant-Based Eco Laundry Liquid",
+        "category": "Household",
+        "order_count": 2,
+        "unique_buyers": 2,
+        "total_quantity": 2,
+        "score": 0.564575
+      },
+      {
+        "product_id": "aluminium-foil",
+        "product_name": "Aluminium Foil",
+        "category": "Household",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "ariel-powder",
+        "product_name": "Ariel Powder",
+        "category": "Household",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "colin-glass-cleaner",
+        "product_name": "Colin Glass Cleaner",
+        "category": "Household",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "dettol-disinfectant",
+        "product_name": "Dettol Disinfectant Liquid",
+        "category": "Household",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "domex-toilet-cleaner",
+        "product_name": "Domex Toilet Cleaner",
+        "category": "Household",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "garbage-bags",
+        "product_name": "Garbage Bags",
+        "category": "Household",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "harpic-toilet-cleaner",
+        "product_name": "Harpic Toilet Cleaner",
+        "category": "Household",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "kitchen-tissue",
+        "product_name": "Kitchen Tissue",
+        "category": "Household",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "lizol-floor-cleaner",
+        "product_name": "Lizol Floor Cleaner",
+        "category": "Household",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "pril-dishwash-liquid",
+        "product_name": "Pril Dishwash Liquid",
+        "category": "Household",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "rin-detergent",
+        "product_name": "Rin Detergent",
+        "category": "Household",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "scrub-pads",
+        "product_name": "Scrub Pads",
+        "category": "Household",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "surf-excel-powder",
+        "product_name": "Surf Excel Powder",
+        "category": "Household",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "tide-powder",
+        "product_name": "Tide Powder",
+        "category": "Household",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "vim-dishwash-bar",
+        "product_name": "Vim Dishwash Bar",
+        "category": "Household",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "vim-dishwash-gel",
+        "product_name": "Vim Dishwash Gel",
+        "category": "Household",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      }
+    ],
+    "Personal Care": [
+      {
+        "product_id": "aloe-handwash",
+        "product_name": "Organic Aloe & Tea Tree Hand Wash",
+        "category": "Personal Care",
+        "order_count": 2,
+        "unique_buyers": 2,
+        "total_quantity": 2,
+        "score": 0.564575
+      },
+      {
+        "product_id": "oat-body-lotion",
+        "product_name": "Soothing Colloidal Oat Body Lotion",
+        "category": "Personal Care",
+        "order_count": 1,
+        "unique_buyers": 1,
+        "total_quantity": 1,
+        "score": 0.356207
+      },
+      {
+        "product_id": "clinic-plus-shampoo",
+        "product_name": "Clinic Plus Shampoo",
+        "category": "Personal Care",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "closeup-toothpaste",
+        "product_name": "Closeup Toothpaste",
+        "category": "Personal Care",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "colgate-toothpaste",
+        "product_name": "Colgate Toothpaste",
+        "category": "Personal Care",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "dettol-soap",
+        "product_name": "Dettol Soap",
+        "category": "Personal Care",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "dove-shampoo",
+        "product_name": "Dove Shampoo",
+        "category": "Personal Care",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "dove-soap",
+        "product_name": "Dove Soap",
+        "category": "Personal Care",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "garnier-face-wash",
+        "product_name": "Garnier Face Wash",
+        "category": "Personal Care",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "head-and-shoulders",
+        "product_name": "Head & Shoulders",
+        "category": "Personal Care",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "himalaya-face-wash",
+        "product_name": "Himalaya Face Wash",
+        "category": "Personal Care",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "lakme-sunscreen",
+        "product_name": "Lakme Sunscreen",
+        "category": "Personal Care",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "lifebuoy-soap",
+        "product_name": "Lifebuoy Soap",
+        "category": "Personal Care",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "lux-soap",
+        "product_name": "Lux Soap",
+        "category": "Personal Care",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "nivea-body-lotion",
+        "product_name": "Nivea Body Lotion",
+        "category": "Personal Care",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "nivea-deodorant",
+        "product_name": "Nivea Deodorant",
+        "category": "Personal Care",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "oral-b-toothbrush",
+        "product_name": "Oral-B Toothbrush",
+        "category": "Personal Care",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "parachute-coconut-oil",
+        "product_name": "Parachute Coconut Oil",
+        "category": "Personal Care",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "pears-soap",
+        "product_name": "Pears Soap",
+        "category": "Personal Care",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "ponds-face-wash",
+        "product_name": "Pond's Face Wash",
+        "category": "Personal Care",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "sensodyne-toothpaste",
+        "product_name": "Sensodyne Toothpaste",
+        "category": "Personal Care",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "stayfree-pads",
+        "product_name": "Stayfree Pads",
+        "category": "Personal Care",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "sunsilk-shampoo",
+        "product_name": "Sunsilk Shampoo",
+        "category": "Personal Care",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "vaseline-jelly",
+        "product_name": "Vaseline Petroleum Jelly",
+        "category": "Personal Care",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "whisper-pads",
+        "product_name": "Whisper Pads",
+        "category": "Personal Care",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      }
+    ],
+    "Staples & Pantry": [
+      {
+        "product_id": "aashirvaad-atta",
+        "product_name": "Aashirvaad Shudh Chakki Whole Wheat Atta",
+        "category": "Staples & Pantry",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "besan",
+        "product_name": "Besan",
+        "category": "Staples & Pantry",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "black-pepper",
+        "product_name": "Black Pepper",
+        "category": "Staples & Pantry",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "cardamom",
+        "product_name": "Cardamom",
+        "category": "Staples & Pantry",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "chana-dal",
+        "product_name": "Chana Dal",
+        "category": "Staples & Pantry",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "cinnamon",
+        "product_name": "Cinnamon",
+        "category": "Staples & Pantry",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "cooking-coconut-oil",
+        "product_name": "Coconut Oil",
+        "category": "Staples & Pantry",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "coriander-powder",
+        "product_name": "Coriander Powder",
+        "category": "Staples & Pantry",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "cumin-seeds",
+        "product_name": "Cumin Seeds",
+        "category": "Staples & Pantry",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "daawat-basmati-rice",
+        "product_name": "Daawat Rozana Gold Basmati Rice",
+        "category": "Staples & Pantry",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "fortune-soyabean-oil",
+        "product_name": "Fortune Soyabean Oil",
+        "category": "Staples & Pantry",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "fortune-sunflower-oil",
+        "product_name": "Fortune Sunlite Refined Sunflower Oil",
+        "category": "Staples & Pantry",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "garam-masala",
+        "product_name": "Garam Masala",
+        "category": "Staples & Pantry",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "ginger-garlic-paste",
+        "product_name": "Ginger Garlic Paste",
+        "category": "Staples & Pantry",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "green-moong",
+        "product_name": "Green Moong",
+        "category": "Staples & Pantry",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "groundnut-oil",
+        "product_name": "Groundnut Oil",
+        "category": "Staples & Pantry",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "india-gate-basmati-rice",
+        "product_name": "India Gate Basmati Rice",
+        "category": "Staples & Pantry",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "jaggery",
+        "product_name": "Jaggery",
+        "category": "Staples & Pantry",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "kabuli-chana",
+        "product_name": "Kabuli Chana",
+        "category": "Staples & Pantry",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "maida",
+        "product_name": "Maida",
+        "category": "Staples & Pantry",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "masoor-dal",
+        "product_name": "Masoor Dal",
+        "category": "Staples & Pantry",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "moong-dal",
+        "product_name": "Moong Dal",
+        "category": "Staples & Pantry",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "mustard-oil",
+        "product_name": "Mustard Oil",
+        "category": "Staples & Pantry",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "mustard-seeds",
+        "product_name": "Mustard Seeds",
+        "category": "Staples & Pantry",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "poha",
+        "product_name": "Poha",
+        "category": "Staples & Pantry",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      }
+    ],
+    "Instant & Breakfast": [
+      {
+        "product_id": "crunchy-muesli",
+        "product_name": "Muesli",
+        "category": "Instant & Breakfast",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "kelloggs-corn-flakes",
+        "product_name": "Kellogg's Corn Flakes",
+        "category": "Instant & Breakfast",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "kissan-tomato-ketchup",
+        "product_name": "Kissan Tomato Ketchup",
+        "category": "Instant & Breakfast",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "knorr-soup",
+        "product_name": "Knorr Soup",
+        "category": "Instant & Breakfast",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "maggi-masala",
+        "product_name": "Maggi Masala",
+        "category": "Instant & Breakfast",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "peanut-butter",
+        "product_name": "Peanut Butter",
+        "category": "Instant & Breakfast",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "quaker-oats",
+        "product_name": "Quaker Oats",
+        "category": "Instant & Breakfast",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "ready-to-eat-poha",
+        "product_name": "Ready-to-eat Poha",
+        "category": "Instant & Breakfast",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "ready-to-eat-upma",
+        "product_name": "Ready-to-eat Upma",
+        "category": "Instant & Breakfast",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "saffola-oats",
+        "product_name": "Saffola Oats",
+        "category": "Instant & Breakfast",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "top-ramen",
+        "product_name": "Top Ramen",
+        "category": "Instant & Breakfast",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "veg-mayonnaise",
+        "product_name": "Mayonnaise",
+        "category": "Instant & Breakfast",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "yippee-noodles",
+        "product_name": "Yippee Noodles",
+        "category": "Instant & Breakfast",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      }
+    ],
+    "Baby & Pet Care": [
+      {
+        "product_id": "baby-wipes",
+        "product_name": "Baby Wipes",
+        "category": "Baby & Pet Care",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "cat-litter",
+        "product_name": "Cat Litter",
+        "category": "Baby & Pet Care",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "cerelac",
+        "product_name": "Cerelac",
+        "category": "Baby & Pet Care",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "dog-treats",
+        "product_name": "Dog Treats",
+        "category": "Baby & Pet Care",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "himalaya-baby-powder",
+        "product_name": "Himalaya Baby Powder",
+        "category": "Baby & Pet Care",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "huggies-diapers",
+        "product_name": "Huggies Diapers",
+        "category": "Baby & Pet Care",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "johnsons-baby-lotion",
+        "product_name": "Johnson's Baby Lotion",
+        "category": "Baby & Pet Care",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "johnsons-baby-shampoo",
+        "product_name": "Johnson's Baby Shampoo",
+        "category": "Baby & Pet Care",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "pampers-diapers",
+        "product_name": "Pampers Diapers",
+        "category": "Baby & Pet Care",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "pedigree-dog-food",
+        "product_name": "Pedigree Dog Food",
+        "category": "Baby & Pet Care",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "whiskas-cat-food",
+        "product_name": "Whiskas Cat Food",
+        "category": "Baby & Pet Care",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      }
+    ],
+    "Meat & Frozen": [
+      {
+        "product_id": "chicken-boneless",
+        "product_name": "Chicken Boneless",
+        "category": "Meat & Frozen",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "chicken-breast",
+        "product_name": "Chicken Breast",
+        "category": "Meat & Frozen",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "chicken-curry-cut",
+        "product_name": "Chicken Curry Cut",
+        "category": "Meat & Frozen",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "chicken-wings",
+        "product_name": "Chicken Wings",
+        "category": "Meat & Frozen",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "fish-basa",
+        "product_name": "Fish \u2013 Basa",
+        "category": "Meat & Frozen",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "fish-rohu",
+        "product_name": "Fish \u2013 Rohu",
+        "category": "Meat & Frozen",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "fresh-prawns",
+        "product_name": "Prawns",
+        "category": "Meat & Frozen",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "frozen-french-fries",
+        "product_name": "Frozen French Fries",
+        "category": "Meat & Frozen",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "frozen-green-peas",
+        "product_name": "Frozen Green Peas",
+        "category": "Meat & Frozen",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "frozen-nuggets",
+        "product_name": "Frozen Nuggets",
+        "category": "Meat & Frozen",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "frozen-paratha",
+        "product_name": "Frozen Paratha",
+        "category": "Meat & Frozen",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "frozen-sweet-corn",
+        "product_name": "Frozen Sweet Corn",
+        "category": "Meat & Frozen",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "mutton-curry-cut",
+        "product_name": "Mutton Curry Cut",
+        "category": "Meat & Frozen",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      }
+    ],
+    "Home & Stationery": [
+      {
+        "product_id": "a4-paper",
+        "product_name": "A4 Paper",
+        "category": "Home & Stationery",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "absorbent-cotton",
+        "product_name": "Cotton",
+        "category": "Home & Stationery",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "agarbatti",
+        "product_name": "Agarbatti",
+        "category": "Home & Stationery",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "ball-pen",
+        "product_name": "Ball Pen",
+        "category": "Home & Stationery",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "batteries-aa",
+        "product_name": "Batteries AA",
+        "category": "Home & Stationery",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "cling-film",
+        "product_name": "Cling Film",
+        "category": "Home & Stationery",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "fevicol",
+        "product_name": "Fevicol",
+        "category": "Home & Stationery",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "garbage-bin",
+        "product_name": "Garbage Bin",
+        "category": "Home & Stationery",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "graphite-pencil",
+        "product_name": "Pencil",
+        "category": "Home & Stationery",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "kitchen-sponge",
+        "product_name": "Kitchen Sponge",
+        "category": "Home & Stationery",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "led-bulb-9w",
+        "product_name": "LED Bulb",
+        "category": "Home & Stationery",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "lunch-box",
+        "product_name": "Lunch Box",
+        "category": "Home & Stationery",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "matchbox",
+        "product_name": "Matchbox",
+        "category": "Home & Stationery",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "mosquito-repellent",
+        "product_name": "Mosquito Repellent",
+        "category": "Home & Stationery",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "paper-cups",
+        "product_name": "Paper Cups",
+        "category": "Home & Stationery",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "paper-plates",
+        "product_name": "Paper Plates",
+        "category": "Home & Stationery",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "ruled-notebook",
+        "product_name": "Notebook",
+        "category": "Home & Stationery",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "scissors",
+        "product_name": "Scissors",
+        "category": "Home & Stationery",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "sewing-kit",
+        "product_name": "Sewing Kit",
+        "category": "Home & Stationery",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "stainless-steel-plate",
+        "product_name": "Stainless Steel Plate",
+        "category": "Home & Stationery",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "steel-spoon",
+        "product_name": "Steel Spoon",
+        "category": "Home & Stationery",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "sticky-notes",
+        "product_name": "Sticky Notes",
+        "category": "Home & Stationery",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "storage-container",
+        "product_name": "Storage Container",
+        "category": "Home & Stationery",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "water-bottle-1l",
+        "product_name": "Water Bottle",
+        "category": "Home & Stationery",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      },
+      {
+        "product_id": "zip-lock-bags",
+        "product_name": "Zip Lock Bags",
+        "category": "Home & Stationery",
+        "order_count": 0,
+        "unique_buyers": 0,
+        "total_quantity": 0,
+        "score": 0.0
+      }
+    ]
+  }
+}

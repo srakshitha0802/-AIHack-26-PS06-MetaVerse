@@ -1,0 +1,76 @@
+{
+  "active_version": "v2.0.0_freshcart",
+  "previous_version": null,
+  "versions": [
+    {
+      "version_id": "v2.0.0_freshcart",
+      "created_at": "2026-12-08T17:52:01.784341+00:00",
+      "dataset_source": "freshcart_catalogue_export",
+      "is_synthetic_dev": false,
+      "status": "active",
+      "metrics": {
+        "precision_at_10": 0.25,
+        "recall_at_10": 0.575,
+        "ndcg_at_10": 0.4952,
+        "map_at_10": 0.3265,
+        "catalog_coverage": 0.063,
+        "category_diversity": 0.45,
+        "avg_latency_ms": 37.9077
+      },
+      "evaluation_summary": {
+        "popularity": {
+          "precision_at_10": 0.15,
+          "recall_at_10": 0.35,
+          "ndcg_at_10": 0.3212,
+          "map_at_10": 0.181,
+          "catalog_coverage": 0.037,
+          "category_diversity": 0.4,
+          "avg_latency_ms": 0.0009
+        },
+        "implicit_als": {
+          "precision_at_10": 0.25,
+          "recall_at_10": 0.575,
+          "ndcg_at_10": 0.4856,
+          "map_at_10": 0.303,
+          "catalog_coverage": 0.0593,
+          "category_diversity": 0.45,
+          "avg_latency_ms": 0.0851
+        },
+        "content_based": {
+          "precision_at_10": 0.25,
+          "recall_at_10": 0.575,
+          "ndcg_at_10": 0.4419,
+          "map_at_10": 0.2562,
+          "catalog_coverage": 0.063,
+          "category_diversity": 0.35,
+          "avg_latency_ms": 9.7467
+        },
+        "hybrid": {
+          "precision_at_10": 0.25,
+          "recall_at_10": 0.575,
+          "ndcg_at_10": 0.4651,
+          "map_at_10": 0.2805,
+          "catalog_coverage": 0.0593,
+          "category_diversity": 0.4,
+          "avg_latency_ms": 9.5591
+        },
+        "hybrid_mmr": {
+          "precision_at_10": 0.25,
+          "recall_at_10": 0.575,
+          "ndcg_at_10": 0.4952,
+          "map_at_10": 0.3265,
+          "catalog_coverage": 0.063,
+          "category_diversity": 0.45,
+          "avg_latency_ms": 37.9077
+        }
+      },
+      "artifact_paths": {
+        "popularity": "recommendation-service/artifacts/popularity/popularity_v2.0.0_freshcart.json",
+        "als": "recommendation-service/artifacts/collaborative/als_v2.0.0_freshcart.json",
+        "lightfm": "recommendation-service/artifacts/collaborative/lightfm_v2.0.0_freshcart.json",
+        "content": "recommendation-service/artifacts/content/content_v2.0.0_freshcart.json",
+        "associations": "recommendation-service/artifacts/associations/rules_v2.0.0_freshcart.json"
+      }
+    }
+  ]
+}

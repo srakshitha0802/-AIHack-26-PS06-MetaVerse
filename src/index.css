@@ -1,0 +1,82 @@
+@import "tailwindcss";
+
+@theme {
+  --color-fresh-green: #168653;
+  --color-fresh-green-dark: #0F6A40;
+  --color-soft-mint: #E8F5ED;
+  --color-warm-yellow: #F59E0B;
+  --color-on-warm-yellow: #2A1700;
+  --color-warm-yellow-container: #FEF3C7;
+  --color-on-warm-yellow-container: #451A03;
+  --color-success: #168653;
+  --color-on-success: #FFFFFF;
+  --color-error: #BA1A1A;
+  --color-on-error: #FFFFFF;
+  --color-error-container: #FFDAD6;
+  --color-on-error-container: #93000A;
+
+  --color-bg-light: #F6F8F7;
+  --color-border-subtle: #DFE4DD;
+  --color-text-primary: #171D19;
+  --color-text-muted: #5A635D;
+
+  --color-light-primary: #168653;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #E8F5ED;
+  --color-light-on-primary-container: #00391F;
+  --color-light-secondary: #E8F5ED;
+  --color-light-on-secondary: #131E19;
+  --color-light-secondary-container: #D9E6DE;
+  --color-light-on-secondary-container: #27332E;
+  --color-light-background: #F8FAF9;
+  --color-light-on-background: #171D19;
+  --color-light-surface: #FFFFFF;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #F6F8F7;
+  --color-light-surface-container: #EFF3F0;
+  --color-light-surface-container-high: #E4EAE6;
+  --color-light-on-surface: #171D19;
+  --color-light-on-surface-variant: #434843;
+  --color-light-outline: #737873;
+  --color-light-outline-variant: #DFE4DD;
+
+  --font-display: "Instrument Sans", sans-serif;
+  --font-heading: "Instrument Sans", sans-serif;
+  --font-headline: "Instrument Sans", sans-serif;
+  --font-title: "Poppins", sans-serif;
+  --font-body: "Poppins", sans-serif;
+  --font-label: "Poppins", sans-serif;
+  --font-mono: "Source Code Pro", monospace;
+
+  --radius-sm: 6px;
+  --radius-DEFAULT: 10px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-body);
+    background-color: var(--color-light-background);
+    color: var(--color-light-on-surface);
+  }
+
+  button:not(:disabled),
+  a[href] {
+    cursor: pointer;
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.text-balance {
+  text-wrap: balance;
+}

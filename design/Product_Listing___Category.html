@@ -1,0 +1,512 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FreshCart AI — Product Catalogue</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="87decaa818636af1===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'fresh-green': '#168653',
+        'soft-mint': '#E8F5ED',
+        'warm-yellow': '#F59E0B',
+        'on-warm-yellow': '#2A1700',
+        'warm-yellow-container': '#FEF3C7',
+        'on-warm-yellow-container': '#451A03',
+        'success': '#168653',
+        'on-success': '#FFFFFF',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#93000A',
+        'light-primary': '#168653',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#E8F5ED',
+        'light-on-primary-container': '#00391F',
+        'light-secondary': '#E8F5ED',
+        'light-on-secondary': '#131E19',
+        'light-secondary-container': '#D9E6DE',
+        'light-on-secondary-container': '#27332E',
+        'light-background': '#F8FAF9',
+        'light-on-background': '#171D19',
+        'light-surface': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F6F8F7',
+        'light-surface-container': '#EFF3F0',
+        'light-surface-container-high': '#E4EAE6',
+        'light-on-surface': '#171D19',
+        'light-on-surface-variant': '#434843',
+        'light-outline': '#737873',
+        'light-outline-variant': '#DFE4DD',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        '2xl': '48px',
+        'section': '56px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Instrument Sans"', 'sans-serif'],
+        'headline': ['"Instrument Sans"', 'sans-serif'],
+        'title': ['"Poppins"', 'sans-serif'],
+        'body': ['"Poppins"', 'sans-serif'],
+        'label': ['"Poppins"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '50px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@500;600;700&amp;family=Poppins:wght@400;500;600;700&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-background text-light-on-surface font-body min-h-screen flex flex-col">
+
+  <!-- Shared App Header -->
+  <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant">
+    <div class="max-w-[1360px] mx-auto px-6 lg:px-8">
+      <div class="flex flex-wrap items-center justify-between gap-4 py-3.5">
+        <div class="flex items-center gap-6">
+          <a href="../home/CustomerHomepage.html" class="flex items-center gap-2.5">
+            <div class="w-9 h-9 rounded-md bg-light-primary text-light-on-primary flex items-center justify-center">
+              <span class="material-symbols-outlined text-[22px]" aria-hidden="true">eco</span>
+            </div>
+            <span data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface tracking-tight">FreshCart AI</span>
+          </a>
+          <button type="button" class="hidden md:flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface hover:bg-light-secondary transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[16px] text-light-primary" aria-hidden="true">location_on</span>
+            <span data-design-text-token="label-md" class="text-label-md">San Francisco, 94107</span>
+            <span class="material-symbols-outlined text-[16px] text-light-outline" aria-hidden="true">expand_more</span>
+          </button>
+        </div>
+
+        <div class="flex-1 max-w-xl order-3 lg:order-2 w-full lg:w-auto">
+          <label class="relative flex items-center w-full">
+            <span class="material-symbols-outlined text-light-outline text-[20px] absolute left-3.5 pointer-events-none" aria-hidden="true">search</span>
+            <input id="catalogue-search" type="search" placeholder="Search fresh produce, organic dairy, snacks..." class="w-full pl-11 pr-4 py-2.5 rounded-full bg-light-surface-container-low border border-light-outline-variant text-body-md text-light-on-surface placeholder:text-light-outline focus:bg-light-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+          </label>
+        </div>
+
+        <div class="flex items-center gap-2.5 order-2 lg:order-3">
+          <a href="../admin/AdminDashboard.html" class="hidden xl:inline-flex items-center gap-1.5 px-3 py-2 rounded-md text-label-md text-light-on-surface-variant hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px] text-light-primary" aria-hidden="true">monitoring</span>
+            <span data-design-text-token="label-md">AI Admin</span>
+          </a>
+          <a href="../profile/CustomerProfile.html#wishlist" aria-label="Wishlist (2 items)" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface border border-light-outline-variant text-light-on-surface-variant hover:bg-light-secondary hover:text-light-primary transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]">favorite</span>
+            <span class="absolute -top-1 -right-1 min-w-4 h-4 px-1 rounded-full bg-warm-yellow text-on-warm-yellow text-label-sm flex items-center justify-center tabular-nums">2</span>
+          </a>
+          <a href="../cart/ShoppingCart.html" aria-label="Shopping Cart (3 items)" class="relative inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-light-primary text-light-on-primary hover:opacity-95 transition-opacity duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">shopping_bag</span>
+            <span data-design-text-token="label-md" class="text-label-md hidden sm:inline">Cart</span>
+            <span id="header-cart-count" class="min-w-[20px] h-5 px-1.5 rounded-full bg-light-surface text-light-primary text-label-sm flex items-center justify-center tabular-nums">3</span>
+          </a>
+          <a href="../profile/CustomerProfile.html" aria-label="Maya Lin Profile" class="inline-flex items-center gap-2 pl-1.5 pr-3 py-1 rounded-full border border-light-outline-variant bg-light-surface hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCZqVlXIUuoEfFRE1MaMfDTO4YFDGEAakOxORL6Bgfox45oivGM-PKi902Me_3IEhENMDhE5SmKajjsr18hHp7TyO2fuM8Ey0mBdx3qVyTMS_1WYLTg37xxHfNUCqHQ-i-FD1LVlpAzN6t14JrzgrJxk-6jvUU3B3nNU50pfFyndwq0z3OEvd1slf7NMyb6MvbiYVrTStBBk5mzHSj23yXMMu0KFaWCYh-tx8-VT-DKGndQpf5nB4gccdE" alt="Maya Lin" class="w-7 h-7 rounded-full object-cover" data-stitch-original-src="220da4ddb136e027===../../images/avatar_customer.jpg">
+            <span data-design-text-token="label-md" class="text-label-md text-light-on-surface hidden sm:inline">Maya</span>
+          </a>
+        </div>
+      </div>
+
+      <nav aria-label="Primary" class="flex items-center justify-between border-t border-light-outline-variant py-2.5 overflow-x-auto">
+        <div class="flex items-center gap-1">
+          <a href="../home/CustomerHomepage.html" class="px-3.5 py-1.5 rounded-full text-light-on-surface-variant hover:bg-light-surface-container-low text-label-lg transition-colors duration-state-change" data-design-text-token="label-lg">Home</a>
+          <a href="../catalogue/ProductCatalogue.html" class="px-3.5 py-1.5 rounded-full bg-light-secondary text-light-on-primary-container text-label-lg" data-design-text-token="label-lg">Categories</a>
+          <a href="../catalogue/ProductCatalogue.html?filter=offers" class="px-3.5 py-1.5 rounded-full text-light-on-surface-variant hover:bg-light-surface-container-low text-label-lg transition-colors duration-state-change inline-flex items-center gap-1.5" data-design-text-token="label-lg">
+            <span>Offers</span>
+            <span class="px-1.5 py-0.5 rounded-full bg-warm-yellow text-on-warm-yellow text-label-sm">Save</span>
+          </a>
+          <a href="../profile/CustomerProfile.html#orders" class="px-3.5 py-1.5 rounded-full text-light-on-surface-variant hover:bg-light-surface-container-low text-label-lg transition-colors duration-state-change" data-design-text-token="label-lg">My Orders</a>
+        </div>
+        <div class="hidden md:flex items-center gap-2 text-body-sm text-light-on-surface-variant">
+          <span class="material-symbols-outlined text-[16px] text-light-primary" aria-hidden="true">auto_awesome</span>
+          <span data-design-text-token="body-sm">Sorted by personalised relevance</span>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-[1360px] w-full mx-auto px-6 lg:px-8 py-8 grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+
+    <!-- Category & Filter Sidebar -->
+    <aside class="lg:col-span-3 bg-light-surface rounded-xl border border-light-outline-variant p-5 flex flex-col gap-6">
+      <div class="flex items-center justify-between">
+        <h2 data-design-text-token="title-md" class="text-title-md text-light-on-surface">Categories</h2>
+        <button id="reset-filters" type="button" class="text-label-md text-light-primary hover:underline">Reset</button>
+      </div>
+
+      <div class="flex flex-col gap-1" id="category-list">
+        <button type="button" data-cat="All" class="cat-filter-btn flex items-center justify-between px-3 py-2 rounded-md bg-light-secondary text-light-on-primary-container text-label-lg">
+          <span>All Groceries</span>
+          <span class="text-label-sm tabular-nums">8</span>
+        </button>
+        <button type="button" data-cat="Fruits &amp; Vegetables" class="cat-filter-btn flex items-center justify-between px-3 py-2 rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low text-body-md">
+          <span>Fruits &amp; Vegetables</span>
+          <span class="text-label-sm tabular-nums">3</span>
+        </button>
+        <button type="button" data-cat="Dairy &amp; Breakfast" class="cat-filter-btn flex items-center justify-between px-3 py-2 rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low text-body-md">
+          <span>Dairy &amp; Breakfast</span>
+          <span class="text-label-sm tabular-nums">3</span>
+        </button>
+        <button type="button" data-cat="Snacks" class="cat-filter-btn flex items-center justify-between px-3 py-2 rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low text-body-md">
+          <span>Snacks</span>
+          <span class="text-label-sm tabular-nums">1</span>
+        </button>
+        <button type="button" data-cat="Beverages" class="cat-filter-btn flex items-center justify-between px-3 py-2 rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low text-body-md">
+          <span>Beverages</span>
+          <span class="text-label-sm tabular-nums">2</span>
+        </button>
+        <button type="button" data-cat="Bakery" class="cat-filter-btn flex items-center justify-between px-3 py-2 rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low text-body-md">
+          <span>Bakery</span>
+          <span class="text-label-sm tabular-nums">1</span>
+        </button>
+        <button type="button" data-cat="Household Essentials" class="cat-filter-btn flex items-center justify-between px-3 py-2 rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low text-body-md">
+          <span>Household Essentials</span>
+          <span class="text-label-sm tabular-nums">1</span>
+        </button>
+      </div>
+
+      <!-- Price Range Filter -->
+      <div class="pt-4 border-t border-light-outline-variant flex flex-col gap-3">
+        <div class="flex items-center justify-between">
+          <h3 data-design-text-token="title-sm" class="text-title-sm text-light-on-surface">Max Price</h3>
+          <span id="price-val" class="text-label-md text-light-primary tabular-nums">$10.00</span>
+        </div>
+        <input id="price-range" type="range" min="2" max="10" step="0.5" value="10" class="w-full accent-light-primary">
+      </div>
+
+      <!-- Brand Filter -->
+      <div class="pt-4 border-t border-light-outline-variant flex flex-col gap-2.5">
+        <h3 data-design-text-token="title-sm" class="text-title-sm text-light-on-surface">Brands</h3>
+        <label class="flex items-center gap-2.5 text-body-md text-light-on-surface-variant">
+          <input type="checkbox" checked class="rounded border-light-outline-variant text-light-primary focus:ring-light-primary">
+          <span>GreenValley Organic</span>
+        </label>
+        <label class="flex items-center gap-2.5 text-body-md text-light-on-surface-variant">
+          <input type="checkbox" checked class="rounded border-light-outline-variant text-light-primary focus:ring-light-primary">
+          <span>Meadowbrook Creamery</span>
+        </label>
+        <label class="flex items-center gap-2.5 text-body-md text-light-on-surface-variant">
+          <input type="checkbox" checked class="rounded border-light-outline-variant text-light-primary focus:ring-light-primary">
+          <span>Hearth &amp; Grain</span>
+        </label>
+      </div>
+
+      <!-- Rating & Availability -->
+      <div class="pt-4 border-t border-light-outline-variant flex flex-col gap-2.5">
+        <h3 data-design-text-token="title-sm" class="text-title-sm text-light-on-surface">Rating &amp; Stock</h3>
+        <label class="flex items-center gap-2.5 text-body-md text-light-on-surface-variant">
+          <input type="checkbox" checked class="rounded border-light-outline-variant text-light-primary focus:ring-light-primary">
+          <span>4.5 ★ &amp; above</span>
+        </label>
+        <label class="flex items-center gap-2.5 text-body-md text-light-on-surface-variant">
+          <input type="checkbox" checked class="rounded border-light-outline-variant text-light-primary focus:ring-light-primary">
+          <span>In Stock Only</span>
+        </label>
+      </div>
+    </aside>
+
+    <!-- Main Product Grid -->
+    <section class="lg:col-span-9 flex flex-col gap-6">
+      <div class="flex flex-wrap items-center justify-between gap-4 bg-light-surface p-4 rounded-xl border border-light-outline-variant">
+        <div>
+          <h1 id="catalogue-heading" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">All Groceries</h1>
+          <p id="catalogue-count" data-design-text-token="body-sm" class="text-body-sm text-light-on-surface-variant">Showing 8 curated products</p>
+        </div>
+        <div class="flex items-center gap-3">
+          <label for="sort-select" class="text-label-md text-light-on-surface-variant">Sort by:</label>
+          <select id="sort-select" class="rounded-md border border-light-outline-variant bg-light-surface-container-low text-body-md text-light-on-surface py-1.5 pl-3 pr-8 focus:border-light-primary focus:ring-light-primary">
+            <option value="ai">AI Recommended</option>
+            <option value="price-asc">Price: Low to High</option>
+            <option value="rating">Customer Rating</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- 4-Column Desktop Product Grid -->
+      <div id="product-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 items-stretch">
+        <!-- Product 1 -->
+        <article data-category="Dairy &amp; Breakfast" data-price="4.49" class="product-card bg-light-surface-container-lowest rounded-lg border border-light-outline-variant shadow-sm p-4 flex flex-col justify-between gap-3 h-full">
+          <div class="flex flex-col gap-2.5">
+            <div class="relative rounded-md bg-light-surface-container-low h-36 overflow-hidden">
+              <a href="../product-details/ProductDetails.html" class="block w-full h-full"><img src="https://lh3.googleusercontent.com/aida/ALJJyrDI78FtBeRllPkKHXg1EdUQMGcA9EFDkmWQmj74KtiCOQU8Vw7gdHzjNXBUGCBH6oOIoYFWIUhYWXx0zXM4T0xKfvKTFJlaDZbpBHs9LGOJKPwL4mjc_O5w08Gu6R1M3vs1WHPf1qLz9ck15-UvGBloDzhX8KCxjS9DTZ7xkUK6QvazOdTUH1qWcu9xn9IYlQfbzZcX9WMGFA6Gr79kXDcG6qAFLf6EF5YKk6ZnvhdTJQFaYodSCuYta-xbQg" alt="Organic Greek Yogurt" class="w-full h-full object-cover" data-stitch-original-src="7293e230617d26ff===../../images/prod_greek_yogurt.jpg"></a>
+              <span class="absolute top-2 left-2 px-2 py-0.5 rounded-full bg-warm-yellow text-on-warm-yellow text-label-sm tabular-nums">18% OFF</span>
+              <button type="button" aria-label="Wishlist" class="absolute top-2 right-2 w-8 h-8 rounded-full bg-light-surface border border-light-outline-variant text-light-on-surface-variant flex items-center justify-center hover:text-light-primary"><span class="material-symbols-outlined text-[17px]">favorite</span></button>
+            </div>
+            <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-light-secondary text-light-on-primary-container text-label-sm w-fit"><span class="material-symbols-outlined text-[12px] text-light-primary" aria-hidden="true">auto_awesome</span> AI Pick</span>
+            <span class="text-label-sm text-light-primary">Dairy &amp; Breakfast</span>
+            <a href="../product-details/ProductDetails.html" class="hover:underline"><h3 class="text-title-sm text-light-on-surface">Organic Greek Yogurt</h3></a>
+          </div>
+          <footer class="flex items-center justify-between pt-2 border-t border-light-outline-variant">
+            <div class="flex flex-col tabular-nums">
+              <span class="font-headline text-title-md text-light-on-surface">$4.49 <span class="text-body-sm text-light-outline line-through">$5.49</span></span>
+              <span class="text-label-sm text-light-on-surface-variant">4.8 ★</span>
+            </div>
+            <button type="button" class="add-cart-btn px-3 py-1.5 rounded-md bg-light-primary text-light-on-primary text-label-md hover:opacity-95">Add</button>
+          </footer>
+        </article>
+
+        <!-- Product 2 -->
+        <article data-category="Fruits &amp; Vegetables" data-price="4.25" class="product-card bg-light-surface-container-lowest rounded-lg border border-light-outline-variant shadow-sm p-4 flex flex-col justify-between gap-3 h-full">
+          <div class="flex flex-col gap-2.5">
+            <div class="relative rounded-md bg-light-surface-container-low h-36 overflow-hidden">
+              <a href="../product-details/ProductDetails.html" class="block w-full h-full"><img src="https://lh3.googleusercontent.com/aida/ALJJyrDIQLDEneEtzb9_E_5L_564nswj_W9tE6PctvIM-5vjZgQW_oZGVxYgR4o5rULwYRK2sjUNiW5K3c-DW01zPTVf60Fbr3qURyR6nFL4zGvgpodaGpYVXP3i8htCIZnTIttX3XP8xtKi_3-aGzdbucBdwTJaO8RX5Wmf80a9rpB9Hu04B2di1yP2dzgZkYykXk9KQ9tNgHTj22YaTTnpCzuEp01MzEA28qIUax45OsIl42MGRL9J0tRx" alt="Hass Organic Avocados" class="w-full h-full object-cover" data-stitch-original-src="91ebbe8a2e3af293===../../images/prod_avocados.jpg"></a>
+              <span class="absolute top-2 left-2 px-2 py-0.5 rounded-full bg-warm-yellow text-on-warm-yellow text-label-sm tabular-nums">15% OFF</span>
+              <button type="button" aria-label="Wishlist" class="absolute top-2 right-2 w-8 h-8 rounded-full bg-light-surface border border-light-outline-variant text-light-on-surface-variant flex items-center justify-center hover:text-light-primary"><span class="material-symbols-outlined text-[17px]">favorite</span></button>
+            </div>
+            <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-light-secondary text-light-on-primary-container text-label-sm w-fit"><span class="material-symbols-outlined text-[12px] text-light-primary" aria-hidden="true">auto_awesome</span> AI Pick</span>
+            <span class="text-label-sm text-light-primary">Fruits &amp; Vegetables</span>
+            <a href="../product-details/ProductDetails.html" class="hover:underline"><h3 class="text-title-sm text-light-on-surface">Hass Organic Avocados</h3></a>
+          </div>
+          <footer class="flex items-center justify-between pt-2 border-t border-light-outline-variant">
+            <div class="flex flex-col tabular-nums">
+              <span class="font-headline text-title-md text-light-on-surface">$4.25 <span class="text-body-sm text-light-outline line-through">$4.99</span></span>
+              <span class="text-label-sm text-light-on-surface-variant">4.9 ★</span>
+            </div>
+            <button type="button" class="add-cart-btn px-3 py-1.5 rounded-md bg-light-primary text-light-on-primary text-label-md hover:opacity-95">Add</button>
+          </footer>
+        </article>
+
+        <!-- Product 3 -->
+        <article data-category="Bakery" data-price="4.99" class="product-card bg-light-surface-container-lowest rounded-lg border border-light-outline-variant shadow-sm p-4 flex flex-col justify-between gap-3 h-full">
+          <div class="flex flex-col gap-2.5">
+            <div class="relative rounded-md bg-light-surface-container-low h-36 overflow-hidden">
+              <a href="../product-details/ProductDetails.html" class="block w-full h-full"><img src="https://lh3.googleusercontent.com/aida/ALJJyrCk6VVJXQc1hmGVZ2tNOPqf7b1f0aPf43rTqlcNTKRXQYtEJ1UwAVzRqmZgt5LYdO1VYsKgrNUNudaaLh0_o9iKp2hlTMZIaMzSu6J67FeYo1pGL8a3gdqP2rRYwK3g-VFU4ZM5Ex8BkRE4LTyb2TdOfsQIl-ag3ttfxhGcHsJsbiMoKcmttf8kHxYrS3ii2Bg5uP70qIoMQXuiLCWGefGow-QWfV6ZB9cTxh4MzMoEjSBLr6jOyR2n5Q" alt="Artisan Sourdough Loaf" class="w-full h-full object-cover" data-stitch-original-src="dd853659a5a9adc0===../../images/prod_sourdough.jpg"></a>
+              <button type="button" aria-label="Wishlist" class="absolute top-2 right-2 w-8 h-8 rounded-full bg-light-surface border border-light-outline-variant text-light-on-surface-variant flex items-center justify-center hover:text-light-primary"><span class="material-symbols-outlined text-[17px]">favorite</span></button>
+            </div>
+            <span class="text-label-sm text-light-primary">Bakery</span>
+            <a href="../product-details/ProductDetails.html" class="hover:underline"><h3 class="text-title-sm text-light-on-surface">Artisan Sourdough Loaf</h3></a>
+          </div>
+          <footer class="flex items-center justify-between pt-2 border-t border-light-outline-variant">
+            <div class="flex flex-col tabular-nums">
+              <span class="font-headline text-title-md text-light-on-surface">$4.99</span>
+              <span class="text-label-sm text-light-on-surface-variant">4.8 ★</span>
+            </div>
+            <button type="button" class="add-cart-btn px-3 py-1.5 rounded-md bg-light-primary text-light-on-primary text-label-md hover:opacity-95">Add</button>
+          </footer>
+        </article>
+
+        <!-- Product 4 -->
+        <article data-category="Beverages" data-price="3.79" class="product-card bg-light-surface-container-lowest rounded-lg border border-light-outline-variant shadow-sm p-4 flex flex-col justify-between gap-3 h-full">
+          <div class="flex flex-col gap-2.5">
+            <div class="relative rounded-md bg-light-surface-container-low h-36 overflow-hidden">
+              <a href="../product-details/ProductDetails.html" class="block w-full h-full"><img src="https://lh3.googleusercontent.com/aida/ALJJyrD4YB4Fyjkpm6yFedTK0mGPm_rlOugXJc0eAeWYCAG_tEDhq9ArcDi9y63Cmp59wZFCp3uB9ozB39SyeEyNuPgPm6VG1D7zxPROqxsO0jjvqcogD10TGl6JYBlFk32wfRltD6WkDYch1GeMotBg1YXMuI1HQrGZBE-ecxVmTywgJpats_CYcNmMg1CC86LHa2fXsm1evLTgonY14LE1aTcfDnbkpvWY1Zk6LPZ8DOfPOLpkfC6PpF5b" alt="Barista Organic Oat Milk" class="w-full h-full object-cover" data-stitch-original-src="b0ff465262a610c6===../../images/prod_oat_milk.jpg"></a>
+              <button type="button" aria-label="Wishlist" class="absolute top-2 right-2 w-8 h-8 rounded-full bg-light-surface border border-light-outline-variant text-light-on-surface-variant flex items-center justify-center hover:text-light-primary"><span class="material-symbols-outlined text-[17px]">favorite</span></button>
+            </div>
+            <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-light-secondary text-light-on-primary-container text-label-sm w-fit"><span class="material-symbols-outlined text-[12px] text-light-primary" aria-hidden="true">auto_awesome</span> AI Pick</span>
+            <span class="text-label-sm text-light-primary">Beverages</span>
+            <a href="../product-details/ProductDetails.html" class="hover:underline"><h3 class="text-title-sm text-light-on-surface">Barista Organic Oat Milk</h3></a>
+          </div>
+          <footer class="flex items-center justify-between pt-2 border-t border-light-outline-variant">
+            <div class="flex flex-col tabular-nums">
+              <span class="font-headline text-title-md text-light-on-surface">$3.79</span>
+              <span class="text-label-sm text-light-on-surface-variant">4.7 ★</span>
+            </div>
+            <button type="button" class="add-cart-btn px-3 py-1.5 rounded-md bg-light-primary text-light-on-primary text-label-md hover:opacity-95">Add</button>
+          </footer>
+        </article>
+
+        <!-- Product 5 -->
+        <article data-category="Snacks" data-price="5.19" class="product-card bg-light-surface-container-lowest rounded-lg border border-light-outline-variant shadow-sm p-4 flex flex-col justify-between gap-3 h-full">
+          <div class="flex flex-col gap-2.5">
+            <div class="relative rounded-md bg-light-surface-container-low h-36 overflow-hidden">
+              <a href="../product-details/ProductDetails.html" class="block w-full h-full"><img src="https://lh3.googleusercontent.com/aida/ALJJyrD6gnGuIO5vNQNfE3siz9m92Nrt3G0U70s0DNFISJv2HjODlhdwaQDAhJO23s7BQJZ9KO0Hcgj5pR_56ONVTgg5yePDNQ_8_oPM77-IOFgUtL7xzutpxWmvplwzaMWKQtaSvrP82tmWfrBncvRzbR2Dq2o27S4NapSdy6RBN5YyfZDsGzlcQgoYwdQTvtWJY0Kq_BpnuIlkKCjBcVLv2e-46R2wFgLjwctD7afK-PhBFeb5XTRJBQ" alt="Honey Almond Granola" class="w-full h-full object-cover" data-stitch-original-src="7b3bffa85d4fd645===../../images/prod_granola.jpg"></a>
+              <span class="absolute top-2 left-2 px-2 py-0.5 rounded-full bg-warm-yellow text-on-warm-yellow text-label-sm tabular-nums">20% OFF</span>
+              <button type="button" aria-label="Wishlist" class="absolute top-2 right-2 w-8 h-8 rounded-full bg-light-surface border border-light-outline-variant text-light-on-surface-variant flex items-center justify-center hover:text-light-primary"><span class="material-symbols-outlined text-[17px]">favorite</span></button>
+            </div>
+            <span class="text-label-sm text-light-primary">Snacks</span>
+            <a href="../product-details/ProductDetails.html" class="hover:underline"><h3 class="text-title-sm text-light-on-surface">Honey Almond Granola</h3></a>
+          </div>
+          <footer class="flex items-center justify-between pt-2 border-t border-light-outline-variant">
+            <div class="flex flex-col tabular-nums">
+              <span class="font-headline text-title-md text-light-on-surface">$5.19 <span class="text-body-sm text-light-outline line-through">$6.49</span></span>
+              <span class="text-label-sm text-light-on-surface-variant">4.8 ★</span>
+            </div>
+            <button type="button" class="add-cart-btn px-3 py-1.5 rounded-md bg-light-primary text-light-on-primary text-label-md hover:opacity-95">Add</button>
+          </footer>
+        </article>
+
+        <!-- Product 6 -->
+        <article data-category="Fruits &amp; Vegetables" data-price="4.89" class="product-card bg-light-surface-container-lowest rounded-lg border border-light-outline-variant shadow-sm p-4 flex flex-col justify-between gap-3 h-full">
+          <div class="flex flex-col gap-2.5">
+            <div class="relative rounded-md bg-light-surface-container-low h-36 overflow-hidden">
+              <a href="../product-details/ProductDetails.html" class="block w-full h-full"><img src="https://lh3.googleusercontent.com/aida/ALJJyrB3yDZSwqt-h5UVzEvCYXka8EoMyAnbbUJIiiCqLmlE1CXVpWK8Xqu5E6icBDGM_BOJzecRLnctslzWBK12VL3OcR66ePzwUTSXAZ_4IV7J9T3ut6dKxqRU3tGY--rh4gmXrzhJhuYSX5MolGvgFjbbCir1clxc5SPmginNMQb9Y5QfXWL0DBfFFJ-v6qvdcjwqbvPCkt-80BPZWbgDRnkwQUWtBW-PCknziMHOId5Lri_HSLMAuG8-f5h4" alt="Organic Strawberries" class="w-full h-full object-cover" data-stitch-original-src="7cdf857feaadda8c===../../images/prod_strawberries.jpg"></a>
+              <button type="button" aria-label="Wishlist" class="absolute top-2 right-2 w-8 h-8 rounded-full bg-light-surface border border-light-outline-variant text-light-on-surface-variant flex items-center justify-center hover:text-light-primary"><span class="material-symbols-outlined text-[17px]">favorite</span></button>
+            </div>
+            <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-light-secondary text-light-on-primary-container text-label-sm w-fit"><span class="material-symbols-outlined text-[12px] text-light-primary" aria-hidden="true">auto_awesome</span> AI Pick</span>
+            <span class="text-label-sm text-light-primary">Fruits &amp; Vegetables</span>
+            <a href="../product-details/ProductDetails.html" class="hover:underline"><h3 class="text-title-sm text-light-on-surface">Organic Strawberries</h3></a>
+          </div>
+          <footer class="flex items-center justify-between pt-2 border-t border-light-outline-variant">
+            <div class="flex flex-col tabular-nums">
+              <span class="font-headline text-title-md text-light-on-surface">$4.89</span>
+              <span class="text-label-sm text-light-on-surface-variant">4.9 ★</span>
+            </div>
+            <button type="button" class="add-cart-btn px-3 py-1.5 rounded-md bg-light-primary text-light-on-primary text-label-md hover:opacity-95">Add</button>
+          </footer>
+        </article>
+
+        <!-- Product 7 -->
+        <article data-category="Beverages" data-price="4.99" class="product-card bg-light-surface-container-lowest rounded-lg border border-light-outline-variant shadow-sm p-4 flex flex-col justify-between gap-3 h-full">
+          <div class="flex flex-col gap-2.5">
+            <div class="relative rounded-md bg-light-surface-container-low h-36 overflow-hidden">
+              <a href="../product-details/ProductDetails.html" class="block w-full h-full"><img src="https://lh3.googleusercontent.com/aida/ALJJyrCBYjr39pVhNpyL6N3SmBOGHUX1D7MYLWtaDKkYA9OV5DJ1ThX7A8HmPuE6j0nmCArf9kGlxcVEHtz2mjeIbVlPm2DStOW6a2UlQ2oMCm1jGVgrrAtyFr6n_4pI0V__uxexKvwBli8jOw5_aAJEXXqqMcCLE8fX7iq6huuWxG5HIj1GoymuF7T8jsClM1p0CZSLwAvivT23NVc8VDJVAxNENaLgvNufmDb8o8COp1ICnGXaZNXITTNilg" alt="Artisan Cold Brew Coffee" class="w-full h-full object-cover" data-stitch-original-src="8690cb5ce80aac13===../../images/prod_cold_brew.jpg"></a>
+              <button type="button" aria-label="Wishlist" class="absolute top-2 right-2 w-8 h-8 rounded-full bg-light-surface border border-light-outline-variant text-light-on-surface-variant flex items-center justify-center hover:text-light-primary"><span class="material-symbols-outlined text-[17px]">favorite</span></button>
+            </div>
+            <span class="text-label-sm text-light-primary">Beverages</span>
+            <a href="../product-details/ProductDetails.html" class="hover:underline"><h3 class="text-title-sm text-light-on-surface">Artisan Cold Brew Coffee</h3></a>
+          </div>
+          <footer class="flex items-center justify-between pt-2 border-t border-light-outline-variant">
+            <div class="flex flex-col tabular-nums">
+              <span class="font-headline text-title-md text-light-on-surface">$4.99</span>
+              <span class="text-label-sm text-light-on-surface-variant">4.6 ★</span>
+            </div>
+            <button type="button" class="add-cart-btn px-3 py-1.5 rounded-md bg-light-primary text-light-on-primary text-label-md hover:opacity-95">Add</button>
+          </footer>
+        </article>
+
+        <!-- Product 8 -->
+        <article data-category="Fruits &amp; Vegetables" data-price="3.49" class="product-card bg-light-surface-container-lowest rounded-lg border border-light-outline-variant shadow-sm p-4 flex flex-col justify-between gap-3 h-full">
+          <div class="flex flex-col gap-2.5">
+            <div class="relative rounded-md bg-light-surface-container-low h-36 overflow-hidden">
+              <a href="../product-details/ProductDetails.html" class="block w-full h-full"><img src="https://lh3.googleusercontent.com/aida/ALJJyrA-3O8gzkc286TZ4ykrF5mu-S9TWpMdgguYY4Q04X-w96eI0NmkxTuIgzred1ADzcUNUKa_wiBFkPKBl9z8sRtpwU525dKExdtvzKeQeRgWDjKuY7bIWVyioR5_97jMP1y5ctC7fbnp5ixSLFstfzoHpi7LsnMqY1lARmDj_xJYda6FH2hNrjAvUN1ZA7Mrgz_LDQAKRj7xF-HOvzxzV061iW3SXp42g6UNsvgIhjOgIZI6K5RZmQ" alt="Organic Baby Spinach" class="w-full h-full object-cover" data-stitch-original-src="2ce86a19e6544531===../../images/prod_spinach.jpg"></a>
+              <span class="absolute top-2 left-2 px-2 py-0.5 rounded-full bg-warm-yellow text-on-warm-yellow text-label-sm tabular-nums">12% OFF</span>
+              <button type="button" aria-label="Wishlist" class="absolute top-2 right-2 w-8 h-8 rounded-full bg-light-surface border border-light-outline-variant text-light-on-surface-variant flex items-center justify-center hover:text-light-primary"><span class="material-symbols-outlined text-[17px]">favorite</span></button>
+            </div>
+            <span class="text-label-sm text-light-primary">Fruits &amp; Vegetables</span>
+            <a href="../product-details/ProductDetails.html" class="hover:underline"><h3 class="text-title-sm text-light-on-surface">Organic Baby Spinach</h3></a>
+          </div>
+          <footer class="flex items-center justify-between pt-2 border-t border-light-outline-variant">
+            <div class="flex flex-col tabular-nums">
+              <span class="font-headline text-title-md text-light-on-surface">$3.49 <span class="text-body-sm text-light-outline line-through">$3.99</span></span>
+              <span class="text-label-sm text-light-on-surface-variant">4.7 ★</span>
+            </div>
+            <button type="button" class="add-cart-btn px-3 py-1.5 rounded-md bg-light-primary text-light-on-primary text-label-md hover:opacity-95">Add</button>
+          </footer>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="bg-light-surface border-t border-light-outline-variant mt-auto">
+    <div class="max-w-[1360px] mx-auto px-6 lg:px-8 py-8 flex flex-wrap items-center justify-between gap-4 text-body-sm text-light-on-surface-variant">
+      <span>FreshCart AI — Personalised Grocery Commerce</span>
+      <div class="flex items-center gap-6">
+        <a href="../home/CustomerHomepage.html" class="hover:text-light-primary">Home</a>
+        <a href="../cart/ShoppingCart.html" class="hover:text-light-primary">Cart</a>
+        <a href="../admin/AdminDashboard.html" class="hover:text-light-primary">Admin Analytics</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      let cartCount = 3;
+      const cartBadge = document.getElementById('header-cart-count');
+      document.querySelectorAll('.add-cart-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          cartCount += 1;
+          cartBadge.textContent = String(cartCount);
+          btn.textContent = 'Added ✓';
+          setTimeout(() => { btn.textContent = 'Add'; }, 900);
+        });
+      });
+
+      const cards = document.querySelectorAll('.product-card');
+      const heading = document.getElementById('catalogue-heading');
+      const countEl = document.getElementById('catalogue-count');
+      const priceRange = document.getElementById('price-range');
+      const priceVal = document.getElementById('price-val');
+      let activeCat = 'All';
+
+      function applyFilters() {
+        const maxPrice = parseFloat(priceRange.value);
+        let visible = 0;
+        cards.forEach(c => {
+          const matchCat = activeCat === 'All' || c.dataset.category === activeCat;
+          const matchPrice = parseFloat(c.dataset.price) <= maxPrice;
+          const show = matchCat && matchPrice;
+          c.classList.toggle('hidden', !show);
+          if (show) visible += 1;
+        });
+        heading.textContent = activeCat === 'All' ? 'All Groceries' : activeCat;
+        countEl.textContent = 'Showing ' + visible + ' curated products';
+      }
+
+      document.querySelectorAll('.cat-filter-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          activeCat = btn.dataset.cat;
+          document.querySelectorAll('.cat-filter-btn').forEach(b => {
+            b.classList.remove('bg-light-secondary', 'text-light-on-primary-container', 'text-label-lg');
+            b.classList.add('text-light-on-surface-variant', 'text-body-md');
+          });
+          btn.classList.add('bg-light-secondary', 'text-light-on-primary-container', 'text-label-lg');
+          btn.classList.remove('text-light-on-surface-variant', 'text-body-md');
+          applyFilters();
+        });
+      });
+
+      priceRange.addEventListener('input', () => {
+        priceVal.textContent = '$' + parseFloat(priceRange.value).toFixed(2);
+        applyFilters();
+      });
+
+      document.getElementById('reset-filters').addEventListener('click', () => {
+        activeCat = 'All';
+        priceRange.value = '10';
+        priceVal.textContent = '$10.00';
+        applyFilters();
+      });
+    })();
+  </script>
+
+
+</body></html>

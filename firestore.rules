@@ -1,0 +1,388 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // 1. Global Default-Deny Catch-All
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // 2. Hardened Global Primitives
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isVerified() {
+      return isSignedIn() && request.auth.token.email_verified == true;
+    }
+
+    function isOwner(userId) {
+      return isVerified() && request.auth.uid == userId;
+    }
+
+    function isAdmin() {
+      return isVerified() && (
+        request.auth.token.email == 'srakshita912@gmail.com' ||
+        request.auth.token.email == 'srakshitha912@gmail.com' ||
+        exists(/databases/$(database)/documents/admins/$(request.auth.uid))
+      );
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isValidStringList(listVal, maxLen) {
+      return listVal is list && listVal.size() <= maxLen && (
+        listVal.size() == 0 || (listVal[0] is string && listVal[0].size() <= 64)
+      );
+    }
+
+    function isGroupMember(groupId) {
+      return isVerified()
+        && exists(/databases/$(database)/documents/groups/$(groupId))
+        && request.auth.uid in get(/databases/$(database)/documents/groups/$(groupId)).data.memberIds;
+    }
+
+    function isGroupOwner(groupId) {
+      return isVerified()
+        && exists(/databases/$(database)/documents/groups/$(groupId))
+        && get(/databases/$(database)/documents/groups/$(groupId)).data.ownerId == request.auth.uid;
+    }
+
+    // 3. Entity Validation Blueprints
+    function isValidUserProfile(data, userId) {
+      return data.keys().hasAll([
+          'uid', 'displayName', 'deliveryLocation', 'preferredLanguage',
+          'collaborativeFiltering', 'prioritiseOrganic', 'showAiExplanations',
+          'hybridCfWeight', 'favouriteCategories', 'coldStartAisles', 'createdAt', 'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'uid', 'displayName', 'email', 'deliveryLocation', 'preferredLanguage',
+          'collaborativeFiltering', 'prioritiseOrganic', 'showAiExplanations',
+          'hybridCfWeight', 'favouriteCategories', 'coldStartAisles', 'createdAt', 'updatedAt'
+        ])
+        && data.uid == userId
+        && data.uid == request.auth.uid
+        && data.displayName is string && data.displayName.size() >= 1 && data.displayName.size() <= 100
+        && (!('email' in data) || (data.email is string && data.email.size() <= 200))
+        && data.deliveryLocation is string && data.deliveryLocation.size() >= 1 && data.deliveryLocation.size() <= 120
+        && data.preferredLanguage in ['en-IN', 'en-US', 'hi-IN', 'te-IN', 'ta-IN', 'kn-IN']
+        && data.collaborativeFiltering is bool
+        && data.prioritiseOrganic is bool
+        && data.showAiExplanations is bool
+        && data.hybridCfWeight is number && data.hybridCfWeight >= 0 && data.hybridCfWeight <= 100
+        && isValidStringList(data.favouriteCategories, 12)
+        && isValidStringList(data.coldStartAisles, 12)
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidCartItem(data, userId, productId) {
+      return data.keys().hasAll(['userId', 'productId', 'quantity', 'source', 'updatedAt'])
+        && data.keys().hasOnly(['userId', 'productId', 'quantity', 'source', 'updatedAt'])
+        && data.userId == userId
+        && data.userId == request.auth.uid
+        && data.productId == productId
+        && data.quantity is int && data.quantity >= 1 && data.quantity <= 50
+        && data.source in ['standard', 'ai-pick', 'bundle', 'basket-completion', 'voice-agent', 'visual-search']
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidWishlistItem(data, userId, productId) {
+      return data.keys().hasAll(['userId', 'productId', 'createdAt'])
+        && data.keys().hasOnly(['userId', 'productId', 'createdAt'])
+        && data.userId == userId
+        && data.userId == request.auth.uid
+        && data.productId == productId
+        && data.createdAt is timestamp;
+    }
+
+    function isValidOrder(data, userId) {
+      return data.keys().hasAll([
+          'orderCode', 'userId', 'status', 'subtotal', 'discount',
+          'deliveryFee', 'total', 'itemCount', 'summaryText', 'deliveryLocation', 'createdAt'
+        ])
+        && data.keys().hasOnly([
+          'orderCode', 'userId', 'status', 'subtotal', 'discount',
+          'deliveryFee', 'total', 'itemCount', 'summaryText', 'deliveryLocation', 'createdAt'
+        ])
+        && data.orderCode is string && data.orderCode.size() >= 3 && data.orderCode.size() <= 32
+        && data.userId == userId
+        && data.userId == request.auth.uid
+        && data.status in ['Confirmed', 'Preparing', 'Delivered', 'Cancelled']
+        && data.subtotal is number && data.subtotal >= 0 && data.subtotal <= 500000
+        && data.discount is number && data.discount >= 0 && data.discount <= 50000
+        && data.deliveryFee is number && data.deliveryFee >= 0 && data.deliveryFee <= 5000
+        && data.total is number && data.total >= 0 && data.total <= 505000
+        && data.itemCount is int && data.itemCount >= 1 && data.itemCount <= 200
+        && data.summaryText is string && data.summaryText.size() >= 1 && data.summaryText.size() <= 400
+        && data.deliveryLocation is string && data.deliveryLocation.size() >= 1 && data.deliveryLocation.size() <= 120
+        && data.createdAt is timestamp;
+    }
+
+    function isValidInteraction(data, userId) {
+      return data.keys().hasAll(['userId', 'eventType', 'createdAt'])
+        && data.keys().hasOnly(['userId', 'eventType', 'productId', 'category', 'detail', 'createdAt'])
+        && data.userId == userId
+        && data.userId == request.auth.uid
+        && data.eventType in [
+          'product_viewed', 'product_clicked', 'cart_added', 'cart_removed',
+          'product_purchased', 'recommendation_clicked', 'recommendation_dismissed',
+          'product_hidden', 'voice_command_executed', 'visual_search_executed'
+        ]
+        && (!('productId' in data) || (data.productId is string && data.productId.size() <= 64))
+        && (!('category' in data) || (data.category is string && data.category.size() <= 64))
+        && (!('detail' in data) || (data.detail is string && data.detail.size() <= 240))
+        && data.createdAt is timestamp;
+    }
+
+    function isValidVoiceSession(data, userId) {
+      return data.keys().hasAll(['userId', 'language', 'transcript', 'reply', 'toolsCalled', 'createdAt'])
+        && data.keys().hasOnly(['userId', 'language', 'transcript', 'reply', 'toolsCalled', 'createdAt'])
+        && data.userId == userId
+        && data.userId == request.auth.uid
+        && data.language is string && data.language.size() >= 2 && data.language.size() <= 16
+        && data.transcript is string && data.transcript.size() >= 1 && data.transcript.size() <= 500
+        && data.reply is string && data.reply.size() >= 1 && data.reply.size() <= 1000
+        && isValidStringList(data.toolsCalled, 12)
+        && data.createdAt is timestamp;
+    }
+
+    function isValidFeedback(data, userId) {
+      return data.keys().hasAll(['userId', 'productId', 'feedbackType', 'reversed', 'createdAt', 'updatedAt'])
+        && data.keys().hasOnly(['userId', 'productId', 'feedbackType', 'reversed', 'createdAt', 'updatedAt'])
+        && data.userId == userId
+        && data.userId == request.auth.uid
+        && isValidId(data.productId)
+        && data.feedbackType in [
+          'like', 'not_interested', 'dont_recommend_again',
+          'wrong_size', 'too_expensive', 'already_purchased', 'not_relevant'
+        ]
+        && data.reversed is bool
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidFriendGroup(data) {
+      return data.keys().hasAll(['name', 'ownerId', 'memberIds', 'weightMode', 'createdAt', 'updatedAt'])
+        && data.keys().hasOnly(['name', 'description', 'ownerId', 'memberIds', 'weightMode', 'budgetInr', 'createdAt', 'updatedAt'])
+        && data.name is string && data.name.size() >= 1 && data.name.size() <= 80
+        && (!('description' in data) || (data.description is string && data.description.size() <= 200))
+        && isValidId(data.ownerId)
+        && data.memberIds is list && data.memberIds.size() >= 1 && data.memberIds.size() <= 20
+        && data.ownerId in data.memberIds
+        && data.weightMode in ['equal', 'custom']
+        && (!('budgetInr' in data) || data.budgetInr == null || (data.budgetInr is number && data.budgetInr >= 0 && data.budgetInr <= 500000))
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidGroupMember(data, groupId, memberUid) {
+      return data.keys().hasAll(['groupId', 'memberUid', 'displayName', 'role', 'weight', 'consentSharedPreferences', 'updatedAt'])
+        && data.keys().hasOnly(['groupId', 'memberUid', 'displayName', 'role', 'weight', 'consentSharedPreferences', 'updatedAt'])
+        && data.groupId == groupId
+        && data.memberUid == memberUid
+        && data.displayName is string && data.displayName.size() >= 1 && data.displayName.size() <= 80
+        && data.role in ['owner', 'member']
+        && data.weight is number && data.weight >= 0.2 && data.weight <= 5.0
+        && data.consentSharedPreferences is bool
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidGroupCartItem(data, groupId, productId) {
+      return data.keys().hasAll(['groupId', 'productId', 'quantity', 'addedBy', 'updatedAt'])
+        && data.keys().hasOnly(['groupId', 'productId', 'quantity', 'addedBy', 'updatedAt'])
+        && data.groupId == groupId
+        && data.productId == productId
+        && data.quantity is int && data.quantity >= 1 && data.quantity <= 50
+        && data.addedBy == request.auth.uid
+        && data.updatedAt is timestamp;
+    }
+
+    // 4. Collection Rules
+    match /admins/{adminUid} {
+      allow get: if isValidId(adminUid) && isVerified() && request.auth.uid == adminUid;
+      allow list, create, update, delete: if false;
+    }
+
+    match /users/{userId} {
+      allow get: if isValidId(userId) && (isOwner(userId) || isAdmin());
+      allow list: if isAdmin();
+      allow create: if isValidId(userId)
+        && isOwner(userId)
+        && isValidUserProfile(incoming(), userId)
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time;
+      allow update: if isValidId(userId)
+        && isValidUserProfile(incoming(), userId)
+        && incoming().uid == existing().uid
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && (
+          (isOwner(userId) && incoming().diff(existing()).affectedKeys().hasOnly([
+            'displayName', 'email', 'deliveryLocation', 'preferredLanguage',
+            'collaborativeFiltering', 'prioritiseOrganic', 'showAiExplanations',
+            'hybridCfWeight', 'favouriteCategories', 'coldStartAisles', 'updatedAt'
+          ])) ||
+          isAdmin()
+        );
+      allow delete: if false;
+
+      match /cart/{productId} {
+        allow get: if isValidId(userId) && isValidId(productId) && isOwner(userId);
+        allow list: if isOwner(userId) && resource.data.userId == request.auth.uid;
+        allow create: if isValidId(userId) && isValidId(productId)
+          && isOwner(userId)
+          && isValidCartItem(incoming(), userId, productId)
+          && incoming().updatedAt == request.time
+          && exists(/databases/$(database)/documents/users/$(userId));
+        allow update: if isValidId(userId) && isValidId(productId)
+          && isValidCartItem(incoming(), userId, productId)
+          && incoming().userId == existing().userId
+          && incoming().productId == existing().productId
+          && incoming().updatedAt == request.time
+          && (
+            (isOwner(userId) && incoming().diff(existing()).affectedKeys().hasOnly(['quantity', 'source', 'updatedAt'])) ||
+            isAdmin()
+          );
+        allow delete: if isValidId(userId) && isValidId(productId) && isOwner(userId);
+      }
+
+      match /wishlist/{productId} {
+        allow get: if isValidId(userId) && isValidId(productId) && isOwner(userId);
+        allow list: if isOwner(userId) && resource.data.userId == request.auth.uid;
+        allow create: if isValidId(userId) && isValidId(productId)
+          && isOwner(userId)
+          && isValidWishlistItem(incoming(), userId, productId)
+          && incoming().createdAt == request.time
+          && exists(/databases/$(database)/documents/users/$(userId));
+        allow update: if false;
+        allow delete: if isValidId(userId) && isValidId(productId) && isOwner(userId);
+      }
+
+      match /orders/{orderId} {
+        allow get: if isValidId(userId) && isValidId(orderId) && (isOwner(userId) || isAdmin());
+        allow list: if (isOwner(userId) && resource.data.userId == request.auth.uid) || isAdmin();
+        allow create: if isValidId(userId) && isValidId(orderId)
+          && isOwner(userId)
+          && isValidOrder(incoming(), userId)
+          && incoming().status == 'Confirmed'
+          && incoming().createdAt == request.time
+          && exists(/databases/$(database)/documents/users/$(userId));
+        allow update: if isValidId(userId) && isValidId(orderId)
+          && isValidOrder(incoming(), userId)
+          && incoming().userId == existing().userId
+          && incoming().orderCode == existing().orderCode
+          && incoming().total == existing().total
+          && incoming().createdAt == existing().createdAt
+          && isAdmin();
+        allow delete: if false;
+      }
+
+      match /interactions/{interactionId} {
+        allow get: if isValidId(userId) && isValidId(interactionId) && (isOwner(userId) || isAdmin());
+        allow list: if (isOwner(userId) && resource.data.userId == request.auth.uid) || isAdmin();
+        allow create: if isValidId(userId) && isValidId(interactionId)
+          && isOwner(userId)
+          && isValidInteraction(incoming(), userId)
+          && incoming().createdAt == request.time
+          && exists(/databases/$(database)/documents/users/$(userId));
+        allow update, delete: if false;
+      }
+
+      match /voiceSessions/{sessionId} {
+        allow get: if isValidId(userId) && isValidId(sessionId) && (isOwner(userId) || isAdmin());
+        allow list: if (isOwner(userId) && resource.data.userId == request.auth.uid) || isAdmin();
+        allow create: if isValidId(userId) && isValidId(sessionId)
+          && isOwner(userId)
+          && isValidVoiceSession(incoming(), userId)
+          && incoming().createdAt == request.time
+          && exists(/databases/$(database)/documents/users/$(userId));
+        allow update, delete: if false;
+      }
+
+      match /feedback/{feedbackId} {
+        allow get: if isValidId(userId) && isValidId(feedbackId) && (isOwner(userId) || isAdmin());
+        allow list: if (isOwner(userId) && resource.data.userId == request.auth.uid) || isAdmin();
+        allow create: if isValidId(userId) && isValidId(feedbackId)
+          && isOwner(userId)
+          && isValidFeedback(incoming(), userId)
+          && incoming().createdAt == request.time
+          && incoming().updatedAt == request.time
+          && exists(/databases/$(database)/documents/users/$(userId));
+        allow update: if isValidId(userId) && isValidId(feedbackId)
+          && isOwner(userId)
+          && isValidFeedback(incoming(), userId)
+          && incoming().userId == existing().userId
+          && incoming().productId == existing().productId
+          && incoming().createdAt == existing().createdAt
+          && incoming().updatedAt == request.time
+          && incoming().diff(existing()).affectedKeys().hasOnly(['feedbackType', 'reversed', 'updatedAt']);
+        allow delete: if false;
+      }
+    }
+
+    match /groups/{groupId} {
+      allow get: if isValidId(groupId) && (
+        (isVerified() && request.auth.uid in resource.data.memberIds) || isAdmin()
+      );
+      allow list: if isVerified() && request.auth.uid in resource.data.memberIds;
+      allow create: if isValidId(groupId)
+        && isVerified()
+        && incoming().ownerId == request.auth.uid
+        && isValidFriendGroup(incoming())
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time;
+      allow update: if isValidId(groupId)
+        && isVerified()
+        && existing().ownerId == request.auth.uid
+        && isValidFriendGroup(incoming())
+        && incoming().ownerId == existing().ownerId
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && incoming().diff(existing()).affectedKeys().hasOnly([
+          'name', 'description', 'memberIds', 'weightMode', 'budgetInr', 'updatedAt'
+        ]);
+      allow delete: if isValidId(groupId) && isVerified() && existing().ownerId == request.auth.uid;
+
+      match /members/{memberUid} {
+        allow get: if isValidId(groupId) && isValidId(memberUid) && isGroupMember(groupId);
+        allow list: if isValidId(groupId) && isGroupMember(groupId);
+        allow create: if isValidId(groupId) && isValidId(memberUid)
+          && isGroupOwner(groupId)
+          && isValidGroupMember(incoming(), groupId, memberUid)
+          && incoming().updatedAt == request.time;
+        allow update: if isValidId(groupId) && isValidId(memberUid)
+          && isValidGroupMember(incoming(), groupId, memberUid)
+          && incoming().groupId == existing().groupId
+          && incoming().memberUid == existing().memberUid
+          && incoming().role == existing().role
+          && incoming().updatedAt == request.time
+          && (
+            (isOwner(memberUid) && isGroupMember(groupId) && incoming().diff(existing()).affectedKeys().hasOnly(['consentSharedPreferences', 'updatedAt'])) ||
+            (isGroupOwner(groupId) && incoming().diff(existing()).affectedKeys().hasOnly(['weight', 'displayName', 'updatedAt']))
+          );
+        allow delete: if isValidId(groupId) && isValidId(memberUid) && (isGroupOwner(groupId) || isOwner(memberUid));
+      }
+
+      match /cart/{productId} {
+        allow get: if isValidId(groupId) && isValidId(productId) && isGroupMember(groupId);
+        allow list: if isValidId(groupId) && isGroupMember(groupId);
+        allow create, update: if isValidId(groupId) && isValidId(productId)
+          && isGroupMember(groupId)
+          && isValidGroupCartItem(incoming(), groupId, productId)
+          && incoming().updatedAt == request.time;
+        allow delete: if isValidId(groupId) && isValidId(productId) && isGroupMember(groupId);
+      }
+    }
+  }
+}

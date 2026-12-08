@@ -1,0 +1,5475 @@
+{
+  "dataset_source": "freshcart_catalogue_export",
+  "is_synthetic_dev": false,
+  "products": [
+    {
+      "product_id": "greek-yogurt",
+      "name": "Organic Strained Greek Yogurt",
+      "category": "Dairy & Eggs",
+      "subcategory": "Curd, Butter & Cheese",
+      "brand": "Meadowbrook Creamery",
+      "price": 195,
+      "pack_size": "500g",
+      "is_organic": true,
+      "in_stock": true,
+      "tags": [
+        "dairy",
+        "yogurt",
+        "curd",
+        "protein",
+        "breakfast",
+        "organic",
+        "probiotic"
+      ]
+    },
+    {
+      "product_id": "toned-milk",
+      "name": "Meadowbrook Fresh Toned Milk",
+      "category": "Dairy & Eggs",
+      "subcategory": "Milk & Dairy Drinks",
+      "brand": "Meadowbrook Creamery",
+      "price": 64,
+      "pack_size": "1 L",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "dairy",
+        "milk",
+        "toned",
+        "low fat",
+        "daily",
+        "breakfast",
+        "calcium"
+      ]
+    },
+    {
+      "product_id": "full-cream-milk",
+      "name": "Meadowbrook Full Cream Milk",
+      "category": "Dairy & Eggs",
+      "subcategory": "Milk & Dairy Drinks",
+      "brand": "Meadowbrook Creamery",
+      "price": 76,
+      "pack_size": "1 L",
+      "is_organic": true,
+      "in_stock": true,
+      "tags": [
+        "dairy",
+        "milk",
+        "full cream",
+        "rich",
+        "whole milk",
+        "breakfast",
+        "organic"
+      ]
+    },
+    {
+      "product_id": "farm-eggs",
+      "name": "Free-Range Brown Eggs",
+      "category": "Dairy & Eggs",
+      "subcategory": "Farm Eggs",
+      "brand": "Meadowbrook Creamery",
+      "price": 72,
+      "pack_size": "6 pcs",
+      "is_organic": true,
+      "in_stock": true,
+      "tags": [
+        "eggs",
+        "protein",
+        "breakfast",
+        "free range",
+        "dairy"
+      ]
+    },
+    {
+      "product_id": "butter",
+      "name": "Grass-Fed Cultured Butter",
+      "category": "Dairy & Eggs",
+      "subcategory": "Curd, Butter & Cheese",
+      "brand": "Meadowbrook Creamery",
+      "price": 215,
+      "pack_size": "250g",
+      "is_organic": true,
+      "in_stock": true,
+      "tags": [
+        "dairy",
+        "butter",
+        "toast",
+        "breakfast",
+        "baking",
+        "cultured"
+      ]
+    },
+    {
+      "product_id": "paneer",
+      "name": "Fresh Malai Organic Paneer",
+      "category": "Dairy & Eggs",
+      "subcategory": "Curd, Butter & Cheese",
+      "brand": "Meadowbrook Creamery",
+      "price": 115,
+      "pack_size": "200g",
+      "is_organic": true,
+      "in_stock": true,
+      "tags": [
+        "dairy",
+        "paneer",
+        "protein",
+        "cooking",
+        "organic",
+        "indian"
+      ]
+    },
+    {
+      "product_id": "avocados",
+      "name": "Hass Organic Avocados",
+      "category": "Fruits & Vegetables",
+      "subcategory": "Fresh Fruits",
+      "brand": "GreenValley Organic",
+      "price": 249,
+      "pack_size": "3 pack",
+      "is_organic": true,
+      "in_stock": true,
+      "tags": [
+        "fruit",
+        "avocado",
+        "produce",
+        "organic",
+        "healthy fats",
+        "toast",
+        "salad"
+      ]
+    },
+    {
+      "product_id": "strawberries",
+      "name": "Sweet Organic Strawberries",
+      "category": "Fruits & Vegetables",
+      "subcategory": "Fresh Fruits",
+      "brand": "GreenValley Organic",
+      "price": 189,
+      "pack_size": "250g",
+      "is_organic": true,
+      "in_stock": true,
+      "tags": [
+        "fruit",
+        "berries",
+        "strawberries",
+        "organic",
+        "breakfast",
+        "yogurt topping"
+      ]
+    },
+    {
+      "product_id": "apples",
+      "name": "Royal Gala Apples",
+      "category": "Fruits & Vegetables",
+      "subcategory": "Fresh Fruits",
+      "brand": "GreenValley Organic",
+      "price": 198,
+      "pack_size": "1 kg",
+      "is_organic": true,
+      "in_stock": true,
+      "tags": [
+        "fruit",
+        "apples",
+        "crisp",
+        "fresh",
+        "organic",
+        "snack"
+      ]
+    },
+    {
+      "product_id": "spinach",
+      "name": "Organic Baby Spinach",
+      "category": "Fruits & Vegetables",
+      "subcategory": "Fresh Vegetables",
+      "brand": "GreenValley Organic",
+      "price": 89,
+      "pack_size": "200g",
+      "is_organic": true,
+      "in_stock": true,
+      "tags": [
+        "vegetable",
+        "greens",
+        "spinach",
+        "salad",
+        "organic",
+        "iron"
+      ]
+    },
+    {
+      "product_id": "tomatoes",
+      "name": "Heirloom Cherry Tomatoes",
+      "category": "Fruits & Vegetables",
+      "subcategory": "Fresh Vegetables",
+      "brand": "GreenValley Organic",
+      "price": 110,
+      "pack_size": "300g",
+      "is_organic": true,
+      "in_stock": true,
+      "tags": [
+        "vegetable",
+        "tomatoes",
+        "salad",
+        "organic",
+        "cooking"
+      ]
+    },
+    {
+      "product_id": "bananas",
+      "name": "Yelakki Organic Bananas",
+      "category": "Fruits & Vegetables",
+      "subcategory": "Fresh Fruits",
+      "brand": "GreenValley Organic",
+      "price": 58,
+      "pack_size": "500g",
+      "is_organic": true,
+      "in_stock": true,
+      "tags": [
+        "fruit",
+        "bananas",
+        "potassium",
+        "breakfast",
+        "smoothie",
+        "organic"
+      ]
+    },
+    {
+      "product_id": "whole-wheat-bread",
+      "name": "Whole Wheat Sandwich Bread",
+      "category": "Bakery",
+      "subcategory": "Breads & Bakes",
+      "brand": "Hearth & Grain",
+      "price": 55,
+      "pack_size": "400g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "bakery",
+        "bread",
+        "whole wheat",
+        "toast",
+        "breakfast",
+        "sandwich"
+      ]
+    },
+    {
+      "product_id": "multigrain-bread",
+      "name": "Seeded Multigrain Bread",
+      "category": "Bakery",
+      "subcategory": "Breads & Bakes",
+      "brand": "Hearth & Grain",
+      "price": 68,
+      "pack_size": "400g",
+      "is_organic": true,
+      "in_stock": true,
+      "tags": [
+        "bakery",
+        "bread",
+        "multigrain",
+        "seeds",
+        "fibre",
+        "breakfast"
+      ]
+    },
+    {
+      "product_id": "sourdough",
+      "name": "Artisan Sourdough Loaf",
+      "category": "Bakery",
+      "subcategory": "Breads & Bakes",
+      "brand": "Hearth & Grain",
+      "price": 220,
+      "pack_size": "650g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "bakery",
+        "bread",
+        "sourdough",
+        "artisan",
+        "toast",
+        "breakfast"
+      ]
+    },
+    {
+      "product_id": "granola",
+      "name": "Honey Almond Crunch Granola",
+      "category": "Snacks",
+      "subcategory": "Snacks & Treats",
+      "brand": "Hearth & Grain",
+      "price": 289,
+      "pack_size": "340g",
+      "is_organic": true,
+      "in_stock": true,
+      "tags": [
+        "snacks",
+        "granola",
+        "oats",
+        "almonds",
+        "breakfast",
+        "yogurt topping"
+      ]
+    },
+    {
+      "product_id": "strawberry-jam",
+      "name": "Wild Strawberry Fruit Jam",
+      "category": "Snacks",
+      "subcategory": "Breakfast & Condiments",
+      "brand": "Hearth & Grain",
+      "price": 175,
+      "pack_size": "280g",
+      "is_organic": true,
+      "in_stock": true,
+      "tags": [
+        "snacks",
+        "jam",
+        "spread",
+        "breakfast",
+        "bread pairing",
+        "strawberry"
+      ]
+    },
+    {
+      "product_id": "roasted-almonds",
+      "name": "Himalayan Salted Roasted Almonds",
+      "category": "Snacks",
+      "subcategory": "Snacks & Treats",
+      "brand": "GreenValley Organic",
+      "price": 320,
+      "pack_size": "200g",
+      "is_organic": true,
+      "in_stock": true,
+      "tags": [
+        "snacks",
+        "nuts",
+        "almonds",
+        "protein",
+        "healthy snack"
+      ]
+    },
+    {
+      "product_id": "dark-chocolate",
+      "name": "70% Single-Origin Dark Chocolate",
+      "category": "Snacks",
+      "subcategory": "Snacks & Treats",
+      "brand": "Hearth & Grain",
+      "price": 165,
+      "pack_size": "80g",
+      "is_organic": true,
+      "in_stock": false,
+      "tags": [
+        "snacks",
+        "chocolate",
+        "cocoa",
+        "organic",
+        "dessert"
+      ]
+    },
+    {
+      "product_id": "oat-milk",
+      "name": "Barista Organic Oat Milk",
+      "category": "Beverages",
+      "subcategory": "Juices & Cold Drinks",
+      "brand": "Meadowbrook Creamery",
+      "price": 235,
+      "pack_size": "946 ml",
+      "is_organic": true,
+      "in_stock": true,
+      "tags": [
+        "beverages",
+        "oat milk",
+        "plant based",
+        "vegan",
+        "coffee",
+        "dairy alternative"
+      ]
+    },
+    {
+      "product_id": "cold-brew",
+      "name": "Artisan Cold Brew Coffee",
+      "category": "Beverages",
+      "subcategory": "Tea & Coffee",
+      "brand": "Hearth & Grain",
+      "price": 260,
+      "pack_size": "750 ml",
+      "is_organic": true,
+      "in_stock": true,
+      "tags": [
+        "beverages",
+        "coffee",
+        "cold brew",
+        "morning",
+        "caffeine"
+      ]
+    },
+    {
+      "product_id": "green-tea",
+      "name": "Darjeeling Organic Green Tea",
+      "category": "Beverages",
+      "subcategory": "Tea & Coffee",
+      "brand": "GreenValley Organic",
+      "price": 185,
+      "pack_size": "25 bags",
+      "is_organic": true,
+      "in_stock": true,
+      "tags": [
+        "beverages",
+        "tea",
+        "green tea",
+        "antioxidants",
+        "organic"
+      ]
+    },
+    {
+      "product_id": "dish-soap",
+      "name": "Botanical Citrus Dish Wash Gel",
+      "category": "Household",
+      "subcategory": "Home Care & Cleaning",
+      "brand": "PureLeaf Home",
+      "price": 195,
+      "pack_size": "500 ml",
+      "is_organic": true,
+      "in_stock": true,
+      "tags": [
+        "household",
+        "kitchen",
+        "dish soap",
+        "eco",
+        "cleaning"
+      ]
+    },
+    {
+      "product_id": "laundry-liquid",
+      "name": "Plant-Based Eco Laundry Liquid",
+      "category": "Household",
+      "subcategory": "Home Care & Cleaning",
+      "brand": "PureLeaf Home",
+      "price": 345,
+      "pack_size": "1 L",
+      "is_organic": true,
+      "in_stock": true,
+      "tags": [
+        "household",
+        "laundry",
+        "detergent",
+        "eco",
+        "cleaning"
+      ]
+    },
+    {
+      "product_id": "aloe-handwash",
+      "name": "Organic Aloe & Tea Tree Hand Wash",
+      "category": "Personal Care",
+      "subcategory": "Bath & Beauty",
+      "brand": "PureLeaf Home",
+      "price": 149,
+      "pack_size": "300 ml",
+      "is_organic": true,
+      "in_stock": true,
+      "tags": [
+        "personal care",
+        "hand wash",
+        "aloe",
+        "skincare",
+        "organic"
+      ]
+    },
+    {
+      "product_id": "oat-body-lotion",
+      "name": "Soothing Colloidal Oat Body Lotion",
+      "category": "Personal Care",
+      "subcategory": "Bath & Beauty",
+      "brand": "PureLeaf Home",
+      "price": 310,
+      "pack_size": "250 ml",
+      "is_organic": true,
+      "in_stock": true,
+      "tags": [
+        "personal care",
+        "lotion",
+        "moisturizer",
+        "oat",
+        "skincare"
+      ]
+    },
+    {
+      "product_id": "amul-taaza-milk",
+      "name": "Amul Taaza Toned Milk",
+      "category": "Dairy & Eggs",
+      "subcategory": "Milk & Dairy Drinks",
+      "brand": "Amul",
+      "price": 56,
+      "pack_size": "1 L",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "dairy",
+        "milk",
+        "amul",
+        "toned",
+        "daily",
+        "breakfast",
+        "calcium"
+      ]
+    },
+    {
+      "product_id": "nandini-milk",
+      "name": "Nandini GoodLife Toned Milk",
+      "category": "Dairy & Eggs",
+      "subcategory": "Milk & Dairy Drinks",
+      "brand": "Nandini",
+      "price": 54,
+      "pack_size": "1 L",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "dairy",
+        "milk",
+        "nandini",
+        "toned",
+        "daily",
+        "karnataka",
+        "south"
+      ]
+    },
+    {
+      "product_id": "country-delight-milk",
+      "name": "Country Delight Farm Fresh Cow Milk",
+      "category": "Dairy & Eggs",
+      "subcategory": "Milk & Dairy Drinks",
+      "brand": "Country Delight",
+      "price": 78,
+      "pack_size": "1 L",
+      "is_organic": true,
+      "in_stock": true,
+      "tags": [
+        "dairy",
+        "milk",
+        "country delight",
+        "cow milk",
+        "farm fresh",
+        "organic"
+      ]
+    },
+    {
+      "product_id": "amul-masti-curd",
+      "name": "Amul Masti Dahi (Fresh Curd)",
+      "category": "Dairy & Eggs",
+      "subcategory": "Curd, Butter & Cheese",
+      "brand": "Amul",
+      "price": 36,
+      "pack_size": "400g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "dairy",
+        "curd",
+        "dahi",
+        "yogurt",
+        "amul",
+        "probiotic"
+      ]
+    },
+    {
+      "product_id": "britannia-brown-bread",
+      "name": "Britannia 100% Whole Wheat Bread",
+      "category": "Bakery",
+      "subcategory": "Breads & Bakes",
+      "brand": "Britannia",
+      "price": 52,
+      "pack_size": "400g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "bakery",
+        "bread",
+        "britannia",
+        "brown bread",
+        "whole wheat",
+        "breakfast"
+      ]
+    },
+    {
+      "product_id": "red-onions",
+      "name": "Fresh Nashik Red Onions",
+      "category": "Fruits & Vegetables",
+      "subcategory": "Fresh Vegetables",
+      "brand": "GreenValley Organic",
+      "price": 48,
+      "pack_size": "1 kg",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "vegetable",
+        "onion",
+        "onions",
+        "cooking",
+        "staple",
+        "produce"
+      ]
+    },
+    {
+      "product_id": "farm-potatoes",
+      "name": "Farm Fresh Agra Potatoes",
+      "category": "Fruits & Vegetables",
+      "subcategory": "Fresh Vegetables",
+      "brand": "GreenValley Organic",
+      "price": 42,
+      "pack_size": "1 kg",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "vegetable",
+        "potato",
+        "potatoes",
+        "cooking",
+        "staple",
+        "produce"
+      ]
+    },
+    {
+      "product_id": "daawat-basmati-rice",
+      "name": "Daawat Rozana Gold Basmati Rice",
+      "category": "Staples & Pantry",
+      "subcategory": "Rice & Flours",
+      "brand": "Daawat",
+      "price": 118,
+      "pack_size": "1 kg",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "rice",
+        "basmati",
+        "daawat",
+        "grains",
+        "pantry",
+        "staple"
+      ]
+    },
+    {
+      "product_id": "aashirvaad-atta",
+      "name": "Aashirvaad Shudh Chakki Whole Wheat Atta",
+      "category": "Staples & Pantry",
+      "subcategory": "Rice & Flours",
+      "brand": "Aashirvaad",
+      "price": 265,
+      "pack_size": "5 kg",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "atta",
+        "flour",
+        "wheat",
+        "aashirvaad",
+        "roti",
+        "staple"
+      ]
+    },
+    {
+      "product_id": "fortune-sunflower-oil",
+      "name": "Fortune Sunlite Refined Sunflower Oil",
+      "category": "Staples & Pantry",
+      "subcategory": "Oils & Spices",
+      "brand": "Fortune",
+      "price": 145,
+      "pack_size": "1 L",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "oil",
+        "cooking oil",
+        "sunflower oil",
+        "fortune",
+        "pantry",
+        "staple"
+      ]
+    },
+    {
+      "product_id": "tata-toor-dal",
+      "name": "Tata Sampann Unpolished Toor Dal",
+      "category": "Staples & Pantry",
+      "subcategory": "Dals & Pulses",
+      "brand": "Tata Sampann",
+      "price": 172,
+      "pack_size": "1 kg",
+      "is_organic": true,
+      "in_stock": true,
+      "tags": [
+        "dal",
+        "toor dal",
+        "lentils",
+        "protein",
+        "tata",
+        "pantry",
+        "staple"
+      ]
+    },
+    {
+      "product_id": "tata-salt",
+      "name": "Tata Vacuum Evaporated Iodised Salt",
+      "category": "Staples & Pantry",
+      "subcategory": "Oils & Spices",
+      "brand": "Tata",
+      "price": 28,
+      "pack_size": "1 kg",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "salt",
+        "tata",
+        "iodised",
+        "pantry",
+        "cooking",
+        "staple"
+      ]
+    },
+    {
+      "product_id": "taj-mahal-tea",
+      "name": "Brooke Bond Taj Mahal Leaf Tea",
+      "category": "Beverages",
+      "subcategory": "Tea & Coffee",
+      "brand": "Brooke Bond",
+      "price": 168,
+      "pack_size": "250g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "tea",
+        "chai",
+        "taj mahal",
+        "brooke bond",
+        "beverages",
+        "morning"
+      ]
+    },
+    {
+      "product_id": "bru-instant-coffee",
+      "name": "Bru Instant Coffee-Chicory Blend",
+      "category": "Beverages",
+      "subcategory": "Tea & Coffee",
+      "brand": "Bru",
+      "price": 195,
+      "pack_size": "100g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "coffee",
+        "instant coffee",
+        "bru",
+        "beverages",
+        "morning"
+      ]
+    },
+    {
+      "product_id": "apple-shimla",
+      "name": "Apple – Shimla",
+      "category": "Fruits & Vegetables",
+      "subcategory": "Fresh Fruits",
+      "brand": "FreshHarvest Farms",
+      "price": 160,
+      "pack_size": "1 kg",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "fruit",
+        "apple",
+        "shimla",
+        "fresh",
+        "crunchy"
+      ]
+    },
+    {
+      "product_id": "apple-kashmir",
+      "name": "Apple – Kashmir",
+      "category": "Fruits & Vegetables",
+      "subcategory": "Fresh Fruits",
+      "brand": "FreshHarvest Farms",
+      "price": 190,
+      "pack_size": "1 kg",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "fruit",
+        "apple",
+        "kashmir",
+        "sweet",
+        "fresh"
+      ]
+    },
+    {
+      "product_id": "banana-robusta",
+      "name": "Banana – Robusta",
+      "category": "Fruits & Vegetables",
+      "subcategory": "Fresh Fruits",
+      "brand": "FreshHarvest Farms",
+      "price": 55,
+      "pack_size": "1 kg",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "fruit",
+        "banana",
+        "robusta",
+        "potassium",
+        "breakfast"
+      ]
+    },
+    {
+      "product_id": "orange-nagpur",
+      "name": "Orange",
+      "category": "Fruits & Vegetables",
+      "subcategory": "Fresh Fruits",
+      "brand": "FreshHarvest Farms",
+      "price": 90,
+      "pack_size": "1 kg",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "fruit",
+        "orange",
+        "citrus",
+        "vitamin c",
+        "juice"
+      ]
+    },
+    {
+      "product_id": "sweet-lime-mosambi",
+      "name": "Sweet Lime (Mosambi)",
+      "category": "Fruits & Vegetables",
+      "subcategory": "Fresh Fruits",
+      "brand": "FreshHarvest Farms",
+      "price": 80,
+      "pack_size": "1 kg",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "fruit",
+        "mosambi",
+        "sweet lime",
+        "citrus",
+        "juice"
+      ]
+    },
+    {
+      "product_id": "pomegranate",
+      "name": "Pomegranate",
+      "category": "Fruits & Vegetables",
+      "subcategory": "Fresh Fruits",
+      "brand": "FreshHarvest Farms",
+      "price": 180,
+      "pack_size": "1 kg",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "fruit",
+        "pomegranate",
+        "antioxidants",
+        "ruby",
+        "salad"
+      ]
+    },
+    {
+      "product_id": "grapes-green",
+      "name": "Grapes – Green",
+      "category": "Fruits & Vegetables",
+      "subcategory": "Fresh Fruits",
+      "brand": "FreshHarvest Farms",
+      "price": 65,
+      "pack_size": "500 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "fruit",
+        "grapes",
+        "green grapes",
+        "seedless",
+        "snack"
+      ]
+    },
+    {
+      "product_id": "grapes-black",
+      "name": "Grapes – Black",
+      "category": "Fruits & Vegetables",
+      "subcategory": "Fresh Fruits",
+      "brand": "FreshHarvest Farms",
+      "price": 85,
+      "pack_size": "500 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "fruit",
+        "grapes",
+        "black grapes",
+        "antioxidants"
+      ]
+    },
+    {
+      "product_id": "papaya",
+      "name": "Papaya",
+      "category": "Fruits & Vegetables",
+      "subcategory": "Fresh Fruits",
+      "brand": "FreshHarvest Farms",
+      "price": 45,
+      "pack_size": "1 kg",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "fruit",
+        "papaya",
+        "digestion",
+        "tropical",
+        "breakfast"
+      ]
+    },
+    {
+      "product_id": "watermelon",
+      "name": "Watermelon",
+      "category": "Fruits & Vegetables",
+      "subcategory": "Fresh Fruits",
+      "brand": "FreshHarvest Farms",
+      "price": 30,
+      "pack_size": "1 kg",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "fruit",
+        "watermelon",
+        "hydrating",
+        "summer",
+        "melon"
+      ]
+    },
+    {
+      "product_id": "muskmelon",
+      "name": "Muskmelon",
+      "category": "Fruits & Vegetables",
+      "subcategory": "Fresh Fruits",
+      "brand": "FreshHarvest Farms",
+      "price": 45,
+      "pack_size": "1 kg",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "fruit",
+        "muskmelon",
+        "melon",
+        "summer",
+        "sweet"
+      ]
+    },
+    {
+      "product_id": "pineapple",
+      "name": "Pineapple",
+      "category": "Fruits & Vegetables",
+      "subcategory": "Fresh Fruits",
+      "brand": "FreshHarvest Farms",
+      "price": 65,
+      "pack_size": "1 piece",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "fruit",
+        "pineapple",
+        "tropical",
+        "tangy"
+      ]
+    },
+    {
+      "product_id": "guava",
+      "name": "Guava",
+      "category": "Fruits & Vegetables",
+      "subcategory": "Fresh Fruits",
+      "brand": "FreshHarvest Farms",
+      "price": 70,
+      "pack_size": "1 kg",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "fruit",
+        "guava",
+        "fibre",
+        "vitamin c"
+      ]
+    },
+    {
+      "product_id": "mango-seasonal",
+      "name": "Mango – Seasonal",
+      "category": "Fruits & Vegetables",
+      "subcategory": "Fresh Fruits",
+      "brand": "FreshHarvest Farms",
+      "price": 120,
+      "pack_size": "1 kg",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "fruit",
+        "mango",
+        "seasonal",
+        "sweet",
+        "tropical"
+      ]
+    },
+    {
+      "product_id": "kiwi",
+      "name": "Kiwi",
+      "category": "Fruits & Vegetables",
+      "subcategory": "Fresh Fruits",
+      "brand": "FreshHarvest Farms",
+      "price": 120,
+      "pack_size": "3 pieces",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "fruit",
+        "kiwi",
+        "exotic",
+        "vitamin c"
+      ]
+    },
+    {
+      "product_id": "dragon-fruit",
+      "name": "Dragon Fruit",
+      "category": "Fruits & Vegetables",
+      "subcategory": "Fresh Fruits",
+      "brand": "FreshHarvest Farms",
+      "price": 80,
+      "pack_size": "1 piece",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "fruit",
+        "dragon fruit",
+        "exotic",
+        "antioxidants"
+      ]
+    },
+    {
+      "product_id": "coconut-whole",
+      "name": "Coconut",
+      "category": "Fruits & Vegetables",
+      "subcategory": "Fresh Fruits",
+      "brand": "FreshHarvest Farms",
+      "price": 45,
+      "pack_size": "1 piece",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "fruit",
+        "coconut",
+        "chutney",
+        "cooking",
+        "south indian"
+      ]
+    },
+    {
+      "product_id": "lemon",
+      "name": "Lemon",
+      "category": "Fruits & Vegetables",
+      "subcategory": "Fresh Fruits",
+      "brand": "FreshHarvest Farms",
+      "price": 30,
+      "pack_size": "250 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "fruit",
+        "lemon",
+        "lime",
+        "citrus",
+        "cooking"
+      ]
+    },
+    {
+      "product_id": "fresh-tomato",
+      "name": "Tomato",
+      "category": "Fruits & Vegetables",
+      "subcategory": "Fresh Vegetables",
+      "brand": "FreshHarvest Farms",
+      "price": 45,
+      "pack_size": "1 kg",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "vegetable",
+        "tomato",
+        "cooking",
+        "curry",
+        "staple"
+      ]
+    },
+    {
+      "product_id": "carrot",
+      "name": "Carrot",
+      "category": "Fruits & Vegetables",
+      "subcategory": "Fresh Vegetables",
+      "brand": "FreshHarvest Farms",
+      "price": 35,
+      "pack_size": "500 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "vegetable",
+        "carrot",
+        "root",
+        "salad",
+        "vitamin a"
+      ]
+    },
+    {
+      "product_id": "french-beans",
+      "name": "Beans",
+      "category": "Fruits & Vegetables",
+      "subcategory": "Fresh Vegetables",
+      "brand": "FreshHarvest Farms",
+      "price": 40,
+      "pack_size": "500 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "vegetable",
+        "beans",
+        "french beans",
+        "green",
+        "fibre"
+      ]
+    },
+    {
+      "product_id": "green-chilli",
+      "name": "Green Chilli",
+      "category": "Fruits & Vegetables",
+      "subcategory": "Fresh Vegetables",
+      "brand": "FreshHarvest Farms",
+      "price": 20,
+      "pack_size": "250 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "vegetable",
+        "chilli",
+        "green chilli",
+        "spicy",
+        "tempering"
+      ]
+    },
+    {
+      "product_id": "capsicum",
+      "name": "Capsicum",
+      "category": "Fruits & Vegetables",
+      "subcategory": "Fresh Vegetables",
+      "brand": "FreshHarvest Farms",
+      "price": 45,
+      "pack_size": "500 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "vegetable",
+        "capsicum",
+        "bell pepper",
+        "stir fry"
+      ]
+    },
+    {
+      "product_id": "cucumber",
+      "name": "Cucumber",
+      "category": "Fruits & Vegetables",
+      "subcategory": "Fresh Vegetables",
+      "brand": "FreshHarvest Farms",
+      "price": 25,
+      "pack_size": "500 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "vegetable",
+        "cucumber",
+        "salad",
+        "hydrating"
+      ]
+    },
+    {
+      "product_id": "brinjal",
+      "name": "Brinjal",
+      "category": "Fruits & Vegetables",
+      "subcategory": "Fresh Vegetables",
+      "brand": "FreshHarvest Farms",
+      "price": 30,
+      "pack_size": "500 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "vegetable",
+        "brinjal",
+        "eggplant",
+        "baingan",
+        "curry"
+      ]
+    },
+    {
+      "product_id": "cauliflower",
+      "name": "Cauliflower",
+      "category": "Fruits & Vegetables",
+      "subcategory": "Fresh Vegetables",
+      "brand": "FreshHarvest Farms",
+      "price": 40,
+      "pack_size": "1 piece",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "vegetable",
+        "cauliflower",
+        "gobi",
+        "curry"
+      ]
+    },
+    {
+      "product_id": "cabbage",
+      "name": "Cabbage",
+      "category": "Fruits & Vegetables",
+      "subcategory": "Fresh Vegetables",
+      "brand": "FreshHarvest Farms",
+      "price": 35,
+      "pack_size": "1 piece",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "vegetable",
+        "cabbage",
+        "patta gobi",
+        "salad"
+      ]
+    },
+    {
+      "product_id": "ladies-finger",
+      "name": "Ladies Finger",
+      "category": "Fruits & Vegetables",
+      "subcategory": "Fresh Vegetables",
+      "brand": "FreshHarvest Farms",
+      "price": 35,
+      "pack_size": "500 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "vegetable",
+        "ladies finger",
+        "okra",
+        "bhindi"
+      ]
+    },
+    {
+      "product_id": "bitter-gourd",
+      "name": "Bitter Gourd",
+      "category": "Fruits & Vegetables",
+      "subcategory": "Fresh Vegetables",
+      "brand": "FreshHarvest Farms",
+      "price": 40,
+      "pack_size": "500 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "vegetable",
+        "bitter gourd",
+        "karela",
+        "healthy"
+      ]
+    },
+    {
+      "product_id": "bottle-gourd",
+      "name": "Bottle Gourd",
+      "category": "Fruits & Vegetables",
+      "subcategory": "Fresh Vegetables",
+      "brand": "FreshHarvest Farms",
+      "price": 35,
+      "pack_size": "1 piece",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "vegetable",
+        "bottle gourd",
+        "lauki",
+        "light"
+      ]
+    },
+    {
+      "product_id": "drumstick",
+      "name": "Drumstick",
+      "category": "Fruits & Vegetables",
+      "subcategory": "Fresh Vegetables",
+      "brand": "FreshHarvest Farms",
+      "price": 35,
+      "pack_size": "250 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "vegetable",
+        "drumstick",
+        "moringa",
+        "sambar"
+      ]
+    },
+    {
+      "product_id": "beetroot",
+      "name": "Beetroot",
+      "category": "Fruits & Vegetables",
+      "subcategory": "Fresh Vegetables",
+      "brand": "FreshHarvest Farms",
+      "price": 35,
+      "pack_size": "500 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "vegetable",
+        "beetroot",
+        "root",
+        "iron",
+        "salad"
+      ]
+    },
+    {
+      "product_id": "coriander-leaves",
+      "name": "Coriander Leaves",
+      "category": "Fruits & Vegetables",
+      "subcategory": "Fresh Vegetables",
+      "brand": "FreshHarvest Farms",
+      "price": 15,
+      "pack_size": "1 bunch",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "vegetable",
+        "herbs",
+        "coriander",
+        "dhania",
+        "garnish"
+      ]
+    },
+    {
+      "product_id": "curry-leaves",
+      "name": "Curry Leaves",
+      "category": "Fruits & Vegetables",
+      "subcategory": "Fresh Vegetables",
+      "brand": "FreshHarvest Farms",
+      "price": 10,
+      "pack_size": "1 bunch",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "vegetable",
+        "herbs",
+        "curry leaves",
+        "tadka",
+        "tempering"
+      ]
+    },
+    {
+      "product_id": "ginger",
+      "name": "Ginger",
+      "category": "Fruits & Vegetables",
+      "subcategory": "Fresh Vegetables",
+      "brand": "FreshHarvest Farms",
+      "price": 35,
+      "pack_size": "250 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "vegetable",
+        "ginger",
+        "adrak",
+        "tea",
+        "cooking"
+      ]
+    },
+    {
+      "product_id": "garlic",
+      "name": "Garlic",
+      "category": "Fruits & Vegetables",
+      "subcategory": "Fresh Vegetables",
+      "brand": "FreshHarvest Farms",
+      "price": 45,
+      "pack_size": "250 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "vegetable",
+        "garlic",
+        "lahsun",
+        "cooking"
+      ]
+    },
+    {
+      "product_id": "sweet-potato",
+      "name": "Sweet Potato",
+      "category": "Fruits & Vegetables",
+      "subcategory": "Fresh Vegetables",
+      "brand": "FreshHarvest Farms",
+      "price": 35,
+      "pack_size": "500 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "vegetable",
+        "sweet potato",
+        "root",
+        "fibre"
+      ]
+    },
+    {
+      "product_id": "radish",
+      "name": "Radish",
+      "category": "Fruits & Vegetables",
+      "subcategory": "Fresh Vegetables",
+      "brand": "FreshHarvest Farms",
+      "price": 25,
+      "pack_size": "500 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "vegetable",
+        "radish",
+        "mooli",
+        "salad"
+      ]
+    },
+    {
+      "product_id": "green-peas",
+      "name": "Green Peas",
+      "category": "Fruits & Vegetables",
+      "subcategory": "Fresh Vegetables",
+      "brand": "FreshHarvest Farms",
+      "price": 65,
+      "pack_size": "500 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "vegetable",
+        "peas",
+        "green peas",
+        "matar",
+        "fresh"
+      ]
+    },
+    {
+      "product_id": "amul-gold-milk",
+      "name": "Amul Gold Milk",
+      "category": "Dairy & Eggs",
+      "subcategory": "Milk & Dairy Drinks",
+      "brand": "Amul",
+      "price": 35,
+      "pack_size": "500 ml",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "dairy",
+        "milk",
+        "amul",
+        "full cream",
+        "rich"
+      ]
+    },
+    {
+      "product_id": "heritage-toned-milk",
+      "name": "Heritage Toned Milk",
+      "category": "Dairy & Eggs",
+      "subcategory": "Milk & Dairy Drinks",
+      "brand": "Heritage",
+      "price": 29,
+      "pack_size": "500 ml",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "dairy",
+        "milk",
+        "heritage",
+        "toned",
+        "daily"
+      ]
+    },
+    {
+      "product_id": "amul-butter",
+      "name": "Amul Butter",
+      "category": "Dairy & Eggs",
+      "subcategory": "Curd, Butter & Cheese",
+      "brand": "Amul",
+      "price": 63,
+      "pack_size": "100 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "dairy",
+        "butter",
+        "amul",
+        "salted",
+        "breakfast",
+        "toast"
+      ]
+    },
+    {
+      "product_id": "amul-paneer",
+      "name": "Amul Paneer",
+      "category": "Dairy & Eggs",
+      "subcategory": "Curd, Butter & Cheese",
+      "brand": "Amul",
+      "price": 95,
+      "pack_size": "200 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "dairy",
+        "paneer",
+        "amul",
+        "protein",
+        "cooking"
+      ]
+    },
+    {
+      "product_id": "amul-cheese-slices",
+      "name": "Amul Cheese Slices",
+      "category": "Dairy & Eggs",
+      "subcategory": "Curd, Butter & Cheese",
+      "brand": "Amul",
+      "price": 140,
+      "pack_size": "200 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "dairy",
+        "cheese",
+        "slices",
+        "amul",
+        "sandwich",
+        "burger"
+      ]
+    },
+    {
+      "product_id": "amul-cheese-cubes",
+      "name": "Amul Cheese Cubes",
+      "category": "Dairy & Eggs",
+      "subcategory": "Curd, Butter & Cheese",
+      "brand": "Amul",
+      "price": 130,
+      "pack_size": "200 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "dairy",
+        "cheese",
+        "cubes",
+        "amul",
+        "snacking",
+        "grating"
+      ]
+    },
+    {
+      "product_id": "amul-fresh-cream",
+      "name": "Amul Fresh Cream",
+      "category": "Dairy & Eggs",
+      "subcategory": "Milk & Dairy Drinks",
+      "brand": "Amul",
+      "price": 65,
+      "pack_size": "250 ml",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "dairy",
+        "cream",
+        "amul",
+        "cooking",
+        "desserts"
+      ]
+    },
+    {
+      "product_id": "amul-ghee",
+      "name": "Amul Ghee",
+      "category": "Dairy & Eggs",
+      "subcategory": "Curd, Butter & Cheese",
+      "brand": "Amul",
+      "price": 330,
+      "pack_size": "500 ml",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "dairy",
+        "ghee",
+        "amul",
+        "clarified butter",
+        "cooking"
+      ]
+    },
+    {
+      "product_id": "mother-dairy-curd",
+      "name": "Mother Dairy Curd",
+      "category": "Dairy & Eggs",
+      "subcategory": "Curd, Butter & Cheese",
+      "brand": "Mother Dairy",
+      "price": 45,
+      "pack_size": "400 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "dairy",
+        "curd",
+        "dahi",
+        "mother dairy",
+        "probiotic"
+      ]
+    },
+    {
+      "product_id": "fresh-eggs",
+      "name": "Fresh Eggs",
+      "category": "Dairy & Eggs",
+      "subcategory": "Farm Eggs",
+      "brand": "FarmFresh Eggs",
+      "price": 48,
+      "pack_size": "6 pieces",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "dairy",
+        "eggs",
+        "white eggs",
+        "protein",
+        "breakfast"
+      ]
+    },
+    {
+      "product_id": "buttermilk",
+      "name": "Buttermilk",
+      "category": "Dairy & Eggs",
+      "subcategory": "Milk & Dairy Drinks",
+      "brand": "Amul",
+      "price": 15,
+      "pack_size": "200 ml",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "dairy",
+        "buttermilk",
+        "chaas",
+        "cooler",
+        "probiotic"
+      ]
+    },
+    {
+      "product_id": "sweet-lassi",
+      "name": "Lassi",
+      "category": "Dairy & Eggs",
+      "subcategory": "Milk & Dairy Drinks",
+      "brand": "Amul",
+      "price": 25,
+      "pack_size": "200 ml",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "dairy",
+        "lassi",
+        "yogurt drink",
+        "sweet",
+        "refreshing"
+      ]
+    },
+    {
+      "product_id": "india-gate-basmati-rice",
+      "name": "India Gate Basmati Rice",
+      "category": "Staples & Pantry",
+      "subcategory": "Rice & Flours",
+      "brand": "India Gate",
+      "price": 150,
+      "pack_size": "1 kg",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "rice",
+        "basmati",
+        "india gate",
+        "biryani",
+        "staple"
+      ]
+    },
+    {
+      "product_id": "sona-masoori-rice",
+      "name": "Sona Masoori Rice",
+      "category": "Staples & Pantry",
+      "subcategory": "Rice & Flours",
+      "brand": "Royal Harvest",
+      "price": 300,
+      "pack_size": "5 kg",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "rice",
+        "sona masoori",
+        "south indian",
+        "daily",
+        "staple"
+      ]
+    },
+    {
+      "product_id": "regular-rice",
+      "name": "Regular Rice",
+      "category": "Staples & Pantry",
+      "subcategory": "Rice & Flours",
+      "brand": "Royal Harvest",
+      "price": 60,
+      "pack_size": "1 kg",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "rice",
+        "regular rice",
+        "kolam",
+        "staple"
+      ]
+    },
+    {
+      "product_id": "maida",
+      "name": "Maida",
+      "category": "Staples & Pantry",
+      "subcategory": "Rice & Flours",
+      "brand": "Royal Harvest",
+      "price": 55,
+      "pack_size": "1 kg",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "flour",
+        "maida",
+        "baking",
+        "parotta",
+        "staple"
+      ]
+    },
+    {
+      "product_id": "besan",
+      "name": "Besan",
+      "category": "Staples & Pantry",
+      "subcategory": "Rice & Flours",
+      "brand": "Tata Sampann",
+      "price": 100,
+      "pack_size": "1 kg",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "flour",
+        "besan",
+        "gram flour",
+        "pakora",
+        "kadhi"
+      ]
+    },
+    {
+      "product_id": "ragi-flour",
+      "name": "Ragi Flour",
+      "category": "Staples & Pantry",
+      "subcategory": "Rice & Flours",
+      "brand": "Organic Harvest",
+      "price": 65,
+      "pack_size": "1 kg",
+      "is_organic": true,
+      "in_stock": true,
+      "tags": [
+        "flour",
+        "ragi",
+        "millet",
+        "calcium",
+        "healthy"
+      ]
+    },
+    {
+      "product_id": "rice-flour",
+      "name": "Rice Flour",
+      "category": "Staples & Pantry",
+      "subcategory": "Rice & Flours",
+      "brand": "Royal Harvest",
+      "price": 65,
+      "pack_size": "1 kg",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "flour",
+        "rice flour",
+        "dosa",
+        "snacks",
+        "gluten free"
+      ]
+    },
+    {
+      "product_id": "moong-dal",
+      "name": "Moong Dal",
+      "category": "Staples & Pantry",
+      "subcategory": "Dals & Pulses",
+      "brand": "Tata Sampann",
+      "price": 140,
+      "pack_size": "1 kg",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "dal",
+        "moong dal",
+        "lentils",
+        "protein",
+        "khichdi"
+      ]
+    },
+    {
+      "product_id": "urad-dal",
+      "name": "Urad Dal",
+      "category": "Staples & Pantry",
+      "subcategory": "Dals & Pulses",
+      "brand": "Tata Sampann",
+      "price": 145,
+      "pack_size": "1 kg",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "dal",
+        "urad dal",
+        "idli",
+        "dosa",
+        "lentils"
+      ]
+    },
+    {
+      "product_id": "chana-dal",
+      "name": "Chana Dal",
+      "category": "Staples & Pantry",
+      "subcategory": "Dals & Pulses",
+      "brand": "Tata Sampann",
+      "price": 100,
+      "pack_size": "1 kg",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "dal",
+        "chana dal",
+        "lentils",
+        "protein"
+      ]
+    },
+    {
+      "product_id": "masoor-dal",
+      "name": "Masoor Dal",
+      "category": "Staples & Pantry",
+      "subcategory": "Dals & Pulses",
+      "brand": "Tata Sampann",
+      "price": 110,
+      "pack_size": "1 kg",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "dal",
+        "masoor dal",
+        "red lentils",
+        "quick cook"
+      ]
+    },
+    {
+      "product_id": "rajma",
+      "name": "Rajma",
+      "category": "Staples & Pantry",
+      "subcategory": "Dals & Pulses",
+      "brand": "Tata Sampann",
+      "price": 90,
+      "pack_size": "500 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "pulses",
+        "rajma",
+        "kidney beans",
+        "protein"
+      ]
+    },
+    {
+      "product_id": "kabuli-chana",
+      "name": "Kabuli Chana",
+      "category": "Staples & Pantry",
+      "subcategory": "Dals & Pulses",
+      "brand": "Tata Sampann",
+      "price": 140,
+      "pack_size": "1 kg",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "pulses",
+        "kabuli chana",
+        "chickpeas",
+        "chole",
+        "protein"
+      ]
+    },
+    {
+      "product_id": "green-moong",
+      "name": "Green Moong",
+      "category": "Staples & Pantry",
+      "subcategory": "Dals & Pulses",
+      "brand": "Tata Sampann",
+      "price": 65,
+      "pack_size": "500 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "pulses",
+        "green moong",
+        "sprouts",
+        "protein"
+      ]
+    },
+    {
+      "product_id": "poha",
+      "name": "Poha",
+      "category": "Staples & Pantry",
+      "subcategory": "Breakfast & Condiments",
+      "brand": "Tata Sampann",
+      "price": 45,
+      "pack_size": "500 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "staple",
+        "poha",
+        "flattened rice",
+        "breakfast"
+      ]
+    },
+    {
+      "product_id": "sooji-rava",
+      "name": "Sooji / Rava",
+      "category": "Staples & Pantry",
+      "subcategory": "Rice & Flours",
+      "brand": "Royal Harvest",
+      "price": 35,
+      "pack_size": "500 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "staple",
+        "sooji",
+        "rava",
+        "semolina",
+        "upma",
+        "halwa"
+      ]
+    },
+    {
+      "product_id": "sabudana",
+      "name": "Sabudana",
+      "category": "Staples & Pantry",
+      "subcategory": "Dals & Pulses",
+      "brand": "Royal Harvest",
+      "price": 65,
+      "pack_size": "500 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "staple",
+        "sabudana",
+        "sago",
+        "fasting",
+        "khichdi"
+      ]
+    },
+    {
+      "product_id": "fortune-soyabean-oil",
+      "name": "Fortune Soyabean Oil",
+      "category": "Staples & Pantry",
+      "subcategory": "Oils & Spices",
+      "brand": "Fortune",
+      "price": 135,
+      "pack_size": "1 L",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "oil",
+        "soyabean oil",
+        "fortune",
+        "cooking"
+      ]
+    },
+    {
+      "product_id": "groundnut-oil",
+      "name": "Groundnut Oil",
+      "category": "Staples & Pantry",
+      "subcategory": "Oils & Spices",
+      "brand": "Fortune",
+      "price": 190,
+      "pack_size": "1 L",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "oil",
+        "groundnut oil",
+        "peanut oil",
+        "cooking"
+      ]
+    },
+    {
+      "product_id": "mustard-oil",
+      "name": "Mustard Oil",
+      "category": "Staples & Pantry",
+      "subcategory": "Oils & Spices",
+      "brand": "Fortune",
+      "price": 165,
+      "pack_size": "1 L",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "oil",
+        "mustard oil",
+        "kachi ghani",
+        "cooking"
+      ]
+    },
+    {
+      "product_id": "cooking-coconut-oil",
+      "name": "Coconut Oil",
+      "category": "Staples & Pantry",
+      "subcategory": "Oils & Spices",
+      "brand": "PurePress",
+      "price": 150,
+      "pack_size": "500 ml",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "oil",
+        "coconut oil",
+        "cooking",
+        "kerala"
+      ]
+    },
+    {
+      "product_id": "refined-sugar",
+      "name": "Sugar",
+      "category": "Staples & Pantry",
+      "subcategory": "Oils & Spices",
+      "brand": "Madhur",
+      "price": 48,
+      "pack_size": "1 kg",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "sugar",
+        "sweetener",
+        "baking",
+        "tea",
+        "staple"
+      ]
+    },
+    {
+      "product_id": "jaggery",
+      "name": "Jaggery",
+      "category": "Staples & Pantry",
+      "subcategory": "Oils & Spices",
+      "brand": "Organic Harvest",
+      "price": 45,
+      "pack_size": "500 g",
+      "is_organic": true,
+      "in_stock": true,
+      "tags": [
+        "jaggery",
+        "gud",
+        "natural sweetener",
+        "organic"
+      ]
+    },
+    {
+      "product_id": "turmeric-powder",
+      "name": "Turmeric Powder",
+      "category": "Staples & Pantry",
+      "subcategory": "Oils & Spices",
+      "brand": "Everest",
+      "price": 35,
+      "pack_size": "100 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "spices",
+        "turmeric",
+        "haldi",
+        "cooking",
+        "masala"
+      ]
+    },
+    {
+      "product_id": "red-chilli-powder",
+      "name": "Red Chilli Powder",
+      "category": "Staples & Pantry",
+      "subcategory": "Oils & Spices",
+      "brand": "Everest",
+      "price": 40,
+      "pack_size": "100 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "spices",
+        "red chilli",
+        "mirchi",
+        "masala",
+        "spicy"
+      ]
+    },
+    {
+      "product_id": "coriander-powder",
+      "name": "Coriander Powder",
+      "category": "Staples & Pantry",
+      "subcategory": "Oils & Spices",
+      "brand": "Everest",
+      "price": 35,
+      "pack_size": "100 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "spices",
+        "coriander powder",
+        "dhania",
+        "masala"
+      ]
+    },
+    {
+      "product_id": "garam-masala",
+      "name": "Garam Masala",
+      "category": "Staples & Pantry",
+      "subcategory": "Oils & Spices",
+      "brand": "Everest",
+      "price": 75,
+      "pack_size": "100 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "spices",
+        "garam masala",
+        "masala",
+        "curry"
+      ]
+    },
+    {
+      "product_id": "cumin-seeds",
+      "name": "Cumin Seeds",
+      "category": "Staples & Pantry",
+      "subcategory": "Oils & Spices",
+      "brand": "Everest",
+      "price": 40,
+      "pack_size": "100 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "spices",
+        "cumin",
+        "jeera",
+        "tempering",
+        "whole spice"
+      ]
+    },
+    {
+      "product_id": "mustard-seeds",
+      "name": "Mustard Seeds",
+      "category": "Staples & Pantry",
+      "subcategory": "Oils & Spices",
+      "brand": "Everest",
+      "price": 25,
+      "pack_size": "100 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "spices",
+        "mustard seeds",
+        "rai",
+        "tempering"
+      ]
+    },
+    {
+      "product_id": "black-pepper",
+      "name": "Black Pepper",
+      "category": "Staples & Pantry",
+      "subcategory": "Oils & Spices",
+      "brand": "Everest",
+      "price": 65,
+      "pack_size": "50 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "spices",
+        "black pepper",
+        "kali mirch",
+        "whole spice"
+      ]
+    },
+    {
+      "product_id": "cardamom",
+      "name": "Cardamom",
+      "category": "Staples & Pantry",
+      "subcategory": "Oils & Spices",
+      "brand": "Everest",
+      "price": 80,
+      "pack_size": "25 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "spices",
+        "cardamom",
+        "elaichi",
+        "tea",
+        "desserts"
+      ]
+    },
+    {
+      "product_id": "cinnamon",
+      "name": "Cinnamon",
+      "category": "Staples & Pantry",
+      "subcategory": "Oils & Spices",
+      "brand": "Everest",
+      "price": 40,
+      "pack_size": "50 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "spices",
+        "cinnamon",
+        "dalchini",
+        "whole spice"
+      ]
+    },
+    {
+      "product_id": "tamarind",
+      "name": "Tamarind",
+      "category": "Staples & Pantry",
+      "subcategory": "Oils & Spices",
+      "brand": "Royal Harvest",
+      "price": 45,
+      "pack_size": "250 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "spices",
+        "tamarind",
+        "imli",
+        "sambar",
+        "rasam"
+      ]
+    },
+    {
+      "product_id": "ginger-garlic-paste",
+      "name": "Ginger Garlic Paste",
+      "category": "Staples & Pantry",
+      "subcategory": "Breakfast & Condiments",
+      "brand": "Dabur Hommade",
+      "price": 50,
+      "pack_size": "200 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "cooking",
+        "ginger garlic paste",
+        "curry",
+        "convenience"
+      ]
+    },
+    {
+      "product_id": "parle-g",
+      "name": "Parle-G",
+      "category": "Snacks",
+      "subcategory": "Snacks & Treats",
+      "brand": "Parle",
+      "price": 20,
+      "pack_size": "200 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "snacks",
+        "biscuits",
+        "parle-g",
+        "chai",
+        "glucose"
+      ]
+    },
+    {
+      "product_id": "good-day",
+      "name": "Good Day",
+      "category": "Snacks",
+      "subcategory": "Snacks & Treats",
+      "brand": "Britannia",
+      "price": 40,
+      "pack_size": "200 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "snacks",
+        "biscuits",
+        "good day",
+        "butter cookies"
+      ]
+    },
+    {
+      "product_id": "marie-gold",
+      "name": "Marie Gold",
+      "category": "Snacks",
+      "subcategory": "Snacks & Treats",
+      "brand": "Britannia",
+      "price": 35,
+      "pack_size": "250 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "snacks",
+        "biscuits",
+        "marie gold",
+        "light",
+        "tea"
+      ]
+    },
+    {
+      "product_id": "oreo",
+      "name": "Oreo",
+      "category": "Snacks",
+      "subcategory": "Snacks & Treats",
+      "brand": "Cadbury",
+      "price": 35,
+      "pack_size": "120 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "snacks",
+        "biscuits",
+        "oreo",
+        "chocolate",
+        "cream"
+      ]
+    },
+    {
+      "product_id": "hide-and-seek",
+      "name": "Hide & Seek",
+      "category": "Snacks",
+      "subcategory": "Snacks & Treats",
+      "brand": "Parle",
+      "price": 35,
+      "pack_size": "120 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "snacks",
+        "biscuits",
+        "hide and seek",
+        "choco chip"
+      ]
+    },
+    {
+      "product_id": "bourbon",
+      "name": "Bourbon",
+      "category": "Snacks",
+      "subcategory": "Snacks & Treats",
+      "brand": "Britannia",
+      "price": 30,
+      "pack_size": "150 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "snacks",
+        "biscuits",
+        "bourbon",
+        "chocolate cream"
+      ]
+    },
+    {
+      "product_id": "milk-bikis",
+      "name": "Milk Bikis",
+      "category": "Snacks",
+      "subcategory": "Snacks & Treats",
+      "brand": "Britannia",
+      "price": 30,
+      "pack_size": "150 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "snacks",
+        "biscuits",
+        "milk bikis",
+        "kids"
+      ]
+    },
+    {
+      "product_id": "britannia-50-50",
+      "name": "50-50",
+      "category": "Snacks",
+      "subcategory": "Snacks & Treats",
+      "brand": "Britannia",
+      "price": 30,
+      "pack_size": "150 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "snacks",
+        "biscuits",
+        "50-50",
+        "sweet salty"
+      ]
+    },
+    {
+      "product_id": "lays-classic-salted",
+      "name": "Lays Classic Salted",
+      "category": "Snacks",
+      "subcategory": "Snacks & Treats",
+      "brand": "Lay's",
+      "price": 20,
+      "pack_size": "52 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "snacks",
+        "chips",
+        "lays",
+        "salted",
+        "potato chips"
+      ]
+    },
+    {
+      "product_id": "lays-cream-onion",
+      "name": "Lays Cream & Onion",
+      "category": "Snacks",
+      "subcategory": "Snacks & Treats",
+      "brand": "Lay's",
+      "price": 20,
+      "pack_size": "52 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "snacks",
+        "chips",
+        "lays",
+        "cream onion"
+      ]
+    },
+    {
+      "product_id": "kurkure-masala-munch",
+      "name": "Kurkure Masala Munch",
+      "category": "Snacks",
+      "subcategory": "Snacks & Treats",
+      "brand": "Kurkure",
+      "price": 20,
+      "pack_size": "75 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "snacks",
+        "kurkure",
+        "masala",
+        "crunchy",
+        "spicy"
+      ]
+    },
+    {
+      "product_id": "bingo-mad-angles",
+      "name": "Bingo Mad Angles",
+      "category": "Snacks",
+      "subcategory": "Snacks & Treats",
+      "brand": "Bingo",
+      "price": 20,
+      "pack_size": "72 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "snacks",
+        "bingo",
+        "mad angles",
+        "chips",
+        "achaari"
+      ]
+    },
+    {
+      "product_id": "haldiram-bhujia",
+      "name": "Haldiram Bhujia",
+      "category": "Snacks",
+      "subcategory": "Snacks & Treats",
+      "brand": "Haldiram's",
+      "price": 55,
+      "pack_size": "200 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "snacks",
+        "namkeen",
+        "bhujia",
+        "haldiram",
+        "sev"
+      ]
+    },
+    {
+      "product_id": "haldiram-aloo-bhujia",
+      "name": "Haldiram Aloo Bhujia",
+      "category": "Snacks",
+      "subcategory": "Snacks & Treats",
+      "brand": "Haldiram's",
+      "price": 55,
+      "pack_size": "200 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "snacks",
+        "namkeen",
+        "aloo bhujia",
+        "haldiram"
+      ]
+    },
+    {
+      "product_id": "south-mixture",
+      "name": "Mixture",
+      "category": "Snacks",
+      "subcategory": "Snacks & Treats",
+      "brand": "Haldiram's",
+      "price": 50,
+      "pack_size": "200 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "snacks",
+        "namkeen",
+        "mixture",
+        "peanuts",
+        "tea time"
+      ]
+    },
+    {
+      "product_id": "moong-dal-namkeen",
+      "name": "Moong Dal Namkeen",
+      "category": "Snacks",
+      "subcategory": "Snacks & Treats",
+      "brand": "Haldiram's",
+      "price": 50,
+      "pack_size": "200 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "snacks",
+        "namkeen",
+        "moong dal",
+        "salted"
+      ]
+    },
+    {
+      "product_id": "cadbury-dairy-milk",
+      "name": "Dairy Milk",
+      "category": "Snacks",
+      "subcategory": "Snacks & Treats",
+      "brand": "Cadbury",
+      "price": 40,
+      "pack_size": "55 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "snacks",
+        "chocolate",
+        "dairy milk",
+        "cadbury",
+        "sweet"
+      ]
+    },
+    {
+      "product_id": "cadbury-5-star",
+      "name": "5 Star",
+      "category": "Snacks",
+      "subcategory": "Snacks & Treats",
+      "brand": "Cadbury",
+      "price": 20,
+      "pack_size": "40 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "snacks",
+        "chocolate",
+        "5 star",
+        "caramel",
+        "nougat"
+      ]
+    },
+    {
+      "product_id": "kitkat",
+      "name": "KitKat",
+      "category": "Snacks",
+      "subcategory": "Snacks & Treats",
+      "brand": "Nestle",
+      "price": 25,
+      "pack_size": "38 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "snacks",
+        "chocolate",
+        "kitkat",
+        "wafer"
+      ]
+    },
+    {
+      "product_id": "nestle-munch",
+      "name": "Munch",
+      "category": "Snacks",
+      "subcategory": "Snacks & Treats",
+      "brand": "Nestle",
+      "price": 20,
+      "pack_size": "40 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "snacks",
+        "chocolate",
+        "munch",
+        "wafer",
+        "crunchy"
+      ]
+    },
+    {
+      "product_id": "snickers",
+      "name": "Snickers",
+      "category": "Snacks",
+      "subcategory": "Snacks & Treats",
+      "brand": "Mars",
+      "price": 50,
+      "pack_size": "50 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "snacks",
+        "chocolate",
+        "snickers",
+        "peanuts",
+        "caramel"
+      ]
+    },
+    {
+      "product_id": "ferrero-rocher",
+      "name": "Ferrero Rocher",
+      "category": "Snacks",
+      "subcategory": "Snacks & Treats",
+      "brand": "Ferrero",
+      "price": 110,
+      "pack_size": "4 pieces",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "snacks",
+        "chocolate",
+        "ferrero rocher",
+        "hazelnut",
+        "gift"
+      ]
+    },
+    {
+      "product_id": "maggi-masala",
+      "name": "Maggi Masala",
+      "category": "Instant & Breakfast",
+      "subcategory": "Breakfast & Condiments",
+      "brand": "Nestle",
+      "price": 14,
+      "pack_size": "70 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "instant",
+        "noodles",
+        "maggi",
+        "masala",
+        "quick meal"
+      ]
+    },
+    {
+      "product_id": "yippee-noodles",
+      "name": "Yippee Noodles",
+      "category": "Instant & Breakfast",
+      "subcategory": "Breakfast & Condiments",
+      "brand": "Sunfeast",
+      "price": 14,
+      "pack_size": "70 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "instant",
+        "noodles",
+        "yippee",
+        "magic masala"
+      ]
+    },
+    {
+      "product_id": "top-ramen",
+      "name": "Top Ramen",
+      "category": "Instant & Breakfast",
+      "subcategory": "Breakfast & Condiments",
+      "brand": "Nissin",
+      "price": 14,
+      "pack_size": "70 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "instant",
+        "noodles",
+        "top ramen",
+        "ramen"
+      ]
+    },
+    {
+      "product_id": "knorr-soup",
+      "name": "Knorr Soup",
+      "category": "Instant & Breakfast",
+      "subcategory": "Breakfast & Condiments",
+      "brand": "Knorr",
+      "price": 55,
+      "pack_size": "50 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "instant",
+        "soup",
+        "knorr",
+        "tomato",
+        "evening"
+      ]
+    },
+    {
+      "product_id": "kelloggs-corn-flakes",
+      "name": "Kellogg's Corn Flakes",
+      "category": "Instant & Breakfast",
+      "subcategory": "Breakfast & Condiments",
+      "brand": "Kellogg's",
+      "price": 110,
+      "pack_size": "250 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "breakfast",
+        "cereal",
+        "corn flakes",
+        "kelloggs"
+      ]
+    },
+    {
+      "product_id": "quaker-oats",
+      "name": "Quaker Oats",
+      "category": "Instant & Breakfast",
+      "subcategory": "Breakfast & Condiments",
+      "brand": "Quaker",
+      "price": 110,
+      "pack_size": "500 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "breakfast",
+        "oats",
+        "quaker",
+        "fibre",
+        "healthy"
+      ]
+    },
+    {
+      "product_id": "saffola-oats",
+      "name": "Saffola Oats",
+      "category": "Instant & Breakfast",
+      "subcategory": "Breakfast & Condiments",
+      "brand": "Saffola",
+      "price": 120,
+      "pack_size": "500 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "breakfast",
+        "oats",
+        "saffola",
+        "protein",
+        "fibre"
+      ]
+    },
+    {
+      "product_id": "crunchy-muesli",
+      "name": "Muesli",
+      "category": "Instant & Breakfast",
+      "subcategory": "Breakfast & Condiments",
+      "brand": "Kellogg's",
+      "price": 180,
+      "pack_size": "400 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "breakfast",
+        "muesli",
+        "multigrain",
+        "nuts",
+        "fruit"
+      ]
+    },
+    {
+      "product_id": "peanut-butter",
+      "name": "Peanut Butter",
+      "category": "Instant & Breakfast",
+      "subcategory": "Breakfast & Condiments",
+      "brand": "Pintola",
+      "price": 180,
+      "pack_size": "340 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "breakfast",
+        "peanut butter",
+        "protein",
+        "spread",
+        "toast"
+      ]
+    },
+    {
+      "product_id": "kissan-tomato-ketchup",
+      "name": "Kissan Tomato Ketchup",
+      "category": "Instant & Breakfast",
+      "subcategory": "Breakfast & Condiments",
+      "brand": "Kissan",
+      "price": 95,
+      "pack_size": "500 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "sauce",
+        "ketchup",
+        "tomato ketchup",
+        "kissan",
+        "condiment"
+      ]
+    },
+    {
+      "product_id": "veg-mayonnaise",
+      "name": "Mayonnaise",
+      "category": "Instant & Breakfast",
+      "subcategory": "Breakfast & Condiments",
+      "brand": "Dr. Oetker",
+      "price": 90,
+      "pack_size": "250 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "sauce",
+        "mayonnaise",
+        "spread",
+        "sandwich",
+        "dip"
+      ]
+    },
+    {
+      "product_id": "white-sandwich-bread",
+      "name": "Bread",
+      "category": "Bakery",
+      "subcategory": "Breads & Bakes",
+      "brand": "Britannia",
+      "price": 45,
+      "pack_size": "400 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "bakery",
+        "bread",
+        "white bread",
+        "sandwich",
+        "toast"
+      ]
+    },
+    {
+      "product_id": "fresh-pav",
+      "name": "Pav",
+      "category": "Bakery",
+      "subcategory": "Breads & Bakes",
+      "brand": "Hearth & Grain",
+      "price": 30,
+      "pack_size": "6 pieces",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "bakery",
+        "pav",
+        "buns",
+        "vada pav",
+        "pav bhaji"
+      ]
+    },
+    {
+      "product_id": "fruit-cake",
+      "name": "Cake",
+      "category": "Bakery",
+      "subcategory": "Breads & Bakes",
+      "brand": "Britannia",
+      "price": 50,
+      "pack_size": "1 pack",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "bakery",
+        "cake",
+        "tea cake",
+        "dessert",
+        "snack"
+      ]
+    },
+    {
+      "product_id": "ready-to-eat-poha",
+      "name": "Ready-to-eat Poha",
+      "category": "Instant & Breakfast",
+      "subcategory": "Breakfast & Condiments",
+      "brand": "MTR",
+      "price": 65,
+      "pack_size": "250 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "instant",
+        "breakfast",
+        "poha",
+        "ready to eat",
+        "mtr"
+      ]
+    },
+    {
+      "product_id": "ready-to-eat-upma",
+      "name": "Ready-to-eat Upma",
+      "category": "Instant & Breakfast",
+      "subcategory": "Breakfast & Condiments",
+      "brand": "MTR",
+      "price": 65,
+      "pack_size": "250 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "instant",
+        "breakfast",
+        "upma",
+        "ready to eat",
+        "mtr"
+      ]
+    },
+    {
+      "product_id": "coca-cola",
+      "name": "Coca-Cola",
+      "category": "Beverages",
+      "subcategory": "Juices & Cold Drinks",
+      "brand": "Coca-Cola",
+      "price": 40,
+      "pack_size": "750 ml",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "beverages",
+        "cold drink",
+        "soda",
+        "cola",
+        "coca-cola"
+      ]
+    },
+    {
+      "product_id": "pepsi",
+      "name": "Pepsi",
+      "category": "Beverages",
+      "subcategory": "Juices & Cold Drinks",
+      "brand": "Pepsi",
+      "price": 40,
+      "pack_size": "750 ml",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "beverages",
+        "cold drink",
+        "soda",
+        "pepsi"
+      ]
+    },
+    {
+      "product_id": "thums-up",
+      "name": "Thums Up",
+      "category": "Beverages",
+      "subcategory": "Juices & Cold Drinks",
+      "brand": "Coca-Cola",
+      "price": 40,
+      "pack_size": "750 ml",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "beverages",
+        "cold drink",
+        "soda",
+        "thums up",
+        "strong fizz"
+      ]
+    },
+    {
+      "product_id": "sprite",
+      "name": "Sprite",
+      "category": "Beverages",
+      "subcategory": "Juices & Cold Drinks",
+      "brand": "Coca-Cola",
+      "price": 40,
+      "pack_size": "750 ml",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "beverages",
+        "cold drink",
+        "soda",
+        "sprite",
+        "lemon"
+      ]
+    },
+    {
+      "product_id": "fanta",
+      "name": "Fanta",
+      "category": "Beverages",
+      "subcategory": "Juices & Cold Drinks",
+      "brand": "Coca-Cola",
+      "price": 40,
+      "pack_size": "750 ml",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "beverages",
+        "cold drink",
+        "soda",
+        "fanta",
+        "orange"
+      ]
+    },
+    {
+      "product_id": "maaza",
+      "name": "Maaza",
+      "category": "Beverages",
+      "subcategory": "Juices & Cold Drinks",
+      "brand": "Coca-Cola",
+      "price": 40,
+      "pack_size": "600 ml",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "beverages",
+        "mango drink",
+        "maaza",
+        "juice"
+      ]
+    },
+    {
+      "product_id": "frooti",
+      "name": "Frooti",
+      "category": "Beverages",
+      "subcategory": "Juices & Cold Drinks",
+      "brand": "Parle Agro",
+      "price": 40,
+      "pack_size": "600 ml",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "beverages",
+        "mango drink",
+        "frooti",
+        "juice"
+      ]
+    },
+    {
+      "product_id": "appy-fizz",
+      "name": "Appy Fizz",
+      "category": "Beverages",
+      "subcategory": "Juices & Cold Drinks",
+      "brand": "Parle Agro",
+      "price": 40,
+      "pack_size": "600 ml",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "beverages",
+        "apple",
+        "sparkling",
+        "appy fizz"
+      ]
+    },
+    {
+      "product_id": "real-mixed-fruit-juice",
+      "name": "Real Mixed Fruit Juice",
+      "category": "Beverages",
+      "subcategory": "Juices & Cold Drinks",
+      "brand": "Real",
+      "price": 120,
+      "pack_size": "1 L",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "beverages",
+        "juice",
+        "mixed fruit",
+        "real",
+        "breakfast"
+      ]
+    },
+    {
+      "product_id": "tropicana-orange-juice",
+      "name": "Tropicana Orange Juice",
+      "category": "Beverages",
+      "subcategory": "Juices & Cold Drinks",
+      "brand": "Tropicana",
+      "price": 120,
+      "pack_size": "1 L",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "beverages",
+        "juice",
+        "orange",
+        "tropicana",
+        "breakfast"
+      ]
+    },
+    {
+      "product_id": "paper-boat-aam-panna",
+      "name": "Paper Boat Aam Panna",
+      "category": "Beverages",
+      "subcategory": "Juices & Cold Drinks",
+      "brand": "Paper Boat",
+      "price": 30,
+      "pack_size": "200 ml",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "beverages",
+        "aam panna",
+        "raw mango",
+        "paper boat"
+      ]
+    },
+    {
+      "product_id": "red-bull",
+      "name": "Red Bull",
+      "category": "Beverages",
+      "subcategory": "Juices & Cold Drinks",
+      "brand": "Red Bull",
+      "price": 125,
+      "pack_size": "250 ml",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "beverages",
+        "energy drink",
+        "red bull",
+        "caffeine"
+      ]
+    },
+    {
+      "product_id": "sting-energy",
+      "name": "Sting",
+      "category": "Beverages",
+      "subcategory": "Juices & Cold Drinks",
+      "brand": "Pepsi",
+      "price": 20,
+      "pack_size": "250 ml",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "beverages",
+        "energy drink",
+        "sting",
+        "berry"
+      ]
+    },
+    {
+      "product_id": "bisleri-water",
+      "name": "Bisleri Water",
+      "category": "Beverages",
+      "subcategory": "Juices & Cold Drinks",
+      "brand": "Bisleri",
+      "price": 20,
+      "pack_size": "1 L",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "beverages",
+        "water",
+        "mineral water",
+        "bisleri"
+      ]
+    },
+    {
+      "product_id": "kinley-water",
+      "name": "Kinley Water",
+      "category": "Beverages",
+      "subcategory": "Juices & Cold Drinks",
+      "brand": "Kinley",
+      "price": 20,
+      "pack_size": "1 L",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "beverages",
+        "water",
+        "kinley",
+        "drinking water"
+      ]
+    },
+    {
+      "product_id": "tata-tea-gold",
+      "name": "Tata Tea Gold",
+      "category": "Beverages",
+      "subcategory": "Tea & Coffee",
+      "brand": "Tata Tea",
+      "price": 150,
+      "pack_size": "250 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "beverages",
+        "tea",
+        "tata tea",
+        "chai",
+        "morning"
+      ]
+    },
+    {
+      "product_id": "nescafe-classic",
+      "name": "Nescafe Classic",
+      "category": "Beverages",
+      "subcategory": "Tea & Coffee",
+      "brand": "Nescafe",
+      "price": 350,
+      "pack_size": "90 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "beverages",
+        "coffee",
+        "nescafe",
+        "instant coffee"
+      ]
+    },
+    {
+      "product_id": "bournvita",
+      "name": "Bournvita",
+      "category": "Beverages",
+      "subcategory": "Tea & Coffee",
+      "brand": "Cadbury",
+      "price": 250,
+      "pack_size": "500 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "beverages",
+        "health drink",
+        "bournvita",
+        "chocolate",
+        "milk mix"
+      ]
+    },
+    {
+      "product_id": "horlicks",
+      "name": "Horlicks",
+      "category": "Beverages",
+      "subcategory": "Tea & Coffee",
+      "brand": "Horlicks",
+      "price": 250,
+      "pack_size": "500 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "beverages",
+        "health drink",
+        "horlicks",
+        "malt",
+        "milk mix"
+      ]
+    },
+    {
+      "product_id": "dove-soap",
+      "name": "Dove Soap",
+      "category": "Personal Care",
+      "subcategory": "Bath & Beauty",
+      "brand": "Dove",
+      "price": 60,
+      "pack_size": "100 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "personal care",
+        "soap",
+        "dove",
+        "moisturising",
+        "bath"
+      ]
+    },
+    {
+      "product_id": "lux-soap",
+      "name": "Lux Soap",
+      "category": "Personal Care",
+      "subcategory": "Bath & Beauty",
+      "brand": "Lux",
+      "price": 35,
+      "pack_size": "100 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "personal care",
+        "soap",
+        "lux",
+        "fragrance",
+        "bath"
+      ]
+    },
+    {
+      "product_id": "lifebuoy-soap",
+      "name": "Lifebuoy Soap",
+      "category": "Personal Care",
+      "subcategory": "Bath & Beauty",
+      "brand": "Lifebuoy",
+      "price": 35,
+      "pack_size": "100 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "personal care",
+        "soap",
+        "lifebuoy",
+        "germ protection"
+      ]
+    },
+    {
+      "product_id": "dettol-soap",
+      "name": "Dettol Soap",
+      "category": "Personal Care",
+      "subcategory": "Bath & Beauty",
+      "brand": "Dettol",
+      "price": 45,
+      "pack_size": "100 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "personal care",
+        "soap",
+        "dettol",
+        "hygiene"
+      ]
+    },
+    {
+      "product_id": "pears-soap",
+      "name": "Pears Soap",
+      "category": "Personal Care",
+      "subcategory": "Bath & Beauty",
+      "brand": "Pears",
+      "price": 55,
+      "pack_size": "100 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "personal care",
+        "soap",
+        "pears",
+        "glycerin",
+        "gentle"
+      ]
+    },
+    {
+      "product_id": "dove-shampoo",
+      "name": "Dove Shampoo",
+      "category": "Personal Care",
+      "subcategory": "Bath & Beauty",
+      "brand": "Dove",
+      "price": 180,
+      "pack_size": "180 ml",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "personal care",
+        "shampoo",
+        "dove",
+        "hair care"
+      ]
+    },
+    {
+      "product_id": "sunsilk-shampoo",
+      "name": "Sunsilk Shampoo",
+      "category": "Personal Care",
+      "subcategory": "Bath & Beauty",
+      "brand": "Sunsilk",
+      "price": 130,
+      "pack_size": "180 ml",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "personal care",
+        "shampoo",
+        "sunsilk",
+        "hair care"
+      ]
+    },
+    {
+      "product_id": "head-and-shoulders",
+      "name": "Head & Shoulders",
+      "category": "Personal Care",
+      "subcategory": "Bath & Beauty",
+      "brand": "Head & Shoulders",
+      "price": 180,
+      "pack_size": "180 ml",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "personal care",
+        "shampoo",
+        "anti dandruff",
+        "hair care"
+      ]
+    },
+    {
+      "product_id": "clinic-plus-shampoo",
+      "name": "Clinic Plus Shampoo",
+      "category": "Personal Care",
+      "subcategory": "Bath & Beauty",
+      "brand": "Clinic Plus",
+      "price": 110,
+      "pack_size": "175 ml",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "personal care",
+        "shampoo",
+        "clinic plus",
+        "milk protein"
+      ]
+    },
+    {
+      "product_id": "parachute-coconut-oil",
+      "name": "Parachute Coconut Oil",
+      "category": "Personal Care",
+      "subcategory": "Bath & Beauty",
+      "brand": "Parachute",
+      "price": 90,
+      "pack_size": "200 ml",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "personal care",
+        "hair oil",
+        "coconut oil",
+        "parachute"
+      ]
+    },
+    {
+      "product_id": "nivea-body-lotion",
+      "name": "Nivea Body Lotion",
+      "category": "Personal Care",
+      "subcategory": "Bath & Beauty",
+      "brand": "Nivea",
+      "price": 180,
+      "pack_size": "200 ml",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "personal care",
+        "lotion",
+        "nivea",
+        "skincare",
+        "moisturizer"
+      ]
+    },
+    {
+      "product_id": "vaseline-jelly",
+      "name": "Vaseline Petroleum Jelly",
+      "category": "Personal Care",
+      "subcategory": "Bath & Beauty",
+      "brand": "Vaseline",
+      "price": 80,
+      "pack_size": "100 ml",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "personal care",
+        "vaseline",
+        "lip care",
+        "dry skin"
+      ]
+    },
+    {
+      "product_id": "ponds-face-wash",
+      "name": "Pond's Face Wash",
+      "category": "Personal Care",
+      "subcategory": "Bath & Beauty",
+      "brand": "Pond's",
+      "price": 140,
+      "pack_size": "100 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "personal care",
+        "face wash",
+        "ponds",
+        "skincare"
+      ]
+    },
+    {
+      "product_id": "himalaya-face-wash",
+      "name": "Himalaya Face Wash",
+      "category": "Personal Care",
+      "subcategory": "Bath & Beauty",
+      "brand": "Himalaya",
+      "price": 120,
+      "pack_size": "100 ml",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "personal care",
+        "face wash",
+        "himalaya",
+        "neem",
+        "skincare"
+      ]
+    },
+    {
+      "product_id": "garnier-face-wash",
+      "name": "Garnier Face Wash",
+      "category": "Personal Care",
+      "subcategory": "Bath & Beauty",
+      "brand": "Garnier",
+      "price": 130,
+      "pack_size": "100 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "personal care",
+        "face wash",
+        "garnier",
+        "vitamin c"
+      ]
+    },
+    {
+      "product_id": "lakme-sunscreen",
+      "name": "Lakme Sunscreen",
+      "category": "Personal Care",
+      "subcategory": "Bath & Beauty",
+      "brand": "Lakme",
+      "price": 250,
+      "pack_size": "50 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "personal care",
+        "sunscreen",
+        "lakme",
+        "spf 50",
+        "skincare"
+      ]
+    },
+    {
+      "product_id": "nivea-deodorant",
+      "name": "Nivea Deodorant",
+      "category": "Personal Care",
+      "subcategory": "Bath & Beauty",
+      "brand": "Nivea",
+      "price": 200,
+      "pack_size": "150 ml",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "personal care",
+        "deodorant",
+        "nivea",
+        "fragrance"
+      ]
+    },
+    {
+      "product_id": "colgate-toothpaste",
+      "name": "Colgate Toothpaste",
+      "category": "Personal Care",
+      "subcategory": "Bath & Beauty",
+      "brand": "Colgate",
+      "price": 100,
+      "pack_size": "150 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "personal care",
+        "toothpaste",
+        "colgate",
+        "oral care"
+      ]
+    },
+    {
+      "product_id": "sensodyne-toothpaste",
+      "name": "Sensodyne Toothpaste",
+      "category": "Personal Care",
+      "subcategory": "Bath & Beauty",
+      "brand": "Sensodyne",
+      "price": 150,
+      "pack_size": "75 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "personal care",
+        "toothpaste",
+        "sensodyne",
+        "sensitivity"
+      ]
+    },
+    {
+      "product_id": "closeup-toothpaste",
+      "name": "Closeup Toothpaste",
+      "category": "Personal Care",
+      "subcategory": "Bath & Beauty",
+      "brand": "Closeup",
+      "price": 95,
+      "pack_size": "150 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "personal care",
+        "toothpaste",
+        "closeup",
+        "fresh breath"
+      ]
+    },
+    {
+      "product_id": "oral-b-toothbrush",
+      "name": "Oral-B Toothbrush",
+      "category": "Personal Care",
+      "subcategory": "Bath & Beauty",
+      "brand": "Oral-B",
+      "price": 40,
+      "pack_size": "1 piece",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "personal care",
+        "toothbrush",
+        "oral-b",
+        "oral care"
+      ]
+    },
+    {
+      "product_id": "whisper-pads",
+      "name": "Whisper Pads",
+      "category": "Personal Care",
+      "subcategory": "Bath & Beauty",
+      "brand": "Whisper",
+      "price": 45,
+      "pack_size": "7 pieces",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "personal care",
+        "sanitary pads",
+        "whisper",
+        "hygiene"
+      ]
+    },
+    {
+      "product_id": "stayfree-pads",
+      "name": "Stayfree Pads",
+      "category": "Personal Care",
+      "subcategory": "Bath & Beauty",
+      "brand": "Stayfree",
+      "price": 40,
+      "pack_size": "7 pieces",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "personal care",
+        "sanitary pads",
+        "stayfree",
+        "hygiene"
+      ]
+    },
+    {
+      "product_id": "surf-excel-powder",
+      "name": "Surf Excel Powder",
+      "category": "Household",
+      "subcategory": "Home Care & Cleaning",
+      "brand": "Surf Excel",
+      "price": 120,
+      "pack_size": "1 kg",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "household",
+        "detergent",
+        "laundry",
+        "surf excel",
+        "washing powder"
+      ]
+    },
+    {
+      "product_id": "ariel-powder",
+      "name": "Ariel Powder",
+      "category": "Household",
+      "subcategory": "Home Care & Cleaning",
+      "brand": "Ariel",
+      "price": 140,
+      "pack_size": "1 kg",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "household",
+        "detergent",
+        "laundry",
+        "ariel"
+      ]
+    },
+    {
+      "product_id": "tide-powder",
+      "name": "Tide Powder",
+      "category": "Household",
+      "subcategory": "Home Care & Cleaning",
+      "brand": "Tide",
+      "price": 95,
+      "pack_size": "1 kg",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "household",
+        "detergent",
+        "laundry",
+        "tide"
+      ]
+    },
+    {
+      "product_id": "rin-detergent",
+      "name": "Rin Detergent",
+      "category": "Household",
+      "subcategory": "Home Care & Cleaning",
+      "brand": "Rin",
+      "price": 90,
+      "pack_size": "1 kg",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "household",
+        "detergent",
+        "laundry",
+        "rin"
+      ]
+    },
+    {
+      "product_id": "vim-dishwash-bar",
+      "name": "Vim Dishwash Bar",
+      "category": "Household",
+      "subcategory": "Home Care & Cleaning",
+      "brand": "Vim",
+      "price": 25,
+      "pack_size": "200 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "household",
+        "dishwash",
+        "vim",
+        "kitchen",
+        "bar"
+      ]
+    },
+    {
+      "product_id": "vim-dishwash-gel",
+      "name": "Vim Dishwash Gel",
+      "category": "Household",
+      "subcategory": "Home Care & Cleaning",
+      "brand": "Vim",
+      "price": 110,
+      "pack_size": "500 ml",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "household",
+        "dishwash",
+        "vim",
+        "gel",
+        "kitchen"
+      ]
+    },
+    {
+      "product_id": "pril-dishwash-liquid",
+      "name": "Pril Dishwash Liquid",
+      "category": "Household",
+      "subcategory": "Home Care & Cleaning",
+      "brand": "Pril",
+      "price": 100,
+      "pack_size": "500 ml",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "household",
+        "dishwash",
+        "pril",
+        "liquid",
+        "kitchen"
+      ]
+    },
+    {
+      "product_id": "harpic-toilet-cleaner",
+      "name": "Harpic Toilet Cleaner",
+      "category": "Household",
+      "subcategory": "Home Care & Cleaning",
+      "brand": "Harpic",
+      "price": 100,
+      "pack_size": "500 ml",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "household",
+        "toilet cleaner",
+        "harpic",
+        "bathroom"
+      ]
+    },
+    {
+      "product_id": "lizol-floor-cleaner",
+      "name": "Lizol Floor Cleaner",
+      "category": "Household",
+      "subcategory": "Home Care & Cleaning",
+      "brand": "Lizol",
+      "price": 110,
+      "pack_size": "500 ml",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "household",
+        "floor cleaner",
+        "lizol",
+        "disinfectant"
+      ]
+    },
+    {
+      "product_id": "domex-toilet-cleaner",
+      "name": "Domex Toilet Cleaner",
+      "category": "Household",
+      "subcategory": "Home Care & Cleaning",
+      "brand": "Domex",
+      "price": 95,
+      "pack_size": "500 ml",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "household",
+        "toilet cleaner",
+        "domex",
+        "disinfectant"
+      ]
+    },
+    {
+      "product_id": "colin-glass-cleaner",
+      "name": "Colin Glass Cleaner",
+      "category": "Household",
+      "subcategory": "Home Care & Cleaning",
+      "brand": "Colin",
+      "price": 110,
+      "pack_size": "500 ml",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "household",
+        "glass cleaner",
+        "colin",
+        "spray"
+      ]
+    },
+    {
+      "product_id": "dettol-disinfectant",
+      "name": "Dettol Disinfectant Liquid",
+      "category": "Household",
+      "subcategory": "Home Care & Cleaning",
+      "brand": "Dettol",
+      "price": 110,
+      "pack_size": "500 ml",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "household",
+        "dettol",
+        "disinfectant",
+        "antiseptic",
+        "first aid"
+      ]
+    },
+    {
+      "product_id": "garbage-bags",
+      "name": "Garbage Bags",
+      "category": "Household",
+      "subcategory": "Home Care & Cleaning",
+      "brand": "PureLeaf Home",
+      "price": 100,
+      "pack_size": "30 pieces",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "household",
+        "garbage bags",
+        "trash bags",
+        "kitchen"
+      ]
+    },
+    {
+      "product_id": "aluminium-foil",
+      "name": "Aluminium Foil",
+      "category": "Household",
+      "subcategory": "Home Care & Cleaning",
+      "brand": "FreshWrapp",
+      "price": 60,
+      "pack_size": "9 m",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "household",
+        "aluminium foil",
+        "kitchen",
+        "packing"
+      ]
+    },
+    {
+      "product_id": "kitchen-tissue",
+      "name": "Kitchen Tissue",
+      "category": "Household",
+      "subcategory": "Home Care & Cleaning",
+      "brand": "Origami",
+      "price": 80,
+      "pack_size": "2 rolls",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "household",
+        "kitchen tissue",
+        "paper towel",
+        "cleaning"
+      ]
+    },
+    {
+      "product_id": "scrub-pads",
+      "name": "Scrub Pads",
+      "category": "Household",
+      "subcategory": "Home Care & Cleaning",
+      "brand": "Scotch-Brite",
+      "price": 30,
+      "pack_size": "3 pieces",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "household",
+        "scrub pad",
+        "scrubber",
+        "kitchen"
+      ]
+    },
+    {
+      "product_id": "pampers-diapers",
+      "name": "Pampers Diapers",
+      "category": "Baby & Pet Care",
+      "subcategory": "Baby & Pet Essentials",
+      "brand": "Pampers",
+      "price": 120,
+      "pack_size": "10 pieces",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "baby",
+        "diapers",
+        "pampers",
+        "pants"
+      ]
+    },
+    {
+      "product_id": "huggies-diapers",
+      "name": "Huggies Diapers",
+      "category": "Baby & Pet Care",
+      "subcategory": "Baby & Pet Essentials",
+      "brand": "Huggies",
+      "price": 110,
+      "pack_size": "10 pieces",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "baby",
+        "diapers",
+        "huggies",
+        "pants"
+      ]
+    },
+    {
+      "product_id": "johnsons-baby-shampoo",
+      "name": "Johnson's Baby Shampoo",
+      "category": "Baby & Pet Care",
+      "subcategory": "Baby & Pet Essentials",
+      "brand": "Johnson's",
+      "price": 100,
+      "pack_size": "100 ml",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "baby",
+        "shampoo",
+        "johnsons",
+        "no more tears"
+      ]
+    },
+    {
+      "product_id": "johnsons-baby-lotion",
+      "name": "Johnson's Baby Lotion",
+      "category": "Baby & Pet Care",
+      "subcategory": "Baby & Pet Essentials",
+      "brand": "Johnson's",
+      "price": 110,
+      "pack_size": "100 ml",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "baby",
+        "lotion",
+        "johnsons",
+        "moisturizer"
+      ]
+    },
+    {
+      "product_id": "himalaya-baby-powder",
+      "name": "Himalaya Baby Powder",
+      "category": "Baby & Pet Care",
+      "subcategory": "Baby & Pet Essentials",
+      "brand": "Himalaya",
+      "price": 90,
+      "pack_size": "100 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "baby",
+        "powder",
+        "himalaya",
+        "herbal"
+      ]
+    },
+    {
+      "product_id": "baby-wipes",
+      "name": "Baby Wipes",
+      "category": "Baby & Pet Care",
+      "subcategory": "Baby & Pet Essentials",
+      "brand": "Pampers",
+      "price": 100,
+      "pack_size": "72 pieces",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "baby",
+        "wipes",
+        "aloe",
+        "gentle"
+      ]
+    },
+    {
+      "product_id": "cerelac",
+      "name": "Cerelac",
+      "category": "Baby & Pet Care",
+      "subcategory": "Baby & Pet Essentials",
+      "brand": "Nestle",
+      "price": 250,
+      "pack_size": "300 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "baby",
+        "baby food",
+        "cerelac",
+        "cereal"
+      ]
+    },
+    {
+      "product_id": "pedigree-dog-food",
+      "name": "Pedigree Dog Food",
+      "category": "Baby & Pet Care",
+      "subcategory": "Baby & Pet Essentials",
+      "brand": "Pedigree",
+      "price": 250,
+      "pack_size": "1 kg",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "pet",
+        "dog food",
+        "pedigree",
+        "nutrition"
+      ]
+    },
+    {
+      "product_id": "whiskas-cat-food",
+      "name": "Whiskas Cat Food",
+      "category": "Baby & Pet Care",
+      "subcategory": "Baby & Pet Essentials",
+      "brand": "Whiskas",
+      "price": 180,
+      "pack_size": "480 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "pet",
+        "cat food",
+        "whiskas",
+        "ocean fish"
+      ]
+    },
+    {
+      "product_id": "dog-treats",
+      "name": "Dog Treats",
+      "category": "Baby & Pet Care",
+      "subcategory": "Baby & Pet Essentials",
+      "brand": "Pedigree",
+      "price": 100,
+      "pack_size": "100 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "pet",
+        "dog treats",
+        "biscuits",
+        "training"
+      ]
+    },
+    {
+      "product_id": "cat-litter",
+      "name": "Cat Litter",
+      "category": "Baby & Pet Care",
+      "subcategory": "Baby & Pet Essentials",
+      "brand": "Whiskas",
+      "price": 350,
+      "pack_size": "5 kg",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "pet",
+        "cat litter",
+        "bentonite",
+        "odour control"
+      ]
+    },
+    {
+      "product_id": "chicken-curry-cut",
+      "name": "Chicken Curry Cut",
+      "category": "Meat & Frozen",
+      "subcategory": "Meat & Frozen",
+      "brand": "FreshCuts",
+      "price": 160,
+      "pack_size": "500 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "meat",
+        "chicken",
+        "curry cut",
+        "protein",
+        "fresh"
+      ]
+    },
+    {
+      "product_id": "chicken-breast",
+      "name": "Chicken Breast",
+      "category": "Meat & Frozen",
+      "subcategory": "Meat & Frozen",
+      "brand": "FreshCuts",
+      "price": 190,
+      "pack_size": "500 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "meat",
+        "chicken",
+        "breast",
+        "lean protein",
+        "fitness"
+      ]
+    },
+    {
+      "product_id": "chicken-boneless",
+      "name": "Chicken Boneless",
+      "category": "Meat & Frozen",
+      "subcategory": "Meat & Frozen",
+      "brand": "FreshCuts",
+      "price": 220,
+      "pack_size": "500 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "meat",
+        "chicken",
+        "boneless",
+        "tikka",
+        "kebab"
+      ]
+    },
+    {
+      "product_id": "chicken-wings",
+      "name": "Chicken Wings",
+      "category": "Meat & Frozen",
+      "subcategory": "Meat & Frozen",
+      "brand": "FreshCuts",
+      "price": 150,
+      "pack_size": "500 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "meat",
+        "chicken",
+        "wings",
+        "grill",
+        "barbecue"
+      ]
+    },
+    {
+      "product_id": "mutton-curry-cut",
+      "name": "Mutton Curry Cut",
+      "category": "Meat & Frozen",
+      "subcategory": "Meat & Frozen",
+      "brand": "FreshCuts",
+      "price": 450,
+      "pack_size": "500 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "meat",
+        "mutton",
+        "goat",
+        "curry",
+        "biryani"
+      ]
+    },
+    {
+      "product_id": "fish-rohu",
+      "name": "Fish – Rohu",
+      "category": "Meat & Frozen",
+      "subcategory": "Meat & Frozen",
+      "brand": "FreshCuts",
+      "price": 160,
+      "pack_size": "500 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "seafood",
+        "fish",
+        "rohu",
+        "bengali",
+        "omega 3"
+      ]
+    },
+    {
+      "product_id": "fish-basa",
+      "name": "Fish – Basa",
+      "category": "Meat & Frozen",
+      "subcategory": "Meat & Frozen",
+      "brand": "FreshCuts",
+      "price": 200,
+      "pack_size": "500 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "seafood",
+        "fish",
+        "basa",
+        "boneless",
+        "fillet"
+      ]
+    },
+    {
+      "product_id": "fresh-prawns",
+      "name": "Prawns",
+      "category": "Meat & Frozen",
+      "subcategory": "Meat & Frozen",
+      "brand": "FreshCuts",
+      "price": 180,
+      "pack_size": "250 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "seafood",
+        "prawns",
+        "shrimp",
+        "coastal"
+      ]
+    },
+    {
+      "product_id": "frozen-green-peas",
+      "name": "Frozen Green Peas",
+      "category": "Meat & Frozen",
+      "subcategory": "Meat & Frozen",
+      "brand": "Safal",
+      "price": 90,
+      "pack_size": "500 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "frozen",
+        "peas",
+        "matar",
+        "safal",
+        "vegetables"
+      ]
+    },
+    {
+      "product_id": "frozen-french-fries",
+      "name": "Frozen French Fries",
+      "category": "Meat & Frozen",
+      "subcategory": "Meat & Frozen",
+      "brand": "McCain",
+      "price": 110,
+      "pack_size": "400 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "frozen",
+        "french fries",
+        "mccain",
+        "snack",
+        "potato"
+      ]
+    },
+    {
+      "product_id": "frozen-nuggets",
+      "name": "Frozen Nuggets",
+      "category": "Meat & Frozen",
+      "subcategory": "Meat & Frozen",
+      "brand": "McCain",
+      "price": 130,
+      "pack_size": "250 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "frozen",
+        "nuggets",
+        "mccain",
+        "party snack"
+      ]
+    },
+    {
+      "product_id": "frozen-paratha",
+      "name": "Frozen Paratha",
+      "category": "Meat & Frozen",
+      "subcategory": "Meat & Frozen",
+      "brand": "Malabar",
+      "price": 100,
+      "pack_size": "5 pieces",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "frozen",
+        "paratha",
+        "malabar",
+        "ready to cook"
+      ]
+    },
+    {
+      "product_id": "frozen-sweet-corn",
+      "name": "Frozen Sweet Corn",
+      "category": "Meat & Frozen",
+      "subcategory": "Meat & Frozen",
+      "brand": "Safal",
+      "price": 85,
+      "pack_size": "500 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "frozen",
+        "sweet corn",
+        "corn",
+        "safal",
+        "salad"
+      ]
+    },
+    {
+      "product_id": "a4-paper",
+      "name": "A4 Paper",
+      "category": "Home & Stationery",
+      "subcategory": "Home & Utility",
+      "brand": "JK Copier",
+      "price": 100,
+      "pack_size": "100 sheets",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "stationery",
+        "paper",
+        "a4",
+        "printing",
+        "office"
+      ]
+    },
+    {
+      "product_id": "ball-pen",
+      "name": "Ball Pen",
+      "category": "Home & Stationery",
+      "subcategory": "Home & Utility",
+      "brand": "Reynolds",
+      "price": 50,
+      "pack_size": "5 pieces",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "stationery",
+        "pen",
+        "ball pen",
+        "writing",
+        "school"
+      ]
+    },
+    {
+      "product_id": "graphite-pencil",
+      "name": "Pencil",
+      "category": "Home & Stationery",
+      "subcategory": "Home & Utility",
+      "brand": "Apsara",
+      "price": 40,
+      "pack_size": "10 pieces",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "stationery",
+        "pencil",
+        "school",
+        "drawing"
+      ]
+    },
+    {
+      "product_id": "ruled-notebook",
+      "name": "Notebook",
+      "category": "Home & Stationery",
+      "subcategory": "Home & Utility",
+      "brand": "Classmate",
+      "price": 50,
+      "pack_size": "1 piece",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "stationery",
+        "notebook",
+        "book",
+        "school",
+        "notes"
+      ]
+    },
+    {
+      "product_id": "sticky-notes",
+      "name": "Sticky Notes",
+      "category": "Home & Stationery",
+      "subcategory": "Home & Utility",
+      "brand": "Post-it",
+      "price": 40,
+      "pack_size": "1 pack",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "stationery",
+        "sticky notes",
+        "office",
+        "reminders"
+      ]
+    },
+    {
+      "product_id": "fevicol",
+      "name": "Fevicol",
+      "category": "Home & Stationery",
+      "subcategory": "Home & Utility",
+      "brand": "Pidilite",
+      "price": 50,
+      "pack_size": "100 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "stationery",
+        "fevicol",
+        "glue",
+        "adhesive",
+        "craft"
+      ]
+    },
+    {
+      "product_id": "scissors",
+      "name": "Scissors",
+      "category": "Home & Stationery",
+      "subcategory": "Home & Utility",
+      "brand": "Kangaro",
+      "price": 40,
+      "pack_size": "1 piece",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "stationery",
+        "scissors",
+        "cutting",
+        "home"
+      ]
+    },
+    {
+      "product_id": "batteries-aa",
+      "name": "Batteries AA",
+      "category": "Home & Stationery",
+      "subcategory": "Home & Utility",
+      "brand": "Duracell",
+      "price": 40,
+      "pack_size": "2 pieces",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "everyday",
+        "batteries",
+        "aa",
+        "duracell",
+        "remote"
+      ]
+    },
+    {
+      "product_id": "led-bulb-9w",
+      "name": "LED Bulb",
+      "category": "Home & Stationery",
+      "subcategory": "Home & Utility",
+      "brand": "Philips",
+      "price": 90,
+      "pack_size": "9 W",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "everyday",
+        "led bulb",
+        "bulb",
+        "lighting",
+        "philips"
+      ]
+    },
+    {
+      "product_id": "matchbox",
+      "name": "Matchbox",
+      "category": "Home & Stationery",
+      "subcategory": "Home & Utility",
+      "brand": "HomeLite",
+      "price": 2,
+      "pack_size": "1 box",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "everyday",
+        "matchbox",
+        "matches",
+        "pooja",
+        "kitchen"
+      ]
+    },
+    {
+      "product_id": "agarbatti",
+      "name": "Agarbatti",
+      "category": "Home & Stationery",
+      "subcategory": "Home & Utility",
+      "brand": "Cycle Pure",
+      "price": 40,
+      "pack_size": "1 pack",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "everyday",
+        "agarbatti",
+        "incense",
+        "pooja",
+        "fragrance"
+      ]
+    },
+    {
+      "product_id": "absorbent-cotton",
+      "name": "Cotton",
+      "category": "Home & Stationery",
+      "subcategory": "Bath & Beauty",
+      "brand": "PureCare",
+      "price": 45,
+      "pack_size": "100 g",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "everyday",
+        "cotton",
+        "first aid",
+        "pooja"
+      ]
+    },
+    {
+      "product_id": "sewing-kit",
+      "name": "Sewing Kit",
+      "category": "Home & Stationery",
+      "subcategory": "Home & Utility",
+      "brand": "HomeCraft",
+      "price": 60,
+      "pack_size": "1 kit",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "everyday",
+        "sewing kit",
+        "thread",
+        "needles",
+        "home"
+      ]
+    },
+    {
+      "product_id": "stainless-steel-plate",
+      "name": "Stainless Steel Plate",
+      "category": "Home & Stationery",
+      "subcategory": "Home & Utility",
+      "brand": "HomeCraft",
+      "price": 100,
+      "pack_size": "1 piece",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "kitchen",
+        "steel plate",
+        "thali",
+        "utensils"
+      ]
+    },
+    {
+      "product_id": "steel-spoon",
+      "name": "Steel Spoon",
+      "category": "Home & Stationery",
+      "subcategory": "Home & Utility",
+      "brand": "HomeCraft",
+      "price": 25,
+      "pack_size": "1 piece",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "kitchen",
+        "spoon",
+        "cutlery",
+        "steel"
+      ]
+    },
+    {
+      "product_id": "water-bottle-1l",
+      "name": "Water Bottle",
+      "category": "Home & Stationery",
+      "subcategory": "Home & Utility",
+      "brand": "Milton",
+      "price": 150,
+      "pack_size": "1 L",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "kitchen",
+        "water bottle",
+        "milton",
+        "reusable",
+        "fridge"
+      ]
+    },
+    {
+      "product_id": "lunch-box",
+      "name": "Lunch Box",
+      "category": "Home & Stationery",
+      "subcategory": "Home & Utility",
+      "brand": "Milton",
+      "price": 180,
+      "pack_size": "1 piece",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "kitchen",
+        "lunch box",
+        "tiffin",
+        "milton",
+        "office"
+      ]
+    },
+    {
+      "product_id": "storage-container",
+      "name": "Storage Container",
+      "category": "Home & Stationery",
+      "subcategory": "Home & Utility",
+      "brand": "Milton",
+      "price": 120,
+      "pack_size": "1 piece",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "kitchen",
+        "storage container",
+        "jar",
+        "pantry",
+        "organiser"
+      ]
+    },
+    {
+      "product_id": "garbage-bin",
+      "name": "Garbage Bin",
+      "category": "Home & Stationery",
+      "subcategory": "Home & Utility",
+      "brand": "HomeCraft",
+      "price": 250,
+      "pack_size": "1 piece",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "home",
+        "garbage bin",
+        "dustbin",
+        "kitchen"
+      ]
+    },
+    {
+      "product_id": "kitchen-sponge",
+      "name": "Kitchen Sponge",
+      "category": "Home & Stationery",
+      "subcategory": "Home Care & Cleaning",
+      "brand": "Scotch-Brite",
+      "price": 35,
+      "pack_size": "2 pieces",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "kitchen",
+        "sponge",
+        "non stick",
+        "cleaning"
+      ]
+    },
+    {
+      "product_id": "cling-film",
+      "name": "Cling Film",
+      "category": "Home & Stationery",
+      "subcategory": "Home Care & Cleaning",
+      "brand": "FreshWrapp",
+      "price": 70,
+      "pack_size": "1 roll",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "kitchen",
+        "cling film",
+        "food wrap",
+        "storage"
+      ]
+    },
+    {
+      "product_id": "paper-cups",
+      "name": "Paper Cups",
+      "category": "Home & Stationery",
+      "subcategory": "Home Care & Cleaning",
+      "brand": "HomeCraft",
+      "price": 50,
+      "pack_size": "25 pieces",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "kitchen",
+        "paper cups",
+        "disposable",
+        "party"
+      ]
+    },
+    {
+      "product_id": "paper-plates",
+      "name": "Paper Plates",
+      "category": "Home & Stationery",
+      "subcategory": "Home Care & Cleaning",
+      "brand": "HomeCraft",
+      "price": 60,
+      "pack_size": "25 pieces",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "kitchen",
+        "paper plates",
+        "disposable",
+        "party"
+      ]
+    },
+    {
+      "product_id": "zip-lock-bags",
+      "name": "Zip Lock Bags",
+      "category": "Home & Stationery",
+      "subcategory": "Home Care & Cleaning",
+      "brand": "FreshWrapp",
+      "price": 70,
+      "pack_size": "20 pieces",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "kitchen",
+        "zip lock bags",
+        "freezer bags",
+        "storage"
+      ]
+    },
+    {
+      "product_id": "mosquito-repellent",
+      "name": "Mosquito Repellent",
+      "category": "Home & Stationery",
+      "subcategory": "Home & Utility",
+      "brand": "Good Knight",
+      "price": 100,
+      "pack_size": "1 unit",
+      "is_organic": false,
+      "in_stock": true,
+      "tags": [
+        "home",
+        "mosquito repellent",
+        "good knight",
+        "protection"
+      ]
+    }
+  ],
+  "orders": [
+    {
+      "order_id": "fc-hist-1",
+      "user_id": "maya",
+      "order_number": 1,
+      "days_since_prior_order": 7,
+      "items": [
+        {
+          "product_id": "greek-yogurt",
+          "quantity": 1,
+          "reordered": 0
+        },
+        {
+          "product_id": "strawberries",
+          "quantity": 1,
+          "reordered": 0
+        },
+        {
+          "product_id": "granola",
+          "quantity": 1,
+          "reordered": 0
+        },
+        {
+          "product_id": "avocados",
+          "quantity": 1,
+          "reordered": 0
+        }
+      ]
+    },
+    {
+      "order_id": "fc-hist-2",
+      "user_id": "arjun",
+      "order_number": 1,
+      "days_since_prior_order": 7,
+      "items": [
+        {
+          "product_id": "toned-milk",
+          "quantity": 1,
+          "reordered": 0
+        },
+        {
+          "product_id": "whole-wheat-bread",
+          "quantity": 1,
+          "reordered": 0
+        },
+        {
+          "product_id": "farm-eggs",
+          "quantity": 1,
+          "reordered": 0
+        },
+        {
+          "product_id": "butter",
+          "quantity": 1,
+          "reordered": 0
+        }
+      ]
+    },
+    {
+      "order_id": "fc-hist-3",
+      "user_id": "u_101",
+      "order_number": 1,
+      "days_since_prior_order": 7,
+      "items": [
+        {
+          "product_id": "whole-wheat-bread",
+          "quantity": 1,
+          "reordered": 0
+        },
+        {
+          "product_id": "butter",
+          "quantity": 1,
+          "reordered": 0
+        },
+        {
+          "product_id": "strawberry-jam",
+          "quantity": 1,
+          "reordered": 0
+        },
+        {
+          "product_id": "toned-milk",
+          "quantity": 1,
+          "reordered": 0
+        }
+      ]
+    },
+    {
+      "order_id": "fc-hist-4",
+      "user_id": "u_102",
+      "order_number": 1,
+      "days_since_prior_order": 7,
+      "items": [
+        {
+          "product_id": "sourdough",
+          "quantity": 1,
+          "reordered": 0
+        },
+        {
+          "product_id": "butter",
+          "quantity": 1,
+          "reordered": 0
+        },
+        {
+          "product_id": "strawberry-jam",
+          "quantity": 1,
+          "reordered": 0
+        },
+        {
+          "product_id": "avocados",
+          "quantity": 1,
+          "reordered": 0
+        }
+      ]
+    },
+    {
+      "order_id": "fc-hist-5",
+      "user_id": "u_103",
+      "order_number": 1,
+      "days_since_prior_order": 7,
+      "items": [
+        {
+          "product_id": "greek-yogurt",
+          "quantity": 1,
+          "reordered": 0
+        },
+        {
+          "product_id": "granola",
+          "quantity": 1,
+          "reordered": 0
+        },
+        {
+          "product_id": "strawberries",
+          "quantity": 1,
+          "reordered": 0
+        },
+        {
+          "product_id": "bananas",
+          "quantity": 1,
+          "reordered": 0
+        }
+      ]
+    },
+    {
+      "order_id": "fc-hist-6",
+      "user_id": "maya",
+      "order_number": 2,
+      "days_since_prior_order": 7,
+      "items": [
+        {
+          "product_id": "sourdough",
+          "quantity": 1,
+          "reordered": 1
+        },
+        {
+          "product_id": "butter",
+          "quantity": 1,
+          "reordered": 1
+        },
+        {
+          "product_id": "strawberry-jam",
+          "quantity": 1,
+          "reordered": 1
+        },
+        {
+          "product_id": "cold-brew",
+          "quantity": 1,
+          "reordered": 1
+        }
+      ]
+    },
+    {
+      "order_id": "fc-hist-7",
+      "user_id": "arjun",
+      "order_number": 2,
+      "days_since_prior_order": 7,
+      "items": [
+        {
+          "product_id": "toned-milk",
+          "quantity": 1,
+          "reordered": 1
+        },
+        {
+          "product_id": "apples",
+          "quantity": 1,
+          "reordered": 1
+        },
+        {
+          "product_id": "bananas",
+          "quantity": 1,
+          "reordered": 1
+        },
+        {
+          "product_id": "paneer",
+          "quantity": 1,
+          "reordered": 1
+        }
+      ]
+    },
+    {
+      "order_id": "fc-hist-8",
+      "user_id": "u_104",
+      "order_number": 1,
+      "days_since_prior_order": 7,
+      "items": [
+        {
+          "product_id": "cold-brew",
+          "quantity": 1,
+          "reordered": 0
+        },
+        {
+          "product_id": "oat-milk",
+          "quantity": 1,
+          "reordered": 0
+        },
+        {
+          "product_id": "sourdough",
+          "quantity": 1,
+          "reordered": 0
+        },
+        {
+          "product_id": "avocados",
+          "quantity": 1,
+          "reordered": 0
+        }
+      ]
+    },
+    {
+      "order_id": "fc-hist-9",
+      "user_id": "u_105",
+      "order_number": 1,
+      "days_since_prior_order": 7,
+      "items": [
+        {
+          "product_id": "toned-milk",
+          "quantity": 1,
+          "reordered": 0
+        },
+        {
+          "product_id": "whole-wheat-bread",
+          "quantity": 1,
+          "reordered": 0
+        },
+        {
+          "product_id": "farm-eggs",
+          "quantity": 1,
+          "reordered": 0
+        },
+        {
+          "product_id": "strawberry-jam",
+          "quantity": 1,
+          "reordered": 0
+        }
+      ]
+    },
+    {
+      "order_id": "fc-hist-10",
+      "user_id": "u_106",
+      "order_number": 1,
+      "days_since_prior_order": 7,
+      "items": [
+        {
+          "product_id": "avocados",
+          "quantity": 1,
+          "reordered": 0
+        },
+        {
+          "product_id": "spinach",
+          "quantity": 1,
+          "reordered": 0
+        },
+        {
+          "product_id": "tomatoes",
+          "quantity": 1,
+          "reordered": 0
+        },
+        {
+          "product_id": "sourdough",
+          "quantity": 1,
+          "reordered": 0
+        }
+      ]
+    },
+    {
+      "order_id": "fc-hist-11",
+      "user_id": "maya",
+      "order_number": 3,
+      "days_since_prior_order": 7,
+      "items": [
+        {
+          "product_id": "greek-yogurt",
+          "quantity": 1,
+          "reordered": 1
+        },
+        {
+          "product_id": "avocados",
+          "quantity": 1,
+          "reordered": 1
+        },
+        {
+          "product_id": "spinach",
+          "quantity": 1,
+          "reordered": 1
+        },
+        {
+          "product_id": "oat-milk",
+          "quantity": 1,
+          "reordered": 1
+        }
+      ]
+    },
+    {
+      "order_id": "fc-hist-12",
+      "user_id": "arjun",
+      "order_number": 3,
+      "days_since_prior_order": 7,
+      "items": [
+        {
+          "product_id": "whole-wheat-bread",
+          "quantity": 1,
+          "reordered": 1
+        },
+        {
+          "product_id": "butter",
+          "quantity": 1,
+          "reordered": 1
+        },
+        {
+          "product_id": "strawberry-jam",
+          "quantity": 1,
+          "reordered": 1
+        },
+        {
+          "product_id": "farm-eggs",
+          "quantity": 1,
+          "reordered": 1
+        }
+      ]
+    },
+    {
+      "order_id": "fc-hist-13",
+      "user_id": "u_107",
+      "order_number": 1,
+      "days_since_prior_order": 7,
+      "items": [
+        {
+          "product_id": "full-cream-milk",
+          "quantity": 1,
+          "reordered": 0
+        },
+        {
+          "product_id": "paneer",
+          "quantity": 1,
+          "reordered": 0
+        },
+        {
+          "product_id": "tomatoes",
+          "quantity": 1,
+          "reordered": 0
+        },
+        {
+          "product_id": "spinach",
+          "quantity": 1,
+          "reordered": 0
+        }
+      ]
+    },
+    {
+      "order_id": "fc-hist-14",
+      "user_id": "u_108",
+      "order_number": 1,
+      "days_since_prior_order": 7,
+      "items": [
+        {
+          "product_id": "greek-yogurt",
+          "quantity": 1,
+          "reordered": 0
+        },
+        {
+          "product_id": "granola",
+          "quantity": 1,
+          "reordered": 0
+        },
+        {
+          "product_id": "roasted-almonds",
+          "quantity": 1,
+          "reordered": 0
+        },
+        {
+          "product_id": "apples",
+          "quantity": 1,
+          "reordered": 0
+        }
+      ]
+    },
+    {
+      "order_id": "fc-hist-15",
+      "user_id": "u_109",
+      "order_number": 1,
+      "days_since_prior_order": 7,
+      "items": [
+        {
+          "product_id": "dish-soap",
+          "quantity": 1,
+          "reordered": 0
+        },
+        {
+          "product_id": "laundry-liquid",
+          "quantity": 1,
+          "reordered": 0
+        },
+        {
+          "product_id": "aloe-handwash",
+          "quantity": 1,
+          "reordered": 0
+        },
+        {
+          "product_id": "oat-body-lotion",
+          "quantity": 1,
+          "reordered": 0
+        }
+      ]
+    },
+    {
+      "order_id": "fc-hist-16",
+      "user_id": "maya",
+      "order_number": 4,
+      "days_since_prior_order": 7,
+      "items": [
+        {
+          "product_id": "sourdough",
+          "quantity": 1,
+          "reordered": 1
+        },
+        {
+          "product_id": "butter",
+          "quantity": 1,
+          "reordered": 1
+        },
+        {
+          "product_id": "cold-brew",
+          "quantity": 1,
+          "reordered": 1
+        },
+        {
+          "product_id": "oat-milk",
+          "quantity": 1,
+          "reordered": 1
+        }
+      ]
+    },
+    {
+      "order_id": "fc-hist-17",
+      "user_id": "arjun",
+      "order_number": 4,
+      "days_since_prior_order": 7,
+      "items": [
+        {
+          "product_id": "toned-milk",
+          "quantity": 1,
+          "reordered": 1
+        },
+        {
+          "product_id": "paneer",
+          "quantity": 1,
+          "reordered": 1
+        },
+        {
+          "product_id": "tomatoes",
+          "quantity": 1,
+          "reordered": 1
+        },
+        {
+          "product_id": "spinach",
+          "quantity": 1,
+          "reordered": 1
+        },
+        {
+          "product_id": "dish-soap",
+          "quantity": 1,
+          "reordered": 1
+        }
+      ]
+    },
+    {
+      "order_id": "fc-hist-18",
+      "user_id": "u_110",
+      "order_number": 1,
+      "days_since_prior_order": 7,
+      "items": [
+        {
+          "product_id": "cold-brew",
+          "quantity": 1,
+          "reordered": 0
+        },
+        {
+          "product_id": "oat-milk",
+          "quantity": 1,
+          "reordered": 0
+        },
+        {
+          "product_id": "granola",
+          "quantity": 1,
+          "reordered": 0
+        },
+        {
+          "product_id": "greek-yogurt",
+          "quantity": 1,
+          "reordered": 0
+        }
+      ]
+    },
+    {
+      "order_id": "fc-hist-19",
+      "user_id": "u_111",
+      "order_number": 1,
+      "days_since_prior_order": 7,
+      "items": [
+        {
+          "product_id": "multigrain-bread",
+          "quantity": 1,
+          "reordered": 0
+        },
+        {
+          "product_id": "butter",
+          "quantity": 1,
+          "reordered": 0
+        },
+        {
+          "product_id": "strawberry-jam",
+          "quantity": 1,
+          "reordered": 0
+        },
+        {
+          "product_id": "farm-eggs",
+          "quantity": 1,
+          "reordered": 0
+        }
+      ]
+    },
+    {
+      "order_id": "fc-hist-20",
+      "user_id": "u_112",
+      "order_number": 1,
+      "days_since_prior_order": 7,
+      "items": [
+        {
+          "product_id": "apples",
+          "quantity": 1,
+          "reordered": 0
+        },
+        {
+          "product_id": "bananas",
+          "quantity": 1,
+          "reordered": 0
+        },
+        {
+          "product_id": "strawberries",
+          "quantity": 1,
+          "reordered": 0
+        },
+        {
+          "product_id": "greek-yogurt",
+          "quantity": 1,
+          "reordered": 0
+        }
+      ]
+    },
+    {
+      "order_id": "fc-hist-21",
+      "user_id": "u_113",
+      "order_number": 1,
+      "days_since_prior_order": 7,
+      "items": [
+        {
+          "product_id": "whole-wheat-bread",
+          "quantity": 1,
+          "reordered": 0
+        },
+        {
+          "product_id": "butter",
+          "quantity": 1,
+          "reordered": 0
+        },
+        {
+          "product_id": "farm-eggs",
+          "quantity": 1,
+          "reordered": 0
+        },
+        {
+          "product_id": "toned-milk",
+          "quantity": 1,
+          "reordered": 0
+        },
+        {
+          "product_id": "strawberry-jam",
+          "quantity": 1,
+          "reordered": 0
+        }
+      ]
+    },
+    {
+      "order_id": "fc-hist-22",
+      "user_id": "u_114",
+      "order_number": 1,
+      "days_since_prior_order": 7,
+      "items": [
+        {
+          "product_id": "sourdough",
+          "quantity": 1,
+          "reordered": 0
+        },
+        {
+          "product_id": "avocados",
+          "quantity": 1,
+          "reordered": 0
+        },
+        {
+          "product_id": "spinach",
+          "quantity": 1,
+          "reordered": 0
+        },
+        {
+          "product_id": "farm-eggs",
+          "quantity": 1,
+          "reordered": 0
+        }
+      ]
+    },
+    {
+      "order_id": "fc-hist-23",
+      "user_id": "u_115",
+      "order_number": 1,
+      "days_since_prior_order": 7,
+      "items": [
+        {
+          "product_id": "green-tea",
+          "quantity": 1,
+          "reordered": 0
+        },
+        {
+          "product_id": "roasted-almonds",
+          "quantity": 1,
+          "reordered": 0
+        },
+        {
+          "product_id": "apples",
+          "quantity": 1,
+          "reordered": 0
+        },
+        {
+          "product_id": "oat-milk",
+          "quantity": 1,
+          "reordered": 0
+        }
+      ]
+    },
+    {
+      "order_id": "fc-hist-24",
+      "user_id": "u_116",
+      "order_number": 1,
+      "days_since_prior_order": 7,
+      "items": [
+        {
+          "product_id": "aloe-handwash",
+          "quantity": 1,
+          "reordered": 0
+        },
+        {
+          "product_id": "dish-soap",
+          "quantity": 1,
+          "reordered": 0
+        },
+        {
+          "product_id": "laundry-liquid",
+          "quantity": 1,
+          "reordered": 0
+        }
+      ]
+    }
+  ]
+}
