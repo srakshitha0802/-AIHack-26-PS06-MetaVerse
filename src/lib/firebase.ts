@@ -1,8 +1,12 @@
 import { initializeApp } from 'firebase/app';
 import {
+  browserLocalPersistence,
   getAuth,
+  getRedirectResult,
   GoogleAuthProvider,
+  setPersistence,
   signInWithPopup,
+  signInWithRedirect,
   signOut,
   User,
 } from 'firebase/auth';
@@ -33,6 +37,7 @@ const app = initializeApp(firebaseConfig);
 export const db = getFirestore(app, firebaseConfig.firestoreDatabaseId);
 export const auth = getAuth(app);
 export const googleProvider = new GoogleAuthProvider();
+googleProvider.setCustomParameters({ prompt: 'select_account' });
 
 export enum OperationType {
   CREATE = 'create',
@@ -98,9 +103,99 @@ async function testConnection() {
 }
 void testConnection();
 
-export async function signInWithGoogle(): Promise<User> {
-  const cred = await signInWithPopup(auth, googleProvider);
-  return cred.user;
+export interface GoogleSignInOutcome {
+  user: User | null;
+  redirected: boolean;
+}
+
+export class FirebaseAuthUiError extends Error {
+  code: string;
+  isCancellation: boolean;
+
+  constructor(message: string, code: string, isCancellation = false) {
+    super(message);
+    this.name = 'FirebaseAuthUiError';
+    this.code = code;
+    this.isCancellation = isCancellation;
+  }
+}
+
+export function formatFirebaseAuthError(error: unknown): FirebaseAuthUiError {
+  const code =
+    error && typeof error === 'object' && 'code' in error
+      ? String((error as { code?: unknown }).code || '')
+      : '';
+  const rawMessage = error instanceof Error ? error.message : String(error || '');
+  const hostname = typeof window !== 'undefined' ? window.location.hostname : 'this domain';
+
+  switch (code) {
+    case 'auth/unauthorized-domain':
+      return new FirebaseAuthUiError(
+        `Domain "${hostname}" is not authorized in Firebase Authentication. Add "${hostname}" under Firebase Console → Authentication → Settings → Authorized domains (project: ${firebaseConfig.projectId}).`,
+        code
+      );
+    case 'auth/popup-closed-by-user':
+    case 'auth/cancelled-popup-request':
+      return new FirebaseAuthUiError('Google sign-in popup was closed before completing.', code, true);
+    case 'auth/popup-blocked':
+      return new FirebaseAuthUiError(
+        'Sign-in popup was blocked by your browser. Please allow popups or retry to continue.',
+        code
+      );
+    case 'auth/operation-not-allowed':
+      return new FirebaseAuthUiError(
+        'Google Sign-In provider is not enabled in Firebase Authentication.',
+        code
+      );
+    case 'auth/network-request-failed':
+      return new FirebaseAuthUiError(
+        'Network error connecting to Firebase/Google Auth. Please check your connection or disable tracker blockers.',
+        code
+      );
+    case 'auth/invalid-api-key':
+      return new FirebaseAuthUiError('Firebase API key configuration is invalid.', code);
+    default:
+      return new FirebaseAuthUiError(
+        rawMessage || 'Google sign-in could not be completed. Please try again.',
+        code || 'auth/unknown'
+      );
+  }
+}
+
+export async function signInWithGoogle(): Promise<GoogleSignInOutcome> {
+  try {
+    await setPersistence(auth, browserLocalPersistence).catch(() => {});
+    const cred = await signInWithPopup(auth, googleProvider);
+    return { user: cred.user, redirected: false };
+  } catch (error) {
+    const code =
+      error && typeof error === 'object' && 'code' in error
+        ? String((error as { code?: unknown }).code || '')
+        : '';
+
+    if (
+      code === 'auth/popup-blocked' ||
+      code === 'auth/operation-not-supported-in-this-environment'
+    ) {
+      try {
+        await signInWithRedirect(auth, googleProvider);
+        return { user: null, redirected: true };
+      } catch (redirectError) {
+        throw formatFirebaseAuthError(redirectError);
+      }
+    }
+
+    throw formatFirebaseAuthError(error);
+  }
+}
+
+export async function consumeGoogleRedirectResult(): Promise<User | null> {
+  try {
+    const cred = await getRedirectResult(auth);
+    return cred?.user || null;
+  } catch (error) {
+    throw formatFirebaseAuthError(error);
+  }
 }
 
 export async function signOutUser(): Promise<void> {

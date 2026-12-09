@@ -55,7 +55,9 @@ import { recordBanditFeedback } from '../engine/advancedMl';
 import { validateProductOperation } from '../engine/productValidator';
 import {
   auth,
+  consumeGoogleRedirectResult,
   deleteCartItemFromFirestore,
+  FirebaseAuthUiError,
   loadUserCartFromFirestore,
   logInteractionToFirestore,
   logVoiceSessionToFirestore,
@@ -101,7 +103,12 @@ interface StoreContextValue {
   setCustomerLocation: (loc: string) => void;
   firebaseUser: User | null;
   authLoading: boolean;
-  handleGoogleSignIn: () => Promise<void>;
+  handleGoogleSignIn: () => Promise<{
+    ok: boolean;
+    redirected?: boolean;
+    cancelled?: boolean;
+    error?: string;
+  }>;
   handleSignOut: () => Promise<void>;
 
   // Shopping Mode
@@ -456,6 +463,17 @@ export const StoreProvider: React.FC<{ children: React.ReactNode }> = ({ childre
   );
 
   useEffect(() => {
+    void consumeGoogleRedirectResult()
+      .then((redirectUser) => {
+        if (redirectUser) {
+          showToast(`Welcome, ${redirectUser.displayName || 'FreshCart Shopper'}! Cloud sync enabled.`);
+        }
+      })
+      .catch((err) => {
+        const msg = err instanceof Error ? err.message : 'Google sign-in could not be completed.';
+        showToast(msg);
+      });
+
     const unsub = onAuthStateChanged(auth, async (user) => {
       setFirebaseUser(user);
       setAuthLoading(false);
@@ -595,13 +613,25 @@ export const StoreProvider: React.FC<{ children: React.ReactNode }> = ({ childre
 
   const handleGoogleSignIn = useCallback(async () => {
     try {
-      const user = await signInWithGoogle();
-      showToast(`Welcome, ${user.displayName || 'FreshCart Shopper'}! Cloud sync enabled.`);
-    } catch (err) {
-      const msg = err instanceof Error ? err.message : 'Sign-in cancelled.';
-      if (!msg.includes('popup-closed')) {
-        showToast('Google sign-in could not be completed.');
+      const outcome = await signInWithGoogle();
+      if (outcome.redirected) {
+        return { ok: true, redirected: true };
       }
+      if (outcome.user) {
+        showToast(`Welcome, ${outcome.user.displayName || 'FreshCart Shopper'}! Cloud sync enabled.`);
+      }
+      return { ok: true };
+    } catch (err) {
+      const isCancellation =
+        err instanceof FirebaseAuthUiError
+          ? err.isCancellation
+          : String(err instanceof Error ? err.message : '').includes('popup-closed');
+      const msg =
+        err instanceof Error ? err.message : 'Google sign-in could not be completed.';
+      if (!isCancellation) {
+        showToast(msg);
+      }
+      return { ok: false, cancelled: isCancellation, error: msg };
     }
   }, [showToast]);
 

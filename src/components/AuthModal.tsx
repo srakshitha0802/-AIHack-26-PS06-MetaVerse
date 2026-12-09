@@ -1,5 +1,6 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import {
+  AlertCircle,
   CheckCircle2,
   Lock,
   LogIn,
@@ -30,15 +31,34 @@ export const AuthModal: React.FC<AuthModalProps> = ({ open, onClose, onSuccess }
   } = useStore();
 
   const [submitting, setSubmitting] = useState(false);
+  const [authError, setAuthError] = useState<string | null>(null);
+
+  useEffect(() => {
+    if (open) {
+      setAuthError(null);
+    }
+  }, [open]);
 
   if (!open) return null;
 
   const onGoogleClick = async () => {
     setSubmitting(true);
+    setAuthError(null);
     try {
-      await handleGoogleSignIn();
-      onSuccess?.();
-      onClose();
+      const result = await handleGoogleSignIn();
+      if (result.redirected) {
+        return;
+      }
+      if (result.ok) {
+        onSuccess?.();
+        onClose();
+      } else if (!result.cancelled) {
+        setAuthError(result.error || 'Google sign-in could not be completed.');
+      }
+    } catch (err) {
+      setAuthError(
+        err instanceof Error ? err.message : 'Google sign-in could not be completed.'
+      );
     } finally {
       setSubmitting(false);
     }
@@ -142,6 +162,16 @@ export const AuthModal: React.FC<AuthModalProps> = ({ open, onClose, onSuccess }
                 <LogIn className="w-4 h-4" />
                 {submitting ? 'Opening Google Sign-In...' : 'Continue with Google'}
               </button>
+
+              {authError && (
+                <div
+                  role="alert"
+                  className="flex items-start gap-2.5 p-3 rounded-xl bg-red-50 border border-red-200 text-xs text-red-700"
+                >
+                  <AlertCircle className="w-4 h-4 shrink-0 mt-0.5" />
+                  <span className="leading-relaxed">{authError}</span>
+                </div>
+              )}
 
               <div className="flex items-start gap-2.5 p-3 rounded-xl bg-bg-light border border-border-subtle text-xs text-text-muted">
                 <ShieldCheck className="w-4 h-4 text-fresh-green shrink-0 mt-0.5" />
