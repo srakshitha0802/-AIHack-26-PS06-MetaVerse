@@ -1,0 +1,10 @@
+# Optional accelerated libraries for offline ML training & testing
+-r requirements.txt
+numpy>=1.26.0
+scipy>=1.13.0
+pandas>=2.2.0
+scikit-learn>=1.5.0
+implicit>=0.7.2
+mlxtend>=0.23.1
+pytest>=8.3.0
+httpx>=0.27.0

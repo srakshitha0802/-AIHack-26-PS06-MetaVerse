@@ -16,7 +16,9 @@ class ArtifactStore:
         self.root = Path(artifacts_dir or CONFIG.artifacts_dir)
         self.registry_path = self.root / "registry.json"
         for sub in ("popularity", "collaborative", "content", "associations"):
-            (self.root / sub).mkdir(parents=True, exist_ok=True)
+            subdir = self.root / sub
+            if not subdir.exists():
+                subdir.mkdir(parents=True, exist_ok=True)
 
     def _read_registry(self) -> Dict[str, Any]:
         if not self.registry_path.exists():
