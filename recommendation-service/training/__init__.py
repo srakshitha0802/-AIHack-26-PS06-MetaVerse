@@ -1,1 +1,1 @@
-"""FreshCart AI reproducible ML training pipeline package."""
+"""MetaVerse reproducible ML training pipeline package."""

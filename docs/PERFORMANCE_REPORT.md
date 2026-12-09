@@ -1,4 +1,4 @@
-# FreshCart AI — Performance & Load Benchmark Report
+# MetaVerse — Performance & Load Benchmark Report
 
 ## 1. Benchmark Methodology
 

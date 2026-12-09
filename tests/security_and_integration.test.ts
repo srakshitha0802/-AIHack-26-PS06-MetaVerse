@@ -40,7 +40,7 @@ async function startTestServer(options?: { rateLimitMax?: number; rateLimitWindo
   };
 }
 
-describe('FreshCart AI — Catalogue Quality & Centralized Product Validation Engine', () => {
+describe('MetaVerse — Catalogue Quality & Centralized Product Validation Engine', () => {
   it('enforces complete canonical metadata and multi-retailer sample listings', () => {
     assert.ok(CATALOG_RETAILERS.length >= 2, 'Should define canonical sample retailers');
     assert.equal(QUARANTINED_PRODUCTS.length, 0, 'Production catalogue should have 0 invalid records');
@@ -201,7 +201,7 @@ describe('FreshCart AI — Catalogue Quality & Centralized Product Validation En
   });
 });
 
-describe('FreshCart AI — Advanced Hybrid Recommendation & Evaluation Metrics', () => {
+describe('MetaVerse — Advanced Hybrid Recommendation & Evaluation Metrics', () => {
   it('computes MAP@10, Hit Rate@10, NDCG@10, Catalogue Coverage, and Intra-List Diversity', () => {
     assert.equal(PRECOMPUTED_EVALUATION.length, 5);
     for (const row of PRECOMPUTED_EVALUATION) {
@@ -254,7 +254,7 @@ describe('FreshCart AI — Advanced Hybrid Recommendation & Evaluation Metrics',
   });
 });
 
-describe('FreshCart AI — Visual Recognition Security & Voice Prompt-Injection Defense', () => {
+describe('MetaVerse — Visual Recognition Security & Voice Prompt-Injection Defense', () => {
   it('blocks spoofed, unsupported, corrupted, and oversized image uploads via magic-byte checks', () => {
     // 1. Valid minimal PNG header + padding (> 64 bytes)
     const validPngBuf = Buffer.concat([
@@ -344,7 +344,7 @@ describe('FreshCart AI — Visual Recognition Security & Voice Prompt-Injection 
   });
 });
 
-describe('FreshCart AI — Live HTTP Integration, Transaction Safety, Security & Performance', () => {
+describe('MetaVerse — Live HTTP Integration, Transaction Safety, Security & Performance', () => {
   it('supports /api/v1 routes, idempotent cart/order ops, undo, save-for-later, privacy, and iframe-safe headers', async () => {
     const { baseUrl, close } = await startTestServer();
     try {

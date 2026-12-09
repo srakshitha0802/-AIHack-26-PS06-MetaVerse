@@ -689,7 +689,7 @@ export const VoiceStudioPage: React.FC<VoiceStudioPageProps> = ({
                 )}
                 {liveAiCaption && (
                   <p className={liveUserCaption ? 'mt-1.5 text-text-primary' : 'text-text-primary'}>
-                    <span className="font-semibold text-fresh-green">FreshCart AI: </span>
+                    <span className="font-semibold text-fresh-green">MetaVerse: </span>
                     {liveAiCaption}
                   </p>
                 )}

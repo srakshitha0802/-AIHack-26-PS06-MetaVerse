@@ -160,7 +160,7 @@ export function createApiApp(options: CreateAppOptions = {}) {
     const recsysService = await fetchRecsysHealth();
     res.json({
       ok: true,
-      service: 'FreshCart AI Backend',
+      service: 'MetaVerse Backend',
       apiVersion: 'v1',
       geminiConfigured,
       liveVoiceWsSupported: !process.env.VERCEL,
@@ -1123,7 +1123,7 @@ async function startServer() {
   });
 
   httpServer.listen(activePort, '0.0.0.0', () => {
-    console.log(`FreshCart AI server running on http://localhost:${activePort}`);
+    console.log(`MetaVerse server running on http://localhost:${activePort}`);
   });
 }
 

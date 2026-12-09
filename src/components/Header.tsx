@@ -82,7 +82,7 @@ export const Header: React.FC<HeaderProps> = ({
             <Leaf className="w-4.5 h-4.5" />
           </span>
           <span className="font-heading font-bold text-lg tracking-tight text-text-primary whitespace-nowrap">
-            FreshCart <span className="text-fresh-green">AI</span>
+            Meta<span className="text-fresh-green">Verse</span>
           </span>
         </button>
 

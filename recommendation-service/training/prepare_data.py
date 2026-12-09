@@ -1,4 +1,4 @@
-"""Dataset preprocessing and zero-leakage temporal splitting for FreshCart AI.
+"""Dataset preprocessing and zero-leakage temporal splitting for MetaVerse.
 
 Supported real benchmark sources:
   1. Instacart Market Basket Analysis (primary):
@@ -307,7 +307,7 @@ def _split_temporal(
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Prepare datasets for FreshCart AI recommendation training.")
+    parser = argparse.ArgumentParser(description="Prepare datasets for MetaVerse recommendation training.")
     parser.add_argument("--source", choices=["instacart", "online_retail", "catalogue_json", "synthetic_dev"], default="instacart")
     parser.add_argument("--raw-dir", type=Path, default=Path("data/raw/instacart"))
     parser.add_argument("--catalogue-json", type=Path, default=None)

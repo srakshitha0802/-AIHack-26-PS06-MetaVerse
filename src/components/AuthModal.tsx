@@ -94,7 +94,7 @@ export const AuthModal: React.FC<AuthModalProps> = ({ open, onClose, onSuccess }
               id="auth-modal-title"
               className="font-heading font-bold text-xl text-text-primary mt-0.5"
             >
-              {firebaseUser ? 'Your Signed-In Account' : 'Sign in to FreshCart AI'}
+              {firebaseUser ? 'Your Signed-In Account' : 'Sign in to MetaVerse'}
             </h2>
             <p className="text-xs text-text-muted mt-1 leading-relaxed">
               {firebaseUser

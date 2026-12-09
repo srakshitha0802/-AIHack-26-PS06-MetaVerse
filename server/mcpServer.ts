@@ -158,7 +158,7 @@ export const MCP_RESOURCES = [
   },
   {
     uri: 'freshcart://ml/architecture',
-    name: 'FreshCart AI/ML, Deep Learning & RAG Diagnostics',
+    name: 'MetaVerse AI/ML, Deep Learning & RAG Diagnostics',
     description: 'Live model diagnostics for Neural CF (GMF+MLP), UCB1 Bandit, Hybrid RAG, and 70/30 chronological benchmarks.',
     mimeType: 'application/json',
   },

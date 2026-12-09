@@ -1,6 +1,6 @@
-# FreshCart AI — Python Recommendation & ML Training Service
+# MetaVerse — Python Recommendation & ML Training Service
 
-Standalone, reproducible Python training pipeline and FastAPI microservice for FreshCart AI.
+Standalone, reproducible Python training pipeline and FastAPI microservice for MetaVerse.
 
 ## Supported Datasets
 

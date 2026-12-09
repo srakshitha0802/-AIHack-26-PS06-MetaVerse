@@ -30,7 +30,7 @@ import {
 import { runSemanticRagSearch } from '../server/ragEngine';
 import { handleMcpRpcRequest } from '../server/mcpServer';
 
-describe('FreshCart AI — Catalogue, Hybrid ML Engine, FP-Growth & Voice Tool Safety', () => {
+describe('MetaVerse — Catalogue, Hybrid ML Engine, FP-Growth & Voice Tool Safety', () => {
   it('has deduplicated products across all 12 supermarket categories', () => {
     const categories = new Set(PRODUCTS.map((p) => p.category));
     assert.equal(categories.size, 12);

@@ -267,7 +267,7 @@ export const ProductDetailsPage: React.FC<ProductDetailsPageProps> = ({
               <div className="flex items-center gap-2">
                 <Sparkles className="w-4.5 h-4.5 text-fresh-green" />
                 <h2 className="font-heading font-bold text-base text-text-primary">
-                  Why FreshCart AI Recommends This
+                  Why MetaVerse Recommends This
                 </h2>
               </div>
               {recInfo && (

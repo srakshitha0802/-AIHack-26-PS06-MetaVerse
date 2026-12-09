@@ -1,1 +1,1 @@
-"""FreshCart AI Python Recommendation Service package."""
+"""MetaVerse Python Recommendation Service package."""

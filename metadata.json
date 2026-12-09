@@ -1,5 +1,5 @@
 {
-  "name": "FreshCart AI",
+  "name": "MetaVerse",
   "description": "Intelligent, explainable grocery commerce with hybrid personalised recommendations, basket completion, and recommendation analytics.",
   "requestFramePermissions": ["microphone", "camera"],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]

@@ -131,7 +131,7 @@ export const ProfilePage: React.FC<ProfilePageProps> = ({
             Compare Multi-Customer Personalisation
           </p>
           <p className="text-xs text-text-muted mt-0.5">
-            Switch shopper profiles to see how FreshCart AI adapts recommendations, baskets, and
+            Switch shopper profiles to see how MetaVerse adapts recommendations, baskets, and
             cold-start discovery.
           </p>
         </div>

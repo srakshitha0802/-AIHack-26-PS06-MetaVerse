@@ -1,4 +1,4 @@
-# FreshCart AI — Offline ML Evaluation Report
+# MetaVerse — Offline ML Evaluation Report
 
 ## 1. Evaluation Methodology & Leakage Prevention
 

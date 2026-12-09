@@ -301,7 +301,7 @@ export const AdminDashboardPage: React.FC<AdminDashboardPageProps> = ({ onNaviga
             </div>
             <div>
               <span className="font-heading font-bold text-base text-text-primary block leading-none">
-                FreshCart <span className="text-fresh-green">AI</span>
+                Meta<span className="text-fresh-green">Verse</span>
               </span>
               <span className="text-[11px] text-text-muted">ML Analytics Console</span>
             </div>

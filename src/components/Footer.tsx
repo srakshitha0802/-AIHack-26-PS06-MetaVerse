@@ -25,7 +25,7 @@ export const Footer: React.FC<FooterProps> = ({ currentRoute, onNavigate }) => {
                 <Leaf className="w-4 h-4" />
               </div>
               <span className="font-heading font-bold text-lg text-text-primary">
-                FreshCart <span className="text-fresh-green">AI</span>
+                Meta<span className="text-fresh-green">Verse</span>
               </span>
             </button>
             <p className="text-sm text-text-muted leading-relaxed max-w-md">
@@ -111,7 +111,7 @@ export const Footer: React.FC<FooterProps> = ({ currentRoute, onNavigate }) => {
         </div>
 
         <div className="max-w-[1280px] mx-auto px-4 sm:px-6 pt-5 border-t border-border-subtle flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-text-muted">
-          <p>© {new Date().getFullYear()} FreshCart AI. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} MetaVerse. All rights reserved.</p>
           <p>Free delivery over ₹499 · Private personal carts · DPDP privacy ready</p>
         </div>
       </footer>

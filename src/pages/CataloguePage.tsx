@@ -358,7 +358,7 @@ export const CataloguePage: React.FC<CataloguePageProps> = ({
       <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-6">
         <div>
           <p className="text-xs font-bold uppercase tracking-wider text-fresh-green mb-1">
-            FreshCart AI Catalogue
+            MetaVerse Catalogue
           </p>
           <h1 className="font-heading font-bold text-2xl sm:text-3xl text-text-primary">
             {selectedCategory === 'All' ? 'All Grocery Aisles' : selectedCategory}

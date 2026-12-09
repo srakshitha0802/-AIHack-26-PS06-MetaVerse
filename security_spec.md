@@ -1,4 +1,4 @@
-# FreshCart AI — Firestore Security Specification
+# MetaVerse — Firestore Security Specification
 
 ## 1. Data Invariants
 1. **Strict Ownership Isolation**: Every document under `/users/{userId}` and its subcollections (`cart`, `wishlist`, `orders`, `interactions`, `voiceSessions`) is readable and writable exclusively by the authenticated, email-verified user whose `request.auth.uid == userId`, or an authorized admin for read/support actions.

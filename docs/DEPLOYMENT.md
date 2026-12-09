@@ -1,4 +1,4 @@
-# FreshCart AI — Setup, Training & Deployment Guide
+# MetaVerse — Setup, Training & Deployment Guide
 
 ## 1. Prerequisites
 - Node.js 20+ and npm

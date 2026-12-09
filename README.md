@@ -1,6 +1,6 @@
-# FreshCart AI — Personalised Grocery Recommendation Platform
+# MetaVerse — Personalised Grocery Recommendation Platform
 
-FreshCart AI is a full-stack grocery e-commerce and personalised recommendation platform combining real-time behavioural intelligence, explainable hybrid machine learning, privacy-preserving Friends Collaboration, a multilingual Voice Shopping Agent, Visual Search, and an independent Python ML training service.
+MetaVerse is a full-stack grocery e-commerce and personalised recommendation platform combining real-time behavioural intelligence, explainable hybrid machine learning, privacy-preserving Friends Collaboration, a multilingual Voice Shopping Agent, Visual Search, and an independent Python ML training service.
 
 ## Key Capabilities
 

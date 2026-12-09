@@ -1,4 +1,4 @@
-"""FastAPI entrypoint for the FreshCart AI Recommendation Microservice."""
+"""FastAPI entrypoint for the MetaVerse Recommendation Microservice."""
 
 from __future__ import annotations
 
@@ -16,7 +16,7 @@ def create_app():
             "FastAPI is not installed. Run `pip install -r requirements.txt` inside recommendation-service/."
         )
     app = FastAPI(
-        title="FreshCart AI Recommendation Service",
+        title="MetaVerse Recommendation Service",
         version="2.0.0",
         description="Hybrid Implicit ALS + Content-Based + FP-Growth Grocery Recommendation API",
     )

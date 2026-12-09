@@ -1,4 +1,4 @@
-"""FastAPI routes for the FreshCart AI Python Recommendation Service."""
+"""FastAPI routes for the MetaVerse Python Recommendation Service."""
 
 from __future__ import annotations
 

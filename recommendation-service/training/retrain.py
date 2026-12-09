@@ -75,7 +75,7 @@ def run_retrain_pipeline(
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Run full FreshCart AI model retraining and atomic promotion.")
+    parser = argparse.ArgumentParser(description="Run full MetaVerse model retraining and atomic promotion.")
     parser.add_argument("--source", choices=["instacart", "catalogue_json", "synthetic_dev"], default="synthetic_dev")
     parser.add_argument("--raw-dir", type=Path, default=Path("data/raw/instacart"))
     parser.add_argument("--catalogue-json", type=Path, default=None)

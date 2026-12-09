@@ -1,4 +1,4 @@
-# FreshCart AI — Python FastAPI Recommendation Serving Dependencies
+# MetaVerse — Python FastAPI Recommendation Serving Dependencies
 # Lightweight runtime dependencies for Vercel Serverless / FastAPI serving.
 # All serving & pure-Python training pipelines also run with Python 3.11+ stdlib.
 # For optional accelerated offline training libraries, see requirements-training.txt.

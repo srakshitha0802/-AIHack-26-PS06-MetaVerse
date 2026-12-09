@@ -1,4 +1,4 @@
-"""Configuration for the FreshCart AI Recommendation Service."""
+"""Configuration for the MetaVerse Recommendation Service."""
 
 from __future__ import annotations
 

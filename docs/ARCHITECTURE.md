@@ -1,8 +1,8 @@
-# FreshCart AI — Personalised Product Recommendation Architecture
+# MetaVerse — Personalised Product Recommendation Architecture
 
 ## 1. High-Level System Overview
 
-FreshCart AI is a full-stack grocery e-commerce and personalised recommendation platform structured in four layers:
+MetaVerse is a full-stack grocery e-commerce and personalised recommendation platform structured in four layers:
 
 1. **React + Vite Storefront (`src/`)**:
    - **Personalised Dashboard (`HomePage.tsx`)**: 10-section experience covering Greeting & Cold-Start Stage, Mode Switcher (`Personal` / `Friends` / `Shared Cart`), Skippable Onboarding, Smart Voice Assistant, Controlled-Refresh Recommended for You, Preference-Ordered Favourite Categories, Buy Again, Complete Your Basket, Frequently Bought Together, Popular Among Your Friends, New & Trending, and Recently Viewed.

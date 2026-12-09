@@ -75,7 +75,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
           <div className="lg:col-span-6 space-y-6">
             <p className="text-xs font-semibold tracking-wide text-fresh-green">
-              FreshCart AI · Everyday Grocery Shopping Made Simple
+              MetaVerse · Everyday Grocery Shopping Made Simple
             </p>
 
             <h1 className="font-heading font-bold text-4xl sm:text-5xl text-text-primary leading-[1.12] tracking-tight text-balance">
