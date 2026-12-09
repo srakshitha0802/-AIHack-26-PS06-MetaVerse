@@ -1089,14 +1089,15 @@ async function startServer() {
   const app = createApiApp();
   const httpServer = http.createServer(app);
   attachLiveVoiceServer(httpServer);
-  const PORT = Number(process.env.PORT) || 3000;
+  const explicitPort = Boolean(process.env.PORT);
+  let activePort = Number(process.env.PORT) || 3000;
 
   if (process.env.NODE_ENV !== 'production') {
     const { createServer: createViteServer } = await import('vite');
     const vite = await createViteServer({
       server: {
         middlewareMode: true,
-        hmr: { server: httpServer },
+        ws: { server: httpServer },
       },
       appType: 'spa',
     });
@@ -1109,8 +1110,20 @@ async function startServer() {
     });
   }
 
-  httpServer.listen(PORT, '0.0.0.0', () => {
-    console.log(`FreshCart AI server running on http://0.0.0.0:${PORT}`);
+  httpServer.on('error', (err: NodeJS.ErrnoException) => {
+    if (err.code === 'EADDRINUSE' && !explicitPort && activePort < 3010) {
+      const nextPort = activePort + 1;
+      console.warn(`[Server] Port ${activePort} is already in use; trying port ${nextPort}...`);
+      activePort = nextPort;
+      httpServer.listen(activePort, '0.0.0.0');
+      return;
+    }
+    console.error(`[Server] Failed to start on port ${activePort}:`, err.message);
+    process.exit(1);
+  });
+
+  httpServer.listen(activePort, '0.0.0.0', () => {
+    console.log(`FreshCart AI server running on http://localhost:${activePort}`);
   });
 }
 
