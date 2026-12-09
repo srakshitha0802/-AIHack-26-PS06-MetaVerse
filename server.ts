@@ -23,7 +23,6 @@ import http from 'http';
 import express, { NextFunction, Request, Response, Router } from 'express';
 import path from 'path';
 import { fileURLToPath } from 'url';
-import { createServer as createViteServer } from 'vite';
 import { PRODUCTS, QUARANTINED_PRODUCTS } from './src/data/products';
 import {
   calculateCartSummary,
@@ -98,6 +97,12 @@ import {
   isGeminiApiKeyConfigured,
   isMissingGeminiKeyError,
 } from './server/geminiConfig';
+import {
+  fetchRecsysHealth,
+  fetchRecsysPopular,
+  reloadRecsysModels,
+  rollbackRecsysModels,
+} from './server/recsysClient';
 import { FeedbackType, GroceryCategory, InteractionEventType, Order, VoiceLanguage } from './src/types';
 
 const __filename = fileURLToPath(import.meta.url);
@@ -150,8 +155,9 @@ export function createApiApp(options: CreateAppOptions = {}) {
   api.use(generalLimiter);
 
   // Health, catalogue health, and infrastructure telemetry
-  api.get('/health', (_req, res) => {
+  api.get('/health', async (_req, res) => {
     const geminiConfigured = isGeminiApiKeyConfigured();
+    const recsysService = await fetchRecsysHealth();
     res.json({
       ok: true,
       service: 'FreshCart AI Backend',
@@ -162,6 +168,7 @@ export function createApiApp(options: CreateAppOptions = {}) {
       quarantinedProductsCount: QUARANTINED_PRODUCTS.length,
       latency: getLatencyPercentiles(),
       infrastructure: getInfraSnapshot(),
+      recsysService,
     });
   });
 
@@ -257,13 +264,15 @@ export function createApiApp(options: CreateAppOptions = {}) {
   });
 
   // AI/ML, Deep Learning & RAG Architecture Diagnostics
-  api.get('/ml/diagnostics', (_req, res) => {
+  api.get('/ml/diagnostics', async (_req, res) => {
+    const recsysService = await fetchRecsysHealth();
     res.json({
       ok: true,
       neuralCf: neuralCfModel.getDiagnostics(),
       rag: getRagDiagnostics(),
       mcp: getMcpManifest(),
       chronologicalEvaluation: PRECOMPUTED_EVALUATION,
+      recsysService,
     });
   });
 
@@ -351,20 +360,36 @@ export function createApiApp(options: CreateAppOptions = {}) {
   });
 
   // 2. Popular / Trending Products (Cold-Start & Category Baseline)
-  api.get('/recommendations/popular', (req, res) => {
+  api.get('/recommendations/popular', async (req, res) => {
     const t0 = performance.now();
-    const category = typeof req.query.category === 'string' ? req.query.category.trim().toLowerCase() : '';
+    const rawCategory = typeof req.query.category === 'string' ? req.query.category.trim() : '';
+    const category = rawCategory.toLowerCase();
     const limit = req.query.limit ? Math.min(30, Math.max(1, Number(req.query.limit))) : 12;
-    const list = PRODUCTS.filter(
-      (p) => p.status === 'active' && p.stock > 0 && (!category || p.category.toLowerCase().includes(category))
-    )
-      .sort((a, b) => b.popularityScore - a.popularityScore)
+
+    const remotePopular = await fetchRecsysPopular({ limit, category: rawCategory || undefined });
+    const remoteIds = (remotePopular?.items || []).map((item) => item.product_id);
+    const activeById = new Map(
+      PRODUCTS.filter((p) => p.status === 'active' && p.stock > 0).map((p) => [p.id, p])
+    );
+    const remoteProducts = remoteIds
+      .map((id) => activeById.get(id))
+      .filter((p): p is (typeof PRODUCTS)[number] => Boolean(p))
       .slice(0, limit);
+
+    const list =
+      remoteProducts.length > 0
+        ? remoteProducts
+        : PRODUCTS.filter(
+            (p) =>
+              p.status === 'active' && p.stock > 0 && (!category || p.category.toLowerCase().includes(category))
+          )
+            .sort((a, b) => b.popularityScore - a.popularityScore)
+            .slice(0, limit);
     const ms = Math.max(0.5, performance.now() - t0);
     recordApiLatency(ms);
     res.json({
       ok: true,
-      modelVersion: modelRegistry.getActiveVersionId(),
+      modelVersion: remoteProducts.length > 0 ? remotePopular?.model_version : modelRegistry.getActiveVersionId(),
       latencyMs: Number(ms.toFixed(2)),
       products: list,
     });
@@ -490,12 +515,13 @@ export function createApiApp(options: CreateAppOptions = {}) {
   });
 
   // 11. Model Retraining & Rollback (Admin-protected)
-  api.post('/recommendations/retrain', (req, res) => {
+  api.post('/recommendations/retrain', async (req, res) => {
     const adminActor = requireAdminRequest(req, res);
     if (!adminActor) return;
     const simulateFailure = Boolean(req.body?.simulateFailure);
     const outcome = triggerModelRetrain(adminActor, simulateFailure);
-    res.status(outcome.ok ? 200 : 500).json(outcome);
+    const recsysReload = outcome.ok ? await reloadRecsysModels() : null;
+    res.status(outcome.ok ? 200 : 500).json({ ...outcome, recsysReload });
   });
 
   api.get('/models/versions', (_req, res) => {
@@ -508,11 +534,12 @@ export function createApiApp(options: CreateAppOptions = {}) {
     });
   });
 
-  api.post('/models/rollback', (req, res) => {
+  api.post('/models/rollback', async (req, res) => {
     const adminActor = requireAdminRequest(req, res);
     if (!adminActor) return;
     const outcome = rollbackModelVersion(adminActor);
-    res.status(outcome.ok ? 200 : 400).json(outcome);
+    const recsysRollback = outcome.ok ? await rollbackRecsysModels() : null;
+    res.status(outcome.ok ? 200 : 400).json({ ...outcome, recsysRollback });
   });
 
   // 12. Customer Behaviour Profile API
@@ -1055,9 +1082,10 @@ async function startServer() {
   const app = createApiApp();
   const httpServer = http.createServer(app);
   attachLiveVoiceServer(httpServer);
-  const PORT = 3000;
+  const PORT = Number(process.env.PORT) || 3000;
 
   if (process.env.NODE_ENV !== 'production') {
+    const { createServer: createViteServer } = await import('vite');
     const vite = await createViteServer({
       server: {
         middlewareMode: true,
@@ -1079,7 +1107,11 @@ async function startServer() {
   });
 }
 
-// Only bind port 3000 when executed as main entry point (allows tests to import createApiApp cleanly)
+// Default Express export for Vercel Services (`framework: "express"`, `entrypoint: "server.ts"`)
+const app = createApiApp();
+export default app;
+
+// Only bind port when executed as main entry point (allows tests and Vercel Functions to import cleanly)
 const isDirectRun =
   process.argv[1] && path.resolve(process.argv[1]) === path.resolve(__filename);
 if (isDirectRun) {
