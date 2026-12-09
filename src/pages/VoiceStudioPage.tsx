@@ -26,6 +26,13 @@ import {
   VoiceToolTrace,
 } from '../types';
 import { GeminiLiveVoiceClient, LiveConnectionStatus } from '../lib/liveAudioClient';
+import {
+  HttpMicCaptureHandle,
+  HttpTtsPlaybackHandle,
+  speakViaHttpTts,
+  startHttpMicCapture,
+  transcribeAudioClip,
+} from '../lib/httpVoiceClient';
 import { OrbVisualState, VoiceOrb } from '../components/VoiceOrb';
 import { ProductAnalysisCard } from '../components/ProductAnalysisCard';
 import { ProductVisual } from '../components/ProductVisual';
@@ -96,6 +103,7 @@ export const VoiceStudioPage: React.FC<VoiceStudioPageProps> = ({
     voiceMessages,
     appendVoiceMessage,
     applyLiveCartSync,
+    sendVoiceCommand,
     clearVoiceHistory,
     cart,
     cartSummary,
@@ -112,6 +120,7 @@ export const VoiceStudioPage: React.FC<VoiceStudioPageProps> = ({
   const [liveStatus, setLiveStatus] = useState<LiveConnectionStatus>('disconnected');
   const [liveSpeaking, setLiveSpeaking] = useState(false);
   const [awaitingLiveReply, setAwaitingLiveReply] = useState(false);
+  const [httpRecording, setHttpRecording] = useState(false);
   const [micMuted, setMicMuted] = useState(false);
   const [speakerMuted, setSpeakerMuted] = useState(false);
   const [selectedVoice, setSelectedVoice] = useState<(typeof VOICE_PRESETS)[number]>('Zephyr');
@@ -124,6 +133,8 @@ export const VoiceStudioPage: React.FC<VoiceStudioPageProps> = ({
   const [recentAddedId, setRecentAddedId] = useState<string | null>(null);
 
   const liveClientRef = useRef<GeminiLiveVoiceClient | null>(null);
+  const httpMicRef = useRef<HttpMicCaptureHandle | null>(null);
+  const activeTtsStopRef = useRef<HttpTtsPlaybackHandle | null>(null);
   const userTranscriptBufRef = useRef('');
   const aiTranscriptBufRef = useRef('');
   const pendingAnalysisRef = useRef<ProductAnalysisResult | null>(null);
@@ -142,6 +153,10 @@ export const VoiceStudioPage: React.FC<VoiceStudioPageProps> = ({
   useEffect(() => {
     speakerMutedRef.current = speakerMuted;
     liveClientRef.current?.setSpeakerMuted(speakerMuted);
+    if (speakerMuted) {
+      activeTtsStopRef.current?.stop();
+      activeTtsStopRef.current = null;
+    }
   }, [speakerMuted]);
 
   useEffect(() => {
@@ -169,11 +184,15 @@ export const VoiceStudioPage: React.FC<VoiceStudioPageProps> = ({
     return () => window.clearTimeout(t);
   }, [recentAddedId]);
 
-  // Clean up Live audio on unmount
+  // Clean up Live audio and HTTP mic/TTS on unmount
   useEffect(() => {
     return () => {
       liveClientRef.current?.disconnect();
       liveClientRef.current = null;
+      httpMicRef.current?.cancel();
+      httpMicRef.current = null;
+      activeTtsStopRef.current?.stop();
+      activeTtsStopRef.current = null;
     };
   }, []);
 
@@ -233,16 +252,112 @@ export const VoiceStudioPage: React.FC<VoiceStudioPageProps> = ({
     });
   };
 
+  const speakAssistantReply = (text: string) => {
+    activeTtsStopRef.current?.stop();
+    activeTtsStopRef.current = null;
+    if (speakerMutedRef.current || !text.trim()) return;
+    activeTtsStopRef.current = speakViaHttpTts({
+      text,
+      language: voiceLangRef.current,
+      voiceName: selectedVoice,
+      onStart: () => setVoiceState('speaking'),
+      onLevel: (lvl) => setOutputLevel(lvl),
+      onEnd: () => {
+        setOutputLevel(0);
+        setVoiceState((prev) => (prev === 'speaking' ? 'idle' : prev));
+      },
+    });
+  };
+
+  const runHttpVoiceCommand = async (text: string) => {
+    const clean = text.trim();
+    if (!clean) return;
+    activeTtsStopRef.current?.stop();
+    activeTtsStopRef.current = null;
+    const assistantMsg = await sendVoiceCommand(clean, {
+      activeProductId,
+      onNavigate,
+    });
+    if (assistantMsg?.analysis) {
+      setActiveAnalysis(assistantMsg.analysis);
+    }
+    if (assistantMsg?.text) {
+      speakAssistantReply(assistantMsg.text);
+    }
+  };
+
+  const cancelHttpVoiceCapture = () => {
+    httpMicRef.current?.cancel();
+    httpMicRef.current = null;
+    setHttpRecording(false);
+    setInputLevel(0);
+    setVoiceState('idle');
+  };
+
+  const finishHttpVoiceCapture = async () => {
+    const handle = httpMicRef.current;
+    httpMicRef.current = null;
+    setHttpRecording(false);
+    setInputLevel(0);
+    if (!handle) {
+      setVoiceState('idle');
+      return;
+    }
+
+    setVoiceState('processing');
+    setVoiceError(null);
+    try {
+      const clip = await handle.stop();
+      const transcript = await transcribeAudioClip({
+        ...clip,
+        language: voiceLangRef.current,
+      });
+      if (!transcript) {
+        setVoiceState('idle');
+        setVoiceError('Could not hear clear speech. Please try speaking again or type your request below.');
+        return;
+      }
+      await runHttpVoiceCommand(transcript);
+    } catch (err) {
+      setVoiceState('error');
+      setVoiceError(
+        err instanceof Error
+          ? err.message
+          : 'Could not transcribe voice input. Please try again or type below.'
+      );
+    }
+  };
+
+  const startHttpVoiceCapture = async () => {
+    activeTtsStopRef.current?.stop();
+    activeTtsStopRef.current = null;
+    setVoiceError(null);
+    try {
+      const handle = await startHttpMicCapture((lvl) => setInputLevel(lvl));
+      httpMicRef.current = handle;
+      setHttpRecording(true);
+      setVoiceState('listening');
+    } catch (err) {
+      setHttpRecording(false);
+      setInputLevel(0);
+      setVoiceState('error');
+      setVoiceError(
+        err instanceof Error
+          ? `${err.message} You can still type or tap a prompt below.`
+          : 'Microphone unavailable — type or tap a prompt below.'
+      );
+    }
+  };
+
   const startLiveSession = async (options?: { initialText?: string }) => {
     setVoiceError(null);
     setMicMuted(false);
-    setAwaitingLiveReply(Boolean(options?.initialText));
-    userTranscriptBufRef.current = '';
-    aiTranscriptBufRef.current = '';
-    setLiveUserCaption('');
-    setLiveAiCaption('');
+    activeTtsStopRef.current?.stop();
+    activeTtsStopRef.current = null;
 
-    // Fast pre-flight check so an unconfigured GEMINI_API_KEY gives immediate, clean guidance
+    // Fast pre-flight check so an unconfigured GEMINI_API_KEY or serverless deployment
+    // switches cleanly without failing on an unavailable WebSocket endpoint.
+    let wsSupported = true;
     try {
       const healthRes = await fetch('/api/health');
       if (healthRes.ok) {
@@ -252,14 +367,33 @@ export const VoiceStudioPage: React.FC<VoiceStudioPageProps> = ({
           setVoiceState('error');
           setAwaitingLiveReply(false);
           setVoiceError(
-            'GEMINI_API_KEY is not configured on the server yet. Please check or add GEMINI_API_KEY in Settings > Secrets, then click Start Live Voice again.'
+            'GEMINI_API_KEY is not configured on the server yet. Please add GEMINI_API_KEY in Vercel Project Environment Variables (or .env locally), then try again.'
           );
           return;
         }
+        if (health && health.liveVoiceWsSupported === false) {
+          wsSupported = false;
+        }
       }
     } catch {
-      // Proceed to WebSocket connect if health pre-check could not be reached
+      // Proceed and allow WebSocket fallback if health pre-check could not be reached
     }
+
+    if (!wsSupported) {
+      setAwaitingLiveReply(false);
+      if (options?.initialText) {
+        await runHttpVoiceCommand(options.initialText);
+      } else {
+        await startHttpVoiceCapture();
+      }
+      return;
+    }
+
+    setAwaitingLiveReply(Boolean(options?.initialText));
+    userTranscriptBufRef.current = '';
+    aiTranscriptBufRef.current = '';
+    setLiveUserCaption('');
+    setLiveAiCaption('');
 
     const client = new GeminiLiveVoiceClient({
       onStatusChange: (status) => {
@@ -339,6 +473,15 @@ export const VoiceStudioPage: React.FC<VoiceStudioPageProps> = ({
         setMicMuted(true);
         setVoiceError(warning);
       },
+      onConnectionUnavailable: () => {
+        liveClientRef.current = null;
+        setAwaitingLiveReply(false);
+        if (options?.initialText) {
+          void runHttpVoiceCommand(options.initialText);
+        } else {
+          void startHttpVoiceCapture();
+        }
+      },
       onError: (err) => {
         setAwaitingLiveReply(false);
         setVoiceError(err);
@@ -372,6 +515,12 @@ export const VoiceStudioPage: React.FC<VoiceStudioPageProps> = ({
   const handleOrbClick = () => {
     if (liveStatus === 'connected' || liveStatus === 'connecting') {
       stopLiveSession();
+    } else if (httpRecording) {
+      void finishHttpVoiceCapture();
+    } else if (voiceState === 'speaking') {
+      activeTtsStopRef.current?.stop();
+      activeTtsStopRef.current = null;
+      setVoiceState('idle');
     } else {
       void startLiveSession();
     }
@@ -382,30 +531,21 @@ export const VoiceStudioPage: React.FC<VoiceStudioPageProps> = ({
     if (!text) return;
     setInputText('');
     setVoiceError(null);
-    setAwaitingLiveReply(true);
 
-    // Append user's turn immediately and route straight through Gemini Live Voice
-    appendVoiceMessage({
-      id: `lu_${Date.now()}`,
-      role: 'user',
-      text,
-      timestamp: Date.now(),
-      language: voiceLanguage,
-      isLive: true,
-    });
-
-    if (
-      (liveStatus === 'connected' || liveStatus === 'connecting') &&
-      liveClientRef.current
-    ) {
-      if (liveClientRef.current.sendText(text)) {
-        return;
-      }
+    if (liveStatus === 'connected' && liveClientRef.current?.sendText(text)) {
+      setAwaitingLiveReply(true);
+      appendVoiceMessage({
+        id: `lu_${Date.now()}`,
+        role: 'user',
+        text,
+        timestamp: Date.now(),
+        language: voiceLanguage,
+        isLive: true,
+      });
+      return;
     }
 
-    // Auto-start Gemini Live Voice so every starter chip or typed query gets real-time
-    // interactive voice analysis, price calculation, and direct cart confirmation!
-    await startLiveSession({ initialText: text });
+    await runHttpVoiceCommand(text);
   };
 
   const handleAddAnalyzedOption = (option: ProductAnalysisOption) => {
@@ -424,6 +564,8 @@ export const VoiceStudioPage: React.FC<VoiceStudioPageProps> = ({
         : liveSpeaking
         ? 'speaking'
         : 'listening'
+      : httpRecording || voiceState === 'listening'
+      ? 'listening'
       : voiceState === 'processing'
       ? 'processing'
       : voiceState === 'speaking'
@@ -439,11 +581,13 @@ export const VoiceStudioPage: React.FC<VoiceStudioPageProps> = ({
         : micMuted
         ? 'Microphone muted — tap Unmute to speak'
         : 'Listening live — ask for any grocery item'
+      : httpRecording
+      ? 'Listening — tap the orb or Send Voice when done'
       : voiceState === 'processing'
       ? 'Analyzing catalogue & prices...'
       : voiceState === 'speaking'
-      ? 'Speaking response...'
-      : 'Tap the orb to start a live voice chat';
+      ? 'Speaking response — tap orb to stop'
+      : 'Tap the orb to talk, or type below';
 
   const freeDeliveryRemaining = Math.max(
     0,
@@ -595,12 +739,33 @@ export const VoiceStudioPage: React.FC<VoiceStudioPageProps> = ({
                     End Live Voice
                   </button>
                 </>
+              ) : httpRecording ? (
+                <>
+                  <button
+                    type="button"
+                    onClick={() => void finishHttpVoiceCapture()}
+                    className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-fresh-green hover:bg-fresh-green-dark text-white text-xs font-bold shadow-sm transition-colors cursor-pointer"
+                  >
+                    <Send className="w-4 h-4" />
+                    Send Voice
+                  </button>
+
+                  <button
+                    type="button"
+                    onClick={cancelHttpVoiceCapture}
+                    className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-red-600 hover:bg-red-700 text-white text-xs font-bold shadow-sm transition-colors cursor-pointer"
+                  >
+                    <X className="w-4 h-4" />
+                    Cancel
+                  </button>
+                </>
               ) : (
                 <>
                   <button
                     type="button"
                     onClick={() => void startLiveSession()}
-                    className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-fresh-green hover:bg-fresh-green-dark text-white text-xs font-bold shadow-sm transition-colors cursor-pointer"
+                    disabled={voiceState === 'processing'}
+                    className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-fresh-green hover:bg-fresh-green-dark text-white text-xs font-bold shadow-sm transition-colors disabled:opacity-50 cursor-pointer"
                   >
                     <Mic className="w-4 h-4" />
                     Start Live Voice

@@ -1684,6 +1684,17 @@ export const StoreProvider: React.FC<{ children: React.ReactNode }> = ({ childre
             language: voiceLanguage,
             history: historyPayload,
             activeProductId: opts?.activeProductId,
+            sessionSnapshot: {
+              name: customerName,
+              email: customerEmail,
+              location: customerLocation,
+              cart,
+              saveForLater,
+              wishlist,
+              coldStartAisles,
+              prefs,
+              orders,
+            },
           }),
         });
 
@@ -1762,7 +1773,21 @@ export const StoreProvider: React.FC<{ children: React.ReactNode }> = ({ childre
         return null;
       }
     },
-    [effectiveUserId, firebaseUser, privacyConsent.voiceHistoryRetention, voiceLanguage]
+    [
+      cart,
+      coldStartAisles,
+      customerEmail,
+      customerLocation,
+      customerName,
+      effectiveUserId,
+      firebaseUser,
+      orders,
+      prefs,
+      privacyConsent.voiceHistoryRetention,
+      saveForLater,
+      voiceLanguage,
+      wishlist,
+    ]
   );
 
   const appendVoiceMessage = useCallback((msg: VoiceMessage) => {

@@ -163,6 +163,7 @@ export function createApiApp(options: CreateAppOptions = {}) {
       service: 'FreshCart AI Backend',
       apiVersion: 'v1',
       geminiConfigured,
+      liveVoiceWsSupported: !process.env.VERCEL,
       productsCount: PRODUCTS.length,
       activeProductsCount: PRODUCTS.filter((p) => p.status === 'active').length,
       quarantinedProductsCount: QUARANTINED_PRODUCTS.length,
@@ -988,11 +989,12 @@ export function createApiApp(options: CreateAppOptions = {}) {
     try {
       const text = typeof req.body?.text === 'string' ? req.body.text.trim() : '';
       const language = parseLanguage(req.body?.language);
+      const voiceName = typeof req.body?.voiceName === 'string' ? req.body.voiceName.trim() : undefined;
       if (!text) {
         res.status(400).json({ ok: false, error: 'Text is required for TTS.' });
         return;
       }
-      const result = await synthesizeVoiceSpeech({ text, language });
+      const result = await synthesizeVoiceSpeech({ text, language, voiceName });
       res.json({ ok: true, ...result });
     } catch (error) {
       runtimeMetrics.apiErrors += 1;
@@ -1021,6 +1023,11 @@ export function createApiApp(options: CreateAppOptions = {}) {
       if (!message) {
         res.status(400).json({ ok: false, error: 'Message cannot be empty.' });
         return;
+      }
+
+      // Hydrate session state from client snapshot so stateless serverless instances stay synced
+      if (req.body?.sessionSnapshot && typeof req.body.sessionSnapshot === 'object') {
+        syncSessionState(userId, req.body.sessionSnapshot);
       }
 
       const result = await runVoiceShoppingAgent({

@@ -39,6 +39,7 @@ export interface LiveVoiceCallbacks {
   ) => void;
   onNavigate?: (route: AppRoute) => void;
   onWarning?: (warning: string) => void;
+  onConnectionUnavailable?: () => void;
   onError?: (error: string) => void;
 }
 
@@ -125,6 +126,7 @@ export class GeminiLiveVoiceClient {
   private isSpeaking = false;
   private disposed = false;
   private receivedExplicitError = false;
+  private receivedReady = false;
   private pendingTexts: string[] = [];
   private callbacks: LiveVoiceCallbacks;
 
@@ -142,6 +144,7 @@ export class GeminiLiveVoiceClient {
     this.disconnect();
     this.disposed = false;
     this.receivedExplicitError = false;
+    this.receivedReady = false;
     this.pendingTexts = params.initialText ? [params.initialText] : [];
     this.callbacks.onStatusChange?.('connecting');
 
@@ -233,6 +236,7 @@ export class GeminiLiveVoiceClient {
         const msg = JSON.parse(String(event.data));
         switch (msg.type) {
           case 'ready':
+            this.receivedReady = true;
             this.startMicPipeline();
             this.callbacks.onStatusChange?.('connected');
             while (this.pendingTexts.length > 0 && this.ws?.readyState === WebSocket.OPEN) {
@@ -315,6 +319,13 @@ export class GeminiLiveVoiceClient {
 
     ws.onerror = () => {
       if (!this.disposed && !this.receivedExplicitError) {
+        if (!this.receivedReady && this.callbacks.onConnectionUnavailable) {
+          this.receivedExplicitError = true;
+          this.cleanupAudio();
+          this.callbacks.onStatusChange?.('disconnected');
+          this.callbacks.onConnectionUnavailable();
+          return;
+        }
         this.callbacks.onError?.(
           'Could not connect to Live Voice server. Please check your connection and try again.'
         );
@@ -325,6 +336,12 @@ export class GeminiLiveVoiceClient {
     ws.onclose = () => {
       if (!this.disposed) {
         this.cleanupAudio();
+        if (!this.receivedReady && !this.receivedExplicitError && this.callbacks.onConnectionUnavailable) {
+          this.receivedExplicitError = true;
+          this.callbacks.onStatusChange?.('disconnected');
+          this.callbacks.onConnectionUnavailable();
+          return;
+        }
         if (!this.receivedExplicitError) {
           this.callbacks.onStatusChange?.('disconnected');
         }

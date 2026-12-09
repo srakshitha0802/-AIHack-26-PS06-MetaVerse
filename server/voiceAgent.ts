@@ -1352,12 +1352,17 @@ export async function transcribeVoiceAudio(params: {
   }
 }
 
+const ALLOWED_TTS_VOICES = new Set(['Zephyr', 'Kore', 'Aoede', 'Puck']);
+
 export async function synthesizeVoiceSpeech(params: {
   text: string;
   language: VoiceLanguage;
+  voiceName?: string;
 }): Promise<{ audioBase64: string; mimeType: string }> {
   const ttsAi = getTtsClient();
   const cleanText = params.text.replace(/₹/g, 'rupees ').replace(/\*\*/g, '').slice(0, 600);
+  const voiceName =
+    params.voiceName && ALLOWED_TTS_VOICES.has(params.voiceName) ? params.voiceName : 'Kore';
 
   return withTimeoutAndRetry(
     async () => {
@@ -1380,7 +1385,7 @@ export async function synthesizeVoiceSpeech(params: {
           responseModalities: ['AUDIO'],
           speechConfig: {
             voiceConfig: {
-              prebuiltVoiceConfig: { voiceName: 'Kore' },
+              prebuiltVoiceConfig: { voiceName },
             },
           },
         },
