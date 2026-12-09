@@ -11,7 +11,8 @@ import { validateProductOperation } from '../src/engine/productValidator';
 import { recordAuditEvent, runtimeMetrics, withTimeoutAndRetry } from './resilience';
 import { requireGeminiApiKey } from './geminiConfig';
 
-const VISION_MODEL = 'gemini-4-hydrogen';
+const VISION_MODEL = 'gemini-3.1-flash-lite';
+const FALLBACK_VISION_MODEL = 'gemini-4-hydrogen';
 const ALLOWED_IMAGE_MIMES = new Set(['image/jpeg', 'image/jpg', 'image/png', 'image/webp']);
 const MAX_IMAGE_BYTES = 6 * 1024 * 1024; // 6 MB
 const MIN_IMAGE_BYTES = 64;
@@ -306,10 +307,12 @@ If no grocery product is visible or the image is too blurry, set imageQuality to
     params.hintQuery ? `\nShopper hint: "${params.hintQuery.slice(0, 120)}"` : ''
   }`;
 
-  const rawJsonText = await withTimeoutAndRetry(
-    async () => {
+  const runVisionCall = async (model: string, timeoutMs: number): Promise<string> => {
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), timeoutMs);
+    try {
       const response = await ai.models.generateContent({
-        model: VISION_MODEL,
+        model,
         contents: {
           parts: [
             {
@@ -322,7 +325,10 @@ If no grocery product is visible or the image is too blurry, set imageQuality to
           ],
         },
         config: {
-          thinkingConfig: { thinkingLevel: ThinkingLevel.LOW },
+          abortSignal: controller.signal,
+          ...(model === FALLBACK_VISION_MODEL
+            ? { thinkingConfig: { thinkingLevel: ThinkingLevel.LOW } }
+            : {}),
           responseMimeType: 'application/json',
           responseSchema: {
             type: Type.OBJECT,
@@ -353,9 +359,34 @@ If no grocery product is visible or the image is too blurry, set imageQuality to
         },
       });
       return response.text || '{}';
-    },
-    { timeoutMs: 25_000, maxRetries: 1, label: 'Gemini Vision Recognition' }
-  );
+    } catch (err) {
+      if (controller.signal.aborted) {
+        throw new Error(`Gemini Vision Recognition (${model}) timed out after ${timeoutMs}ms`);
+      }
+      throw err;
+    } finally {
+      clearTimeout(timer);
+    }
+  };
+
+  let rawJsonText: string;
+  try {
+    rawJsonText = await withTimeoutAndRetry(() => runVisionCall(VISION_MODEL, 16_000), {
+      timeoutMs: 17_000,
+      maxRetries: 0,
+      label: 'Gemini Vision Recognition',
+    });
+  } catch (primaryErr) {
+    const msg = primaryErr instanceof Error ? primaryErr.message : String(primaryErr);
+    if (/GEMINI_API_KEY|API_KEY_INVALID|PERMISSION_DENIED/i.test(msg)) {
+      throw primaryErr;
+    }
+    rawJsonText = await withTimeoutAndRetry(() => runVisionCall(FALLBACK_VISION_MODEL, 18_000), {
+      timeoutMs: 19_000,
+      maxRetries: 0,
+      label: 'Gemini Vision Recognition (Fallback)',
+    });
+  }
 
   let parsed: {
     imageQuality?: string;

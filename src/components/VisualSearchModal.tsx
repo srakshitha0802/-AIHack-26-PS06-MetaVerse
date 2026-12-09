@@ -25,6 +25,59 @@ interface VisualSearchModalProps {
 
 const ALLOWED_TYPES = ['image/jpeg', 'image/png', 'image/webp'];
 const MAX_FILE_BYTES = 6 * 1024 * 1024;
+const MAX_VISION_DIMENSION = 1280;
+const OPTIMIZE_THRESHOLD_BYTES = 350 * 1024;
+
+function readFileAsDataUrl(file: File): Promise<string> {
+  return new Promise((resolve, reject) => {
+    const reader = new FileReader();
+    reader.onloadend = () => resolve(String(reader.result || ''));
+    reader.onerror = () => reject(new Error('Could not read the selected image file.'));
+    reader.readAsDataURL(file);
+  });
+}
+
+async function optimizeImageForVision(
+  file: File
+): Promise<{ previewUrl: string; base64: string; mimeType: string }> {
+  const originalDataUrl = await readFileAsDataUrl(file);
+  const commaIdx = originalDataUrl.indexOf(',');
+  const originalBase64 = commaIdx >= 0 ? originalDataUrl.slice(commaIdx + 1) : originalDataUrl;
+
+  if (file.size <= OPTIMIZE_THRESHOLD_BYTES) {
+    return { previewUrl: originalDataUrl, base64: originalBase64, mimeType: file.type };
+  }
+
+  return new Promise((resolve) => {
+    const img = new Image();
+    img.onload = () => {
+      const maxSide = Math.max(img.width, img.height);
+      const scale = maxSide > MAX_VISION_DIMENSION ? MAX_VISION_DIMENSION / maxSide : 1;
+      const targetW = Math.max(1, Math.round(img.width * scale));
+      const targetH = Math.max(1, Math.round(img.height * scale));
+      const canvas = document.createElement('canvas');
+      canvas.width = targetW;
+      canvas.height = targetH;
+      const ctx = canvas.getContext('2d');
+      if (!ctx) {
+        resolve({ previewUrl: originalDataUrl, base64: originalBase64, mimeType: file.type });
+        return;
+      }
+      ctx.drawImage(img, 0, 0, targetW, targetH);
+      const compressedUrl = canvas.toDataURL('image/jpeg', 0.85);
+      const compressedComma = compressedUrl.indexOf(',');
+      resolve({
+        previewUrl: compressedUrl,
+        base64: compressedComma >= 0 ? compressedUrl.slice(compressedComma + 1) : compressedUrl,
+        mimeType: 'image/jpeg',
+      });
+    };
+    img.onerror = () => {
+      resolve({ previewUrl: originalDataUrl, base64: originalBase64, mimeType: file.type });
+    };
+    img.src = originalDataUrl;
+  });
+}
 
 export const VisualSearchModal: React.FC<VisualSearchModalProps> = ({
   onOpenProduct,
@@ -71,7 +124,7 @@ export const VisualSearchModal: React.FC<VisualSearchModalProps> = ({
     setConfirmedIds({});
   };
 
-  const handleFileSelected = (file: File | undefined) => {
+  const handleFileSelected = async (file: File | undefined) => {
     if (!file) return;
     setError(null);
     setResult(null);
@@ -86,15 +139,14 @@ export const VisualSearchModal: React.FC<VisualSearchModalProps> = ({
       return;
     }
 
-    const reader = new FileReader();
-    reader.onloadend = () => {
-      const dataUrl = String(reader.result || '');
-      const comma = dataUrl.indexOf(',');
-      setPreviewUrl(dataUrl);
-      setImageBase64(comma >= 0 ? dataUrl.slice(comma + 1) : dataUrl);
-      setMimeType(file.type);
-    };
-    reader.readAsDataURL(file);
+    try {
+      const optimized = await optimizeImageForVision(file);
+      setPreviewUrl(optimized.previewUrl);
+      setImageBase64(optimized.base64);
+      setMimeType(optimized.mimeType);
+    } catch (err) {
+      setError(err instanceof Error ? err.message : 'Could not load the selected image.');
+    }
   };
 
   const startCamera = async () => {
@@ -158,9 +210,19 @@ export const VisualSearchModal: React.FC<VisualSearchModalProps> = ({
           hintQuery: hintQuery.trim() || undefined,
         }),
       });
-      const data = (await res.json()) as VisionIdentifyResponse;
-      if (!res.ok || !data.ok) {
-        throw new Error(data.error || 'Visual recognition could not identify this image.');
+      const rawText = await res.text();
+      let data: VisionIdentifyResponse | null = null;
+      try {
+        data = JSON.parse(rawText) as VisionIdentifyResponse;
+      } catch {
+        throw new Error(
+          res.status === 413
+            ? 'Image payload was too large for the server. Please upload a smaller or cropped photo.'
+            : 'Visual recognition timed out or returned an unexpected response. Please try again or search manually.'
+        );
+      }
+      if (!res.ok || !data?.ok) {
+        throw new Error(data?.error || 'Visual recognition could not identify this image.');
       }
       setResult(data);
     } catch (err) {
@@ -234,7 +296,7 @@ export const VisualSearchModal: React.FC<VisualSearchModalProps> = ({
               type="file"
               accept="image/jpeg,image/png,image/webp"
               className="hidden"
-              onChange={(e) => handleFileSelected(e.target.files?.[0])}
+              onChange={(e) => void handleFileSelected(e.target.files?.[0])}
             />
 
             <button
